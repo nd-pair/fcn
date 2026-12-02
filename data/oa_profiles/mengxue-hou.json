@@ -5,10 +5,10 @@
   "openalex_id": "https://openalex.org/A5063884621",
   "openalex_name": "Mengxue Hou",
   "affiliation": "University of Notre Dame",
-  "works_count": 30,
-  "cited_by_count": 279,
+  "works_count": 32,
+  "cited_by_count": 293,
   "photo": "assets/faculty/mengxue-hou.jpg",
-  "num_works_fetched": 30,
+  "num_works_fetched": 32,
   "works": [
     {
       "id": "https://openalex.org/W4406864698",
@@ -41,6 +41,10 @@
           "name": "Ruoshi Liu"
         },
         {
+          "id": "https://openalex.org/A5132661857",
+          "name": "Huy Ha"
+        },
+        {
           "id": "https://openalex.org/A5063884621",
           "name": "Mengxue Hou"
         },
@@ -55,26 +59,74 @@
       ]
     },
     {
-      "id": "https://openalex.org/W3005560147",
-      "title": "An LSTM based Kalman Filter for Spatio-temporal Ocean Currents Assimilation",
-      "year": 2019,
-      "date": "2019-10-23",
+      "id": "https://openalex.org/W4387210453",
+      "title": "OceanChat: Piloting Autonomous Underwater Vehicles in Natural Language",
+      "year": 2023,
+      "date": "2023-09-27",
       "coauthors": [
         {
-          "id": "https://openalex.org/A5047956072",
-          "name": "Ziqiao Zhang"
+          "id": "https://openalex.org/A5040769000",
+          "name": "Ruochu Yang"
         },
         {
           "id": "https://openalex.org/A5063884621",
           "name": "Mengxue Hou"
         },
         {
-          "id": "https://openalex.org/A5068994727",
-          "name": "Fumin Zhang"
+          "id": "https://openalex.org/A5100650243",
+          "name": "Junkai Wang"
         },
         {
-          "id": "https://openalex.org/A5030894761",
-          "name": "Catherine Edwards"
+          "id": "https://openalex.org/A5068994727",
+          "name": "Fumin Zhang"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7164821209",
+      "title": "Active Sensing and Deferred-Decision Trajectory Optimization for Robust Target Identification",
+      "year": 2026,
+      "date": "2026-01-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5065538034",
+          "name": "Farbod Siahkali"
+        },
+        {
+          "id": "https://openalex.org/A5063884621",
+          "name": "Mengxue Hou"
+        },
+        {
+          "id": "https://openalex.org/A5024301984",
+          "name": "Vijay Gupta"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4406388852",
+      "title": "Hamiltonian based AUV navigation using adaptive finite-time trajectory tracking control",
+      "year": 2025,
+      "date": "2025-01-15",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5034575468",
+          "name": "Jiankuo Cui"
+        },
+        {
+          "id": "https://openalex.org/A5063884621",
+          "name": "Mengxue Hou"
+        },
+        {
+          "id": "https://openalex.org/A5072154999",
+          "name": "Zheng Peng"
+        },
+        {
+          "id": "https://openalex.org/A5100628922",
+          "name": "Ying Wang"
+        },
+        {
+          "id": "https://openalex.org/A5079446319",
+          "name": "Jun\u2010Hong Cui"
         }
       ]
     },
@@ -119,26 +171,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4283834141",
-      "title": "Human pointing motion during interaction with an autonomous blimp",
-      "year": 2022,
-      "date": "2022-07-06",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5063884621",
-          "name": "Mengxue Hou"
-        },
-        {
-          "id": "https://openalex.org/A5032499799",
-          "name": "Qiuyang Tao"
-        },
-        {
-          "id": "https://openalex.org/A5068994727",
-          "name": "Fumin Zhang"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W2907924447",
       "title": "Parameter Identification of Blimp Dynamics through Swinging Motion",
       "year": 2018,
@@ -155,6 +187,50 @@
         {
           "id": "https://openalex.org/A5063884621",
           "name": "Mengxue Hou"
+        },
+        {
+          "id": "https://openalex.org/A5068994727",
+          "name": "Fumin Zhang"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3005560147",
+      "title": "An LSTM based Kalman Filter for Spatio-temporal Ocean Currents Assimilation",
+      "year": 2019,
+      "date": "2019-10-23",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5047956072",
+          "name": "Ziqiao Zhang"
+        },
+        {
+          "id": "https://openalex.org/A5063884621",
+          "name": "Mengxue Hou"
+        },
+        {
+          "id": "https://openalex.org/A5068994727",
+          "name": "Fumin Zhang"
+        },
+        {
+          "id": "https://openalex.org/A5030894761",
+          "name": "Catherine Edwards"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4283834141",
+      "title": "Human pointing motion during interaction with an autonomous blimp",
+      "year": 2022,
+      "date": "2022-07-06",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5063884621",
+          "name": "Mengxue Hou"
+        },
+        {
+          "id": "https://openalex.org/A5032499799",
+          "name": "Qiuyang Tao"
         },
         {
           "id": "https://openalex.org/A5068994727",
@@ -191,26 +267,22 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4294405895",
-      "title": "Method of evolving junction on optimal path planning in flows fields",
-      "year": 2022,
-      "date": "2022-09-03",
+      "id": "https://openalex.org/W4416726780",
+      "title": "Active Perception for Underwater Vehicle Navigation based on Belief Space Planning",
+      "year": 2025,
+      "date": "2025-09-01",
       "coauthors": [
         {
-          "id": "https://openalex.org/A5071027206",
-          "name": "Haoyan Zhai"
+          "id": "https://openalex.org/A5089297052",
+          "name": "Zongyao Liu"
+        },
+        {
+          "id": "https://openalex.org/A5040769000",
+          "name": "Ruochu Yang"
         },
         {
           "id": "https://openalex.org/A5063884621",
           "name": "Mengxue Hou"
-        },
-        {
-          "id": "https://openalex.org/A5068994727",
-          "name": "Fumin Zhang"
-        },
-        {
-          "id": "https://openalex.org/A5102878627",
-          "name": "Haomin Zhou"
         }
       ]
     },
@@ -235,6 +307,30 @@
         {
           "id": "https://openalex.org/A5068994727",
           "name": "Fumin Zhang"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4294405895",
+      "title": "Method of evolving junction on optimal path planning in flows fields",
+      "year": 2022,
+      "date": "2022-09-03",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5071027206",
+          "name": "Haoyan Zhai"
+        },
+        {
+          "id": "https://openalex.org/A5063884621",
+          "name": "Mengxue Hou"
+        },
+        {
+          "id": "https://openalex.org/A5068994727",
+          "name": "Fumin Zhang"
+        },
+        {
+          "id": "https://openalex.org/A5102878627",
+          "name": "Haomin Zhou"
         }
       ]
     },
@@ -291,50 +387,26 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4406388852",
-      "title": "Hamiltonian based AUV navigation using adaptive finite-time trajectory tracking control",
+      "id": "https://openalex.org/W4416841427",
+      "title": "Interleaved LLM and Motion Planning for Generalized Multi-Object Collection in Large Scene Graphs",
       "year": 2025,
-      "date": "2025-01-15",
+      "date": "2025-07-21",
       "coauthors": [
         {
-          "id": "https://openalex.org/A5034575468",
-          "name": "Jiankuo Cui"
+          "id": "https://openalex.org/A5040769000",
+          "name": "Ruochu Yang"
+        },
+        {
+          "id": "https://openalex.org/A5016175345",
+          "name": "Yu Zhou"
+        },
+        {
+          "id": "https://openalex.org/A5068994727",
+          "name": "Fumin Zhang"
         },
         {
           "id": "https://openalex.org/A5063884621",
           "name": "Mengxue Hou"
-        },
-        {
-          "id": "https://openalex.org/A5072154999",
-          "name": "Zheng Peng"
-        },
-        {
-          "id": "https://openalex.org/A5100628922",
-          "name": "Ying Wang"
-        },
-        {
-          "id": "https://openalex.org/A5079446319",
-          "name": "Jun\u2010Hong Cui"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W7164821209",
-      "title": "Active Sensing and Deferred-Decision Trajectory Optimization for Robust Target Identification",
-      "year": 2026,
-      "date": "2026-01-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5065538034",
-          "name": "Farbod Siahkali"
-        },
-        {
-          "id": "https://openalex.org/A5063884621",
-          "name": "Mengxue Hou"
-        },
-        {
-          "id": "https://openalex.org/A5024301984",
-          "name": "Vijay Gupta"
         }
       ]
     },
@@ -363,6 +435,58 @@
       ]
     },
     {
+      "id": "https://openalex.org/W3154958406",
+      "title": "Bounded Cost HTN Planning for Marine Autonomy",
+      "year": 2020,
+      "date": "2020-10-05",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5101441653",
+          "name": "Tony X. Lin"
+        },
+        {
+          "id": "https://openalex.org/A5063884621",
+          "name": "Mengxue Hou"
+        },
+        {
+          "id": "https://openalex.org/A5030894761",
+          "name": "Catherine Edwards"
+        },
+        {
+          "id": "https://openalex.org/A5068596523",
+          "name": "Michael Thomas Cox"
+        },
+        {
+          "id": "https://openalex.org/A5068994727",
+          "name": "Fumin Zhang"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4405759993",
+      "title": "Mori-zwanzig approach for belief abstraction with application to belief space planning",
+      "year": 2024,
+      "date": "2024-12-24",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5063884621",
+          "name": "Mengxue Hou"
+        },
+        {
+          "id": "https://openalex.org/A5101441653",
+          "name": "Tony X. Lin"
+        },
+        {
+          "id": "https://openalex.org/A5083807807",
+          "name": "Enlu Zhou"
+        },
+        {
+          "id": "https://openalex.org/A5068994727",
+          "name": "Fumin Zhang"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W3207900478",
       "title": "Belief Space Partitioning for Symbolic Motion Planning",
       "year": 2021,
@@ -383,6 +507,30 @@
         {
           "id": "https://openalex.org/A5030894761",
           "name": "Catherine Edwards"
+        },
+        {
+          "id": "https://openalex.org/A5068994727",
+          "name": "Fumin Zhang"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2980074322",
+      "title": "Partitioning ocean flow field for underwater vehicle path planning",
+      "year": 2019,
+      "date": "2019-06-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5063884621",
+          "name": "Mengxue Hou"
+        },
+        {
+          "id": "https://openalex.org/A5071027206",
+          "name": "Haoyan Zhai"
+        },
+        {
+          "id": "https://openalex.org/A5041983430",
+          "name": "Homin Zhou"
         },
         {
           "id": "https://openalex.org/A5068994727",
@@ -419,18 +567,18 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4405759993",
-      "title": "Mori-zwanzig approach for belief abstraction with application to belief space planning",
+      "id": "https://openalex.org/W4403357010",
+      "title": "Dynamic event-triggered integrated task and motion planning for process-aware source seeking",
       "year": 2024,
-      "date": "2024-12-24",
+      "date": "2024-10-12",
       "coauthors": [
+        {
+          "id": "https://openalex.org/A5101908192",
+          "name": "Yingke Li"
+        },
         {
           "id": "https://openalex.org/A5063884621",
           "name": "Mengxue Hou"
-        },
-        {
-          "id": "https://openalex.org/A5101441653",
-          "name": "Tony X. Lin"
         },
         {
           "id": "https://openalex.org/A5083807807",
@@ -439,102 +587,6 @@
         {
           "id": "https://openalex.org/A5068994727",
           "name": "Fumin Zhang"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W3154958406",
-      "title": "Bounded Cost HTN Planning for Marine Autonomy",
-      "year": 2020,
-      "date": "2020-10-05",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5101441653",
-          "name": "Tony X. Lin"
-        },
-        {
-          "id": "https://openalex.org/A5063884621",
-          "name": "Mengxue Hou"
-        },
-        {
-          "id": "https://openalex.org/A5030894761",
-          "name": "Catherine Edwards"
-        },
-        {
-          "id": "https://openalex.org/A5068596523",
-          "name": "Michael Thomas Cox"
-        },
-        {
-          "id": "https://openalex.org/A5068994727",
-          "name": "Fumin Zhang"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2980074322",
-      "title": "Partitioning ocean flow field for underwater vehicle path planning",
-      "year": 2019,
-      "date": "2019-06-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5063884621",
-          "name": "Mengxue Hou"
-        },
-        {
-          "id": "https://openalex.org/A5071027206",
-          "name": "Haoyan Zhai"
-        },
-        {
-          "id": "https://openalex.org/A5041983430",
-          "name": "Homin Zhou"
-        },
-        {
-          "id": "https://openalex.org/A5068994727",
-          "name": "Fumin Zhang"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4416726780",
-      "title": "Active Perception for Underwater Vehicle Navigation based on Belief Space Planning",
-      "year": 2025,
-      "date": "2025-09-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5089297052",
-          "name": "Zongyao Liu"
-        },
-        {
-          "id": "https://openalex.org/A5040769000",
-          "name": "Ruochu Yang"
-        },
-        {
-          "id": "https://openalex.org/A5063884621",
-          "name": "Mengxue Hou"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2910279689",
-      "title": "Path Tracking Error Analysis for Underwater Glider Navigation in a Spatially and Temporally Varying Flow Field",
-      "year": 2018,
-      "date": "2018-10-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5063884621",
-          "name": "Mengxue Hou"
-        },
-        {
-          "id": "https://openalex.org/A5100424824",
-          "name": "Shijie Liu"
-        },
-        {
-          "id": "https://openalex.org/A5068994727",
-          "name": "Fumin Zhang"
-        },
-        {
-          "id": "https://openalex.org/A5030894761",
-          "name": "Catherine Edwards"
         }
       ]
     },
@@ -563,26 +615,26 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4387210453",
-      "title": "OceanChat: Piloting Autonomous Underwater Vehicles in Natural Language",
-      "year": 2023,
-      "date": "2023-09-27",
+      "id": "https://openalex.org/W2910279689",
+      "title": "Path Tracking Error Analysis for Underwater Glider Navigation in a Spatially and Temporally Varying Flow Field",
+      "year": 2018,
+      "date": "2018-10-01",
       "coauthors": [
-        {
-          "id": "https://openalex.org/A5040769000",
-          "name": "Ruochu Yang"
-        },
         {
           "id": "https://openalex.org/A5063884621",
           "name": "Mengxue Hou"
         },
         {
-          "id": "https://openalex.org/A5100650243",
-          "name": "Junkai Wang"
+          "id": "https://openalex.org/A5100424824",
+          "name": "Shijie Liu"
         },
         {
           "id": "https://openalex.org/A5068994727",
           "name": "Fumin Zhang"
+        },
+        {
+          "id": "https://openalex.org/A5030894761",
+          "name": "Catherine Edwards"
         }
       ]
     },
@@ -607,30 +659,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4416841427",
-      "title": "Interleaved LLM and Motion Planning for Generalized Multi-Object Collection in Large Scene Graphs",
-      "year": 2025,
-      "date": "2025-07-21",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5040769000",
-          "name": "Ruochu Yang"
-        },
-        {
-          "id": "https://openalex.org/A5016175345",
-          "name": "Yu Zhou"
-        },
-        {
-          "id": "https://openalex.org/A5068994727",
-          "name": "Fumin Zhang"
-        },
-        {
-          "id": "https://openalex.org/A5063884621",
-          "name": "Mengxue Hou"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W4220880746",
       "title": "Human Pointing Motion during Interaction with an Autonomous Blimp",
       "year": 2022,
@@ -643,30 +671,6 @@
         {
           "id": "https://openalex.org/A5032499799",
           "name": "Qiuyang Tao"
-        },
-        {
-          "id": "https://openalex.org/A5068994727",
-          "name": "Fumin Zhang"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4403357010",
-      "title": "Dynamic event-triggered integrated task and motion planning for process-aware source seeking",
-      "year": 2024,
-      "date": "2024-10-12",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5101908192",
-          "name": "Yingke Li"
-        },
-        {
-          "id": "https://openalex.org/A5063884621",
-          "name": "Mengxue Hou"
-        },
-        {
-          "id": "https://openalex.org/A5083807807",
-          "name": "Enlu Zhou"
         },
         {
           "id": "https://openalex.org/A5068994727",
@@ -695,6 +699,70 @@
         {
           "id": "https://openalex.org/A5100581509",
           "name": "Zhou Yu"
+        },
+        {
+          "id": "https://openalex.org/A5063884621",
+          "name": "Mengxue Hou"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7168270146",
+      "title": "Interleaved POMDP Planning for Multi-Object Search in Unknown Multi-Room Household Environments",
+      "year": 2026,
+      "date": "2026-09-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5140707427",
+          "name": "Ruochu Yang"
+        },
+        {
+          "id": "https://openalex.org/A5127919278",
+          "name": "Ziyi Xia"
+        },
+        {
+          "id": "https://openalex.org/A5140661781",
+          "name": "Huibo Zhang"
+        },
+        {
+          "id": "https://openalex.org/A5138669411",
+          "name": "Yatong Han"
+        },
+        {
+          "id": "https://openalex.org/A5140634156",
+          "name": "Yiming Zhao"
+        },
+        {
+          "id": "https://openalex.org/A5140611721",
+          "name": "Yingke Li"
+        },
+        {
+          "id": "https://openalex.org/A5140677184",
+          "name": "Fumin Zhang"
+        },
+        {
+          "id": "https://openalex.org/A5025200449",
+          "name": "Y. Wardi"
+        },
+        {
+          "id": "https://openalex.org/A5063884621",
+          "name": "Mengxue Hou"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7238875979",
+      "title": "NASAP: Hierarchical Non-Myopic Sensor Assignment and Active Sensing for Multi-Target Tracking",
+      "year": 2026,
+      "date": "2026-09-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5089297052",
+          "name": "Zongyao Liu"
+        },
+        {
+          "id": "https://openalex.org/A5024301984",
+          "name": "Vijay Gupta"
         },
         {
           "id": "https://openalex.org/A5063884621",

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-19 21:46 UTC",
+  "generated": "2026-12-02 02:29 UTC",
   "source": "OpenAlex (https://openalex.org)",
   "description": "Physical AI and Robotics Initiative faculty collaboration network. Node size = number of papers co-authored with ND colleagues; edge weight = number of papers the two faculty co-authored.",
   "nodeCount": 20,
@@ -37,7 +37,7 @@
       "affiliation": "University of Notre Dame",
       "openalex": "https://openalex.org/A5073029557",
       "photo": "assets/faculty/james-schmiedeler.jpg",
-      "weightedDegree": 27,
+      "weightedDegree": 28,
       "degree": 4,
       "group": 1
     },
@@ -46,7 +46,7 @@
       "affiliation": "University of Notre Dame",
       "openalex": "https://openalex.org/A5029126529",
       "photo": "assets/faculty/patrick-wensing.jpg",
-      "weightedDegree": 27,
+      "weightedDegree": 28,
       "degree": 4,
       "group": 1
     },
@@ -337,26 +337,14 @@
           "date": "2022-03-04"
         },
         {
-          "id": "https://openalex.org/W4200531256",
-          "title": "Formal Verification",
-          "year": 2021,
-          "date": "2021-11-18"
-        },
-        {
           "id": "https://openalex.org/W3215338932",
           "title": "Stability and Stabilization",
           "year": 2021,
           "date": "2021-11-18"
         },
         {
-          "id": "https://openalex.org/W4200110885",
-          "title": "Formal Synthesis",
-          "year": 2021,
-          "date": "2021-11-18"
-        },
-        {
-          "id": "https://openalex.org/W4200447063",
-          "title": "Optimal Control",
+          "id": "https://openalex.org/W4200531256",
+          "title": "Formal Verification",
           "year": 2021,
           "date": "2021-11-18"
         },
@@ -367,8 +355,20 @@
           "date": "2021-11-18"
         },
         {
+          "id": "https://openalex.org/W4200110885",
+          "title": "Formal Synthesis",
+          "year": 2021,
+          "date": "2021-11-18"
+        },
+        {
           "id": "https://openalex.org/W4200597480",
           "title": "Introduction",
+          "year": 2021,
+          "date": "2021-11-18"
+        },
+        {
+          "id": "https://openalex.org/W4200447063",
+          "title": "Optimal Control",
           "year": 2021,
           "date": "2021-11-18"
         },
@@ -469,22 +469,16 @@
           "date": "2005-07-27"
         },
         {
-          "id": "https://openalex.org/W2036404606",
-          "title": "STABILITY AND H\u221e PERFORMANCE PRESERVING SCHEDULING POLICY FOR NETWORKED CONTROL SYSTEMS",
-          "year": 2005,
-          "date": "2005-01-01"
-        },
-        {
           "id": "https://openalex.org/W2084315257",
           "title": "EXPLICIT HYBRID OPTIMAL CONTROLLER FOR DISTURBANCE ATTENUATION IN LINEAR HYBRID SYSTEMS",
           "year": 2005,
           "date": "2005-01-01"
         },
         {
-          "id": "https://openalex.org/W1560812945",
-          "title": "Controller failure time analysis for symmetric H\u221e control systems",
-          "year": 2004,
-          "date": "2004-07-08"
+          "id": "https://openalex.org/W2036404606",
+          "title": "STABILITY AND H\u221e PERFORMANCE PRESERVING SCHEDULING POLICY FOR NETWORKED CONTROL SYSTEMS",
+          "year": 2005,
+          "date": "2005-01-01"
         },
         {
           "id": "https://openalex.org/W1544149452",
@@ -493,14 +487,20 @@
           "date": "2004-07-08"
         },
         {
-          "id": "https://openalex.org/W1562722129",
-          "title": "Disturbance attenuation properties for discrete-time uncertain switched linear systems",
+          "id": "https://openalex.org/W1560812945",
+          "title": "Controller failure time analysis for symmetric H\u221e control systems",
           "year": 2004,
-          "date": "2004-06-21"
+          "date": "2004-07-08"
         },
         {
           "id": "https://openalex.org/W2166330312",
           "title": "Synthesis of uniformly ultimate boundedness switching laws for discrete-time uncertain switched linear systems",
+          "year": 2004,
+          "date": "2004-06-21"
+        },
+        {
+          "id": "https://openalex.org/W1562722129",
+          "title": "Disturbance attenuation properties for discrete-time uncertain switched linear systems",
           "year": 2004,
           "date": "2004-06-21"
         },
@@ -565,14 +565,14 @@
           "date": "2003-06-25"
         },
         {
-          "id": "https://openalex.org/W2039015886",
-          "title": "Quadratic stabilizability of switched linear systems with polytopic uncertainties",
+          "id": "https://openalex.org/W141682072",
+          "title": "Robust Regulation of Polytopic Uncertain Linear Hybrid Systems with Networked Control System Applications",
           "year": 2003,
           "date": "2003-01-01"
         },
         {
-          "id": "https://openalex.org/W141682072",
-          "title": "Robust Regulation of Polytopic Uncertain Linear Hybrid Systems with Networked Control System Applications",
+          "id": "https://openalex.org/W2039015886",
+          "title": "Quadratic stabilizability of switched linear systems with polytopic uncertainties",
           "year": 2003,
           "date": "2003-01-01"
         },
@@ -620,14 +620,14 @@
           "date": "2004-01-01"
         },
         {
-          "id": "https://openalex.org/W1568282822",
-          "title": "Hybrid systems and intelligent control",
+          "id": "https://openalex.org/W1927720263",
+          "title": "Event identification in hybrid control systems",
           "year": 2002,
           "date": "2002-12-30"
         },
         {
-          "id": "https://openalex.org/W1927720263",
-          "title": "Event identification in hybrid control systems",
+          "id": "https://openalex.org/W1568282822",
+          "title": "Hybrid systems and intelligent control",
           "year": 2002,
           "date": "2002-12-30"
         },
@@ -638,14 +638,14 @@
           "date": "2002-12-23"
         },
         {
-          "id": "https://openalex.org/W1847814538",
-          "title": "Digital control from a hybrid perspective",
+          "id": "https://openalex.org/W2168331226",
+          "title": "A computationally efficient framework for hybrid controller design",
           "year": 2002,
           "date": "2002-12-17"
         },
         {
-          "id": "https://openalex.org/W2168331226",
-          "title": "A computationally efficient framework for hybrid controller design",
+          "id": "https://openalex.org/W1847814538",
+          "title": "Digital control from a hybrid perspective",
           "year": 2002,
           "date": "2002-12-17"
         },
@@ -668,26 +668,26 @@
           "date": "2002-11-22"
         },
         {
-          "id": "https://openalex.org/W1533742649",
-          "title": "Automated design of a Petri net feedback controller for a robotic assembly cell",
-          "year": 2002,
-          "date": "2002-11-19"
-        },
-        {
-          "id": "https://openalex.org/W2126888592",
-          "title": "Feedback Petri net control design in the presence of uncontrollable transitions",
-          "year": 2002,
-          "date": "2002-11-19"
-        },
-        {
           "id": "https://openalex.org/W2125291333",
           "title": "Inductive inference of optimal controllers for uncertain logical discrete event systems",
           "year": 2002,
           "date": "2002-11-19"
         },
         {
+          "id": "https://openalex.org/W1533742649",
+          "title": "Automated design of a Petri net feedback controller for a robotic assembly cell",
+          "year": 2002,
+          "date": "2002-11-19"
+        },
+        {
           "id": "https://openalex.org/W2145108940",
           "title": "Hybrid control system design based on natural invariants",
+          "year": 2002,
+          "date": "2002-11-19"
+        },
+        {
+          "id": "https://openalex.org/W2126888592",
+          "title": "Feedback Petri net control design in the presence of uncontrollable transitions",
           "year": 2002,
           "date": "2002-11-19"
         },
@@ -710,8 +710,8 @@
           "date": "1998-01-05"
         },
         {
-          "id": "https://openalex.org/W2733303269",
-          "title": "Petri Net Feedback Controller Design for a Manufacturing System",
+          "id": "https://openalex.org/W2115329200",
+          "title": "A logical DES approach to the design of hybrid control systems",
           "year": 1996,
           "date": "1996-06-01"
         },
@@ -722,8 +722,8 @@
           "date": "1996-06-01"
         },
         {
-          "id": "https://openalex.org/W2115329200",
-          "title": "A logical DES approach to the design of hybrid control systems",
+          "id": "https://openalex.org/W2733303269",
+          "title": "Petri Net Feedback Controller Design for a Manufacturing System",
           "year": 1996,
           "date": "1996-06-01"
         },
@@ -752,6 +752,12 @@
           "date": "1995-02-01"
         },
         {
+          "id": "https://openalex.org/W2138456650",
+          "title": "On the supremal controllable sublanguage in the discrete-event model of nondeterministic hybrid control systems",
+          "year": 1995,
+          "date": "1995-01-01"
+        },
+        {
           "id": "https://openalex.org/W1524165851",
           "title": "Interface and controller design for hybrid control systems",
           "year": 1995,
@@ -760,12 +766,6 @@
         {
           "id": "https://openalex.org/W1920642675",
           "title": "Constructing hybrid control systems from robust linear control agents",
-          "year": 1995,
-          "date": "1995-01-01"
-        },
-        {
-          "id": "https://openalex.org/W2138456650",
-          "title": "On the supremal controllable sublanguage in the discrete-event model of nondeterministic hybrid control systems",
           "year": 1995,
           "date": "1995-01-01"
         },
@@ -786,8 +786,14 @@
     {
       "source": "Jim Schmiedeler",
       "target": "Pat Wensing",
-      "weight": 15,
+      "weight": 16,
       "papers": [
+        {
+          "id": "https://openalex.org/W7205000256",
+          "title": "Two case studies of in-socket pressure characteristics for passive and active transtibial prostheses",
+          "year": 2026,
+          "date": "2026-09-02"
+        },
         {
           "id": "https://openalex.org/W7214069296",
           "title": "Phase Variable Impedance Hybrid Volitional Control for Transtibial Prostheses",
@@ -907,7 +913,7 @@
           "id": "https://openalex.org/W4256558754",
           "title": "Velocity Decomposition-Enhanced Control for Point and Curved-Foot Planar Bipeds Experiencing Velocity Disturbances",
           "year": 2019,
-          "date": "2019-01-12"
+          "date": "2019-02-22"
         },
         {
           "id": "https://openalex.org/W2908285172",
@@ -1110,7 +1116,7 @@
           "id": "https://openalex.org/W3168349005",
           "title": "Enhancing Taxonomy Completion with Concept Generation via Fusing Relational Representations",
           "year": 2021,
-          "date": "2021-08-13"
+          "date": "2021-08-14"
         },
         {
           "id": "https://openalex.org/W3162044134",
@@ -1132,14 +1138,14 @@
       "weight": 2,
       "papers": [
         {
-          "id": "https://openalex.org/W7222919580",
-          "title": "Task-Space Control for Powered Knee\u2013Ankle Prostheses",
+          "id": "https://openalex.org/W7126052509",
+          "title": "Task-Space Control for Powered Knee-Ankle Prostheses: Subject Trial Repository",
           "year": 2026,
           "date": "2026-01-01"
         },
         {
-          "id": "https://openalex.org/W7126052509",
-          "title": "Task-Space Control for Powered Knee-Ankle Prostheses: Subject Trial Repository",
+          "id": "https://openalex.org/W7222919580",
+          "title": "Task-Space Control for Powered Knee\u2013Ankle Prostheses",
           "year": 2026,
           "date": "2026-01-01"
         }
@@ -1270,6 +1276,16 @@
   ],
   "news": [
     {
+      "id": "https://openalex.org/W7205000256",
+      "title": "Two case studies of in-socket pressure characteristics for passive and active transtibial prostheses",
+      "year": 2026,
+      "date": "2026-09-02",
+      "faculty": [
+        "Jim Schmiedeler",
+        "Pat Wensing"
+      ]
+    },
+    {
       "id": "https://openalex.org/W7126052509",
       "title": "Task-Space Control for Powered Knee-Ankle Prostheses: Subject Trial Repository",
       "year": 2026,
@@ -1354,16 +1370,6 @@
       "title": "Graph Neural Network-Based Distributed Optimal Control for Linear Networked Systems: An Online Distributed Training Approach",
       "year": 2025,
       "date": "2025-04-08",
-      "faculty": [
-        "Hai Lin",
-        "Panos Antsaklis"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4407359216",
-      "title": "Inventory Consensus Control in Supply Chain Networks using Dissipativity-Based Control and Topology Co-Design",
-      "year": 2025,
-      "date": "2025-02-10",
       "faculty": [
         "Hai Lin",
         "Panos Antsaklis"

@@ -5,10 +5,10 @@
   "openalex_id": "https://openalex.org/A5034423437",
   "openalex_name": "Nishanth Gadiyar",
   "affiliation": "Oak Ridge National Laboratory",
-  "works_count": 26,
-  "cited_by_count": 662,
+  "works_count": 31,
+  "cited_by_count": 678,
   "photo": "assets/faculty/nishanth-gadiyar.jpg",
-  "num_works_fetched": 26,
+  "num_works_fetched": 31,
   "works": [
     {
       "id": "https://openalex.org/W4328007168",
@@ -41,7 +41,7 @@
           "name": "Nishanth Gadiyar"
         },
         {
-          "id": "https://openalex.org/A5030674238",
+          "id": "https://openalex.org/A5110044422",
           "name": "Alexander D. Goodall"
         },
         {
@@ -51,6 +51,102 @@
         {
           "id": "https://openalex.org/A5000789420",
           "name": "Eric Loren Severson"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7165932578",
+      "title": "Toward Next-Generation AI Data Centers: Power Delivery Architecture Shifts, Emerging Technologies, and Challenges",
+      "year": 2026,
+      "date": "2026-06-23",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5071046098",
+          "name": "Sangwhee Lee"
+        },
+        {
+          "id": "https://openalex.org/A5018145987",
+          "name": "Rafal P. Wojda"
+        },
+        {
+          "id": "https://openalex.org/A5033612283",
+          "name": "Cheol-Hee Jo"
+        },
+        {
+          "id": "https://openalex.org/A5052947508",
+          "name": "Shuntaro Inoue"
+        },
+        {
+          "id": "https://openalex.org/A5016094821",
+          "name": "Pedro Ribeiro"
+        },
+        {
+          "id": "https://openalex.org/A5109238204",
+          "name": "Gui-Jia Su"
+        },
+        {
+          "id": "https://openalex.org/A5051611639",
+          "name": "Mostak Mohammad"
+        },
+        {
+          "id": "https://openalex.org/A5091048970",
+          "name": "Himel Barua"
+        },
+        {
+          "id": "https://openalex.org/A5034423437",
+          "name": "Nishanth Gadiyar"
+        },
+        {
+          "id": "https://openalex.org/A5062119928",
+          "name": "Praveen Kumar"
+        },
+        {
+          "id": "https://openalex.org/A5139322424",
+          "name": "Spencer Cochran"
+        },
+        {
+          "id": "https://openalex.org/A5136259553",
+          "name": "Subho Mukherjee"
+        },
+        {
+          "id": "https://openalex.org/A5088950090",
+          "name": "Whit Vinson"
+        },
+        {
+          "id": "https://openalex.org/A5075868662",
+          "name": "Vandana Rallabandi"
+        },
+        {
+          "id": "https://openalex.org/A5059388122",
+          "name": "Shajjad Chowdhury"
+        },
+        {
+          "id": "https://openalex.org/A5000404906",
+          "name": "Burak Ozpineci"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4364374906",
+      "title": "Loss performance of an additively manufactured axial flux machine stator with an eddy-current limiting structure",
+      "year": 2023,
+      "date": "2023-04-11",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5110044422",
+          "name": "Alexander D. Goodall"
+        },
+        {
+          "id": "https://openalex.org/A5034423437",
+          "name": "Nishanth Gadiyar"
+        },
+        {
+          "id": "https://openalex.org/A5000789420",
+          "name": "Eric Loren Severson"
+        },
+        {
+          "id": "https://openalex.org/A5028128064",
+          "name": "Iain Todd"
         }
       ]
     },
@@ -67,6 +163,34 @@
         {
           "id": "https://openalex.org/A5101505871",
           "name": "Bingnan Wang"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4285030661",
+      "title": "Development of an Integrated Electro-Hydraulic Machine to Electrify Off-highway Vehicles",
+      "year": 2022,
+      "date": "2022-07-11",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5034423437",
+          "name": "Nishanth Gadiyar"
+        },
+        {
+          "id": "https://openalex.org/A5042156106",
+          "name": "Garrett R. Bohach"
+        },
+        {
+          "id": "https://openalex.org/A5112342208",
+          "name": "Minal Nahin"
+        },
+        {
+          "id": "https://openalex.org/A5056703522",
+          "name": "James D. Van de Ven"
+        },
+        {
+          "id": "https://openalex.org/A5000789420",
+          "name": "Eric Loren Severson"
         }
       ]
     },
@@ -127,26 +251,18 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4285030661",
-      "title": "Development of an Integrated Electro-Hydraulic Machine to Electrify Off-highway Vehicles",
-      "year": 2022,
-      "date": "2022-07-11",
+      "id": "https://openalex.org/W4388544012",
+      "title": "Design of Electric Machine Windings to Independently Control Multiple Airgap Harmonics",
+      "year": 2023,
+      "date": "2023-11-09",
       "coauthors": [
         {
           "id": "https://openalex.org/A5034423437",
           "name": "Nishanth Gadiyar"
         },
         {
-          "id": "https://openalex.org/A5042156106",
-          "name": "Garrett R. Bohach"
-        },
-        {
-          "id": "https://openalex.org/A5112342208",
-          "name": "Minal Nahin"
-        },
-        {
-          "id": "https://openalex.org/A5056703522",
-          "name": "James D. Van de Ven"
+          "id": "https://openalex.org/A5064929444",
+          "name": "Anvar Khamitov"
         },
         {
           "id": "https://openalex.org/A5000789420",
@@ -155,26 +271,46 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4364374906",
-      "title": "Loss performance of an additively manufactured axial flux machine stator with an eddy-current limiting structure",
-      "year": 2023,
-      "date": "2023-04-11",
+      "id": "https://openalex.org/W7161340809",
+      "title": "Multi-Objective Optimization Framework for the Design of Wireless Power Transfer Systems",
+      "year": 2026,
+      "date": "2026-02-09",
       "coauthors": [
         {
-          "id": "https://openalex.org/A5030674238",
-          "name": "Alexander D. Goodall"
+          "id": "https://openalex.org/A5118648716",
+          "name": "Lidya Mussie Weldehawaryat"
         },
+        {
+          "id": "https://openalex.org/A5136259553",
+          "name": "Subho Mukherjee"
+        },
+        {
+          "id": "https://openalex.org/A5088254237",
+          "name": "Wajiha Shireen"
+        },
+        {
+          "id": "https://openalex.org/A5034423437",
+          "name": "Nishanth Gadiyar"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7168266899",
+      "title": "Brushless Excitation for Wound-field Synchronous Machines using Multi-harmonic Windings",
+      "year": 2026,
+      "date": "2026-06-01",
+      "coauthors": [
         {
           "id": "https://openalex.org/A5034423437",
           "name": "Nishanth Gadiyar"
         },
         {
-          "id": "https://openalex.org/A5000789420",
-          "name": "Eric Loren Severson"
+          "id": "https://openalex.org/A5075868662",
+          "name": "Vandana Rallabandi"
         },
         {
-          "id": "https://openalex.org/A5028128064",
-          "name": "Iain Todd"
+          "id": "https://openalex.org/A5140711433",
+          "name": "Subhajyoti Mukherjee"
         }
       ]
     },
@@ -191,26 +327,6 @@
         {
           "id": "https://openalex.org/A5108279801",
           "name": "Martin Willard Johnson"
-        },
-        {
-          "id": "https://openalex.org/A5000789420",
-          "name": "Eric Loren Severson"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4388544012",
-      "title": "Design of Electric Machine Windings to Independently Control Multiple Airgap Harmonics",
-      "year": 2023,
-      "date": "2023-11-09",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5034423437",
-          "name": "Nishanth Gadiyar"
-        },
-        {
-          "id": "https://openalex.org/A5064929444",
-          "name": "Anvar Khamitov"
         },
         {
           "id": "https://openalex.org/A5000789420",
@@ -291,10 +407,10 @@
       ]
     },
     {
-      "id": "https://openalex.org/W3048255812",
-      "title": "Comparison of Linear and Rotary Electric Machine Topologies for a Hybrid Hydraulic Electric Architecture of Off-Highway Vehicles",
-      "year": 2020,
-      "date": "2020-06-01",
+      "id": "https://openalex.org/W4310450715",
+      "title": "Design of Multiphase Motor Windings for Control of Multiple Airgap Fields",
+      "year": 2022,
+      "date": "2022-10-09",
       "coauthors": [
         {
           "id": "https://openalex.org/A5034423437",
@@ -311,10 +427,10 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4310450715",
-      "title": "Design of Multiphase Motor Windings for Control of Multiple Airgap Fields",
-      "year": 2022,
-      "date": "2022-10-09",
+      "id": "https://openalex.org/W3048255812",
+      "title": "Comparison of Linear and Rotary Electric Machine Topologies for a Hybrid Hydraulic Electric Architecture of Off-Highway Vehicles",
+      "year": 2020,
+      "date": "2020-06-01",
       "coauthors": [
         {
           "id": "https://openalex.org/A5034423437",
@@ -371,50 +487,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4200051544",
-      "title": "Dynamic Modeling and Design of a Radial Hydrostatic Piston Pump for Integrated Pump-Motor",
-      "year": 2021,
-      "date": "2021-10-19",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5112342208",
-          "name": "Minal Nahin"
-        },
-        {
-          "id": "https://openalex.org/A5042156106",
-          "name": "Garrett R. Bohach"
-        },
-        {
-          "id": "https://openalex.org/A5034423437",
-          "name": "Nishanth Gadiyar"
-        },
-        {
-          "id": "https://openalex.org/A5000789420",
-          "name": "Eric Loren Severson"
-        },
-        {
-          "id": "https://openalex.org/A5056703522",
-          "name": "James D. Van de Ven"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4377972164",
-      "title": "Development of a Machine Learning Technique to Accurately Estimate Battery State of Charge",
-      "year": 2022,
-      "date": "2022-12-09",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5083968266",
-          "name": "Varsha Pendyala"
-        },
-        {
-          "id": "https://openalex.org/A5034423437",
-          "name": "Nishanth Gadiyar"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W4412030687",
       "title": "Electromagnetic Modeling of Lattice Structures in Additively Manufactured Electric Machines",
       "year": 2025,
@@ -447,22 +519,30 @@
       ]
     },
     {
-      "id": "https://openalex.org/W7168266899",
-      "title": "Brushless Excitation for Wound-field Synchronous Machines using Multi-harmonic Windings",
-      "year": 2026,
-      "date": "2026-06-01",
+      "id": "https://openalex.org/W4200051544",
+      "title": "Dynamic Modeling and Design of a Radial Hydrostatic Piston Pump for Integrated Pump-Motor",
+      "year": 2021,
+      "date": "2021-10-19",
       "coauthors": [
+        {
+          "id": "https://openalex.org/A5112342208",
+          "name": "Minal Nahin"
+        },
+        {
+          "id": "https://openalex.org/A5042156106",
+          "name": "Garrett R. Bohach"
+        },
         {
           "id": "https://openalex.org/A5034423437",
           "name": "Nishanth Gadiyar"
         },
         {
-          "id": "https://openalex.org/A5075868662",
-          "name": "Vandana Rallabandi"
+          "id": "https://openalex.org/A5000789420",
+          "name": "Eric Loren Severson"
         },
         {
-          "id": "https://openalex.org/A5140711433",
-          "name": "Subhajyoti Mukherjee"
+          "id": "https://openalex.org/A5056703522",
+          "name": "James D. Van de Ven"
         }
       ]
     },
@@ -487,6 +567,34 @@
       ]
     },
     {
+      "id": "https://openalex.org/W4295680099",
+      "title": "Analysis of an Induction Machine Fed by a Space Vector Modulated VSI",
+      "year": 2022,
+      "date": "2022-09-06",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5034423437",
+          "name": "Nishanth Gadiyar"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4377972164",
+      "title": "Development of a Machine Learning Technique to Accurately Estimate Battery State of Charge",
+      "year": 2022,
+      "date": "2022-12-09",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5083968266",
+          "name": "Varsha Pendyala"
+        },
+        {
+          "id": "https://openalex.org/A5034423437",
+          "name": "Nishanth Gadiyar"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W2944082123",
       "title": "Modular HF Link Inverter Topology",
       "year": 2018,
@@ -501,20 +609,8 @@
           "name": "C. Poongothai"
         },
         {
-          "id": "https://openalex.org/A5057426889",
-          "name": "Krishna Vasudevan"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4295680099",
-      "title": "Analysis of an Induction Machine Fed by a Space Vector Modulated VSI",
-      "year": 2022,
-      "date": "2022-09-06",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5034423437",
-          "name": "Nishanth Gadiyar"
+          "id": "https://openalex.org/A5049326382",
+          "name": "K. Vasudevan"
         }
       ]
     },
@@ -535,6 +631,30 @@
         {
           "id": "https://openalex.org/A5072553168",
           "name": "Rohan Rao"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4285783840",
+      "title": "MODELING AND OPTIMIZATION STUDY OF A TIGHTLY INTEGRATED ROTARY ELECTRIC MOTOR-HYDRAULIC PUMP",
+      "year": 2019,
+      "date": "2019-08-08",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5042156106",
+          "name": "Garrett R. Bohach"
+        },
+        {
+          "id": "https://openalex.org/A5034423437",
+          "name": "Nishanth Gadiyar"
+        },
+        {
+          "id": "https://openalex.org/A5000789420",
+          "name": "Eric Loren Severson"
+        },
+        {
+          "id": "https://openalex.org/A5056703522",
+          "name": "James D. Van de Ven"
         }
       ]
     },
@@ -565,12 +685,60 @@
           "name": "Nishanth Gadiyar"
         },
         {
-          "id": "https://openalex.org/A5030674238",
+          "id": "https://openalex.org/A5110044422",
           "name": "Alexander D. Goodall"
         },
         {
           "id": "https://openalex.org/A5000789420",
           "name": "Eric Loren Severson"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7168280540",
+      "title": "Artificial Neural Networks for Electric Machine Efficiency and Flux Map Computation",
+      "year": 2026,
+      "date": "2026-06-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5075868662",
+          "name": "Vandana Rallabandi"
+        },
+        {
+          "id": "https://openalex.org/A5140739945",
+          "name": "Pedro Ribeiro"
+        },
+        {
+          "id": "https://openalex.org/A5034423437",
+          "name": "Nishanth Gadiyar"
+        },
+        {
+          "id": "https://openalex.org/A5000404906",
+          "name": "Burak Ozpineci"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7168281641",
+      "title": "Digital Twin Based Condition Monitoring of LCC-LCC Inductive Power Transfer Systems",
+      "year": 2026,
+      "date": "2026-06-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5118648716",
+          "name": "Lidya Mussie Weldehawaryat"
+        },
+        {
+          "id": "https://openalex.org/A5136259553",
+          "name": "Subho Mukherjee"
+        },
+        {
+          "id": "https://openalex.org/A5088254237",
+          "name": "Wajiha Shireen"
+        },
+        {
+          "id": "https://openalex.org/A5034423437",
+          "name": "Nishanth Gadiyar"
         }
       ]
     }

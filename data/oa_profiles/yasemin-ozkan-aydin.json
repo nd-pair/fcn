@@ -5,10 +5,10 @@
   "openalex_id": "https://openalex.org/A5031304323",
   "openalex_name": "Yasemin Ozkan-Aydin",
   "affiliation": "University of Notre Dame",
-  "works_count": 76,
-  "cited_by_count": 1436,
+  "works_count": 77,
+  "cited_by_count": 1466,
   "photo": "assets/faculty/yasemin-ozkan-aydin.jpeg",
-  "num_works_fetched": 75,
+  "num_works_fetched": 76,
   "works": [
     {
       "id": "https://openalex.org/W3169610371",
@@ -79,6 +79,42 @@
         {
           "id": "https://openalex.org/A5056101663",
           "name": "M. Saad Bhamla"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3025528286",
+      "title": "Material remodeling and unconventional gaits facilitate locomotion of a robophysical rover over granular terrain",
+      "year": 2020,
+      "date": "2020-05-13",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5055834913",
+          "name": "Siddharth Shrivastava"
+        },
+        {
+          "id": "https://openalex.org/A5003694987",
+          "name": "Andras Karsai"
+        },
+        {
+          "id": "https://openalex.org/A5031304323",
+          "name": "Yasemin Ozkan-Aydin"
+        },
+        {
+          "id": "https://openalex.org/A5028965078",
+          "name": "Ross Pettinger"
+        },
+        {
+          "id": "https://openalex.org/A5001457356",
+          "name": "William J. Bluethmann"
+        },
+        {
+          "id": "https://openalex.org/A5112227529",
+          "name": "Robert O. Ambrose"
+        },
+        {
+          "id": "https://openalex.org/A5078622216",
+          "name": "Daniel I. Goldman"
         }
       ]
     },
@@ -159,38 +195,34 @@
       ]
     },
     {
-      "id": "https://openalex.org/W3025528286",
-      "title": "Material remodeling and unconventional gaits facilitate locomotion of a robophysical rover over granular terrain",
-      "year": 2020,
-      "date": "2020-05-13",
+      "id": "https://openalex.org/W4407556905",
+      "title": "Grand challenges for burrowing soft robots",
+      "year": 2025,
+      "date": "2025-02-13",
       "coauthors": [
         {
-          "id": "https://openalex.org/A5055834913",
-          "name": "Siddharth Shrivastava"
+          "id": "https://openalex.org/A5136752732",
+          "name": "Caitlin L. Le"
         },
         {
-          "id": "https://openalex.org/A5003694987",
-          "name": "Andras Karsai"
+          "id": "https://openalex.org/A5009175888",
+          "name": "Osman Do\u011fan Yirmibe\u015fo\u011flu"
+        },
+        {
+          "id": "https://openalex.org/A5034900098",
+          "name": "Sean Even"
+        },
+        {
+          "id": "https://openalex.org/A5057164678",
+          "name": "Trevor L. Buckner"
         },
         {
           "id": "https://openalex.org/A5031304323",
           "name": "Yasemin Ozkan-Aydin"
         },
         {
-          "id": "https://openalex.org/A5028965078",
-          "name": "Ross Pettinger"
-        },
-        {
-          "id": "https://openalex.org/A5001457356",
-          "name": "William J. Bluethmann"
-        },
-        {
-          "id": "https://openalex.org/A5112227529",
-          "name": "Robert O. Ambrose"
-        },
-        {
-          "id": "https://openalex.org/A5078622216",
-          "name": "Daniel I. Goldman"
+          "id": "https://openalex.org/A5010640110",
+          "name": "Rebecca K. Kramer-Bottiglio"
         }
       ]
     },
@@ -223,82 +255,10 @@
       ]
     },
     {
-      "id": "https://openalex.org/W3049466639",
-      "title": "Stretchable Nanocomposite Sensors, Nanomembrane Interconnectors, and Wireless Electronics toward Feedback\u2013Loop Control of a Soft Earthworm Robot",
-      "year": 2020,
-      "date": "2020-08-14",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5015499663",
-          "name": "Riccardo Goldoni"
-        },
-        {
-          "id": "https://openalex.org/A5031304323",
-          "name": "Yasemin Ozkan-Aydin"
-        },
-        {
-          "id": "https://openalex.org/A5024221774",
-          "name": "Yun\u2010Soung Kim"
-        },
-        {
-          "id": "https://openalex.org/A5100701422",
-          "name": "Jongsu Kim"
-        },
-        {
-          "id": "https://openalex.org/A5061000719",
-          "name": "Nathan Zavanelli"
-        },
-        {
-          "id": "https://openalex.org/A5028049657",
-          "name": "Musa Mahmood"
-        },
-        {
-          "id": "https://openalex.org/A5032514527",
-          "name": "Bangyuan Liu"
-        },
-        {
-          "id": "https://openalex.org/A5044726844",
-          "name": "Frank L. Hammond"
-        },
-        {
-          "id": "https://openalex.org/A5078622216",
-          "name": "Daniel I. Goldman"
-        },
-        {
-          "id": "https://openalex.org/A5061802675",
-          "name": "Woon\u2010Hong Yeo"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W3036262498",
-      "title": "A systematic approach to creating terrain-capable hybrid soft/hard myriapod robots",
-      "year": 2020,
-      "date": "2020-05-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5031304323",
-          "name": "Yasemin Ozkan-Aydin"
-        },
-        {
-          "id": "https://openalex.org/A5082871520",
-          "name": "Baxi Chong"
-        },
-        {
-          "id": "https://openalex.org/A5075789903",
-          "name": "Enes Ayd\u0131n"
-        },
-        {
-          "id": "https://openalex.org/A5078622216",
-          "name": "Daniel I. Goldman"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W4229457810",
       "title": "A general locomotion control framework for multi-legged locomotors",
       "year": 2022,
-      "date": "2022-05-09",
+      "date": "2022-06-16",
       "coauthors": [
         {
           "id": "https://openalex.org/A5082871520",
@@ -367,10 +327,162 @@
       ]
     },
     {
+      "id": "https://openalex.org/W4394564142",
+      "title": "Soft Wrist Exosuit Actuated by Fabric Pneumatic Artificial Muscles",
+      "year": 2024,
+      "date": "2024-04-08",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5091946633",
+          "name": "Katalin Sch\u00e4ffer"
+        },
+        {
+          "id": "https://openalex.org/A5031304323",
+          "name": "Yasemin Ozkan-Aydin"
+        },
+        {
+          "id": "https://openalex.org/A5062756806",
+          "name": "Margaret M. Coad"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4408218047",
+      "title": "Embodied design for enhanced flipper-based locomotion in complex terrains",
+      "year": 2025,
+      "date": "2025-03-05",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5031304323",
+          "name": "Yasemin Ozkan-Aydin"
+        },
+        {
+          "id": "https://openalex.org/A5012726821",
+          "name": "Nnamdi Chikere"
+        },
+        {
+          "id": "https://openalex.org/A5160577637",
+          "name": "John Mcelroy"
+        },
+        {
+          "id": "https://openalex.org/A5031304323",
+          "name": "Yasemin Ozkan-Aydin"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7148434313",
+      "title": "Embodied Intelligence through Appendages in Biology and Robotics",
+      "year": 2026,
+      "date": "2026-03-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5120579566",
+          "name": "Azhang Nazaripouya"
+        },
+        {
+          "id": "https://openalex.org/A5012726821",
+          "name": "Nnamdi Chikere"
+        },
+        {
+          "id": "https://openalex.org/A5031304323",
+          "name": "Yasemin Ozkan-Aydin"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3049466639",
+      "title": "Stretchable Nanocomposite Sensors, Nanomembrane Interconnectors, and Wireless Electronics toward Feedback\u2013Loop Control of a Soft Earthworm Robot",
+      "year": 2020,
+      "date": "2020-08-14",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5015499663",
+          "name": "Riccardo Goldoni"
+        },
+        {
+          "id": "https://openalex.org/A5031304323",
+          "name": "Yasemin Ozkan-Aydin"
+        },
+        {
+          "id": "https://openalex.org/A5024221774",
+          "name": "Yun\u2010Soung Kim"
+        },
+        {
+          "id": "https://openalex.org/A5100701422",
+          "name": "Jongsu Kim"
+        },
+        {
+          "id": "https://openalex.org/A5061000719",
+          "name": "Nathan Zavanelli"
+        },
+        {
+          "id": "https://openalex.org/A5028049657",
+          "name": "Musa Mahmood"
+        },
+        {
+          "id": "https://openalex.org/A5032514527",
+          "name": "Bangyuan Liu"
+        },
+        {
+          "id": "https://openalex.org/A5044726844",
+          "name": "Frank L. Hammond"
+        },
+        {
+          "id": "https://openalex.org/A5078622216",
+          "name": "Daniel I. Goldman"
+        },
+        {
+          "id": "https://openalex.org/A5061802675",
+          "name": "Woon\u2010Hong Yeo"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4412708550",
+      "title": "A bio-inspired adjustable posture quadruped robot with laterally undulating spine for terradynamically challenging environments",
+      "year": 2025,
+      "date": "2025-07-25",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5063375023",
+          "name": "Saurav Kumar Dutta"
+        },
+        {
+          "id": "https://openalex.org/A5031304323",
+          "name": "Yasemin Ozkan-Aydin"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3036262498",
+      "title": "A systematic approach to creating terrain-capable hybrid soft/hard myriapod robots",
+      "year": 2020,
+      "date": "2020-05-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5031304323",
+          "name": "Yasemin Ozkan-Aydin"
+        },
+        {
+          "id": "https://openalex.org/A5082871520",
+          "name": "Baxi Chong"
+        },
+        {
+          "id": "https://openalex.org/A5075789903",
+          "name": "Enes Ayd\u0131n"
+        },
+        {
+          "id": "https://openalex.org/A5078622216",
+          "name": "Daniel I. Goldman"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W3198160687",
       "title": "Lateral bending and buckling aids biological and robotic earthworm anchoring and locomotion",
       "year": 2021,
-      "date": "2021-09-08",
+      "date": "2021-11-30",
       "coauthors": [
         {
           "id": "https://openalex.org/A5031304323",
@@ -495,62 +607,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4394564142",
-      "title": "Soft Wrist Exosuit Actuated by Fabric Pneumatic Artificial Muscles",
-      "year": 2024,
-      "date": "2024-04-08",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5091946633",
-          "name": "Katalin Sch\u00e4ffer"
-        },
-        {
-          "id": "https://openalex.org/A5031304323",
-          "name": "Yasemin Ozkan-Aydin"
-        },
-        {
-          "id": "https://openalex.org/A5062756806",
-          "name": "Margaret M. Coad"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2946908456",
-      "title": "Nutation Aids Heterogeneous Substrate Exploration in a Robophysical Root",
-      "year": 2019,
-      "date": "2019-04-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5031304323",
-          "name": "Yasemin Ozkan-Aydin"
-        },
-        {
-          "id": "https://openalex.org/A5050530370",
-          "name": "Mason Murray-Cooper"
-        },
-        {
-          "id": "https://openalex.org/A5075789903",
-          "name": "Enes Ayd\u0131n"
-        },
-        {
-          "id": "https://openalex.org/A5041821078",
-          "name": "Erin N. McCaskey"
-        },
-        {
-          "id": "https://openalex.org/A5059463904",
-          "name": "Nicholas D. Naclerio"
-        },
-        {
-          "id": "https://openalex.org/A5088329417",
-          "name": "Elliot Wright Hawkes"
-        },
-        {
-          "id": "https://openalex.org/A5078622216",
-          "name": "Daniel I. Goldman"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W4405934979",
       "title": "Adaptive, Rapid, and Stable Trident Robotic Gripper: A Bistable Tensegrity Structure Implementation",
       "year": 2024,
@@ -591,90 +647,6 @@
         {
           "id": "https://openalex.org/A5056059212",
           "name": "Jianing Wu"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4392405426",
-      "title": "Utilizing Bioinspired Soft Modular Appendages for Grasping and Locomotion in Multi-Legged Robots on Ground and Underwater",
-      "year": 2024,
-      "date": "2024-03-04",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5018352007",
-          "name": "Abu Nayem Md. Asraf Siddiquee"
-        },
-        {
-          "id": "https://openalex.org/A5031304323",
-          "name": "Yasemin Ozkan-Aydin"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4407556905",
-      "title": "Grand challenges for burrowing soft robots",
-      "year": 2025,
-      "date": "2025-02-13",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5009175888",
-          "name": "Osman Do\u011fan Yirmibe\u015fo\u011flu"
-        },
-        {
-          "id": "https://openalex.org/A5034900098",
-          "name": "Sean Even"
-        },
-        {
-          "id": "https://openalex.org/A5057164678",
-          "name": "Trevor L. Buckner"
-        },
-        {
-          "id": "https://openalex.org/A5031304323",
-          "name": "Yasemin Ozkan-Aydin"
-        },
-        {
-          "id": "https://openalex.org/A5010640110",
-          "name": "Rebecca K. Kramer-Bottiglio"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4408218047",
-      "title": "Embodied design for enhanced flipper-based locomotion in complex terrains",
-      "year": 2025,
-      "date": "2025-03-05",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5031304323",
-          "name": "Yasemin Ozkan-Aydin"
-        },
-        {
-          "id": "https://openalex.org/A5116414658",
-          "name": "Nnamdi Chikere"
-        },
-        {
-          "id": "https://openalex.org/A5160577637",
-          "name": "John Mcelroy"
-        },
-        {
-          "id": "https://openalex.org/A5031304323",
-          "name": "Yasemin Ozkan-Aydin"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4412708550",
-      "title": "A bio-inspired adjustable posture quadruped robot with laterally undulating spine for terradynamically challenging environments",
-      "year": 2025,
-      "date": "2025-07-25",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5063375023",
-          "name": "Saurav Kumar Dutta"
-        },
-        {
-          "id": "https://openalex.org/A5031304323",
-          "name": "Yasemin Ozkan-Aydin"
         }
       ]
     },
@@ -739,6 +711,22 @@
       ]
     },
     {
+      "id": "https://openalex.org/W4392405426",
+      "title": "Utilizing Bioinspired Soft Modular Appendages for Grasping and Locomotion in Multi-Legged Robots on Ground and Underwater",
+      "year": 2024,
+      "date": "2024-03-04",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5018352007",
+          "name": "Abu Nayem Md. Asraf Siddiquee"
+        },
+        {
+          "id": "https://openalex.org/A5031304323",
+          "name": "Yasemin Ozkan-Aydin"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W2896038246",
       "title": "Physics approaches to natural locomotion: Every robot is an experiment",
       "year": 2018,
@@ -770,11 +758,15 @@
       "id": "https://openalex.org/W3189852382",
       "title": "A minimal robophysical model of quadriflagellate self-propulsion",
       "year": 2021,
-      "date": "2021-08-06",
+      "date": "2021-09-01",
       "coauthors": [
         {
           "id": "https://openalex.org/A5085765881",
           "name": "Kelimar Diaz"
+        },
+        {
+          "id": "https://openalex.org/A5025379519",
+          "name": "Tommie L. Robinson"
         },
         {
           "id": "https://openalex.org/A5031304323",
@@ -791,6 +783,46 @@
         {
           "id": "https://openalex.org/A5031324391",
           "name": "Kirsty Y. Wan"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4389666140",
+      "title": "Locomotion and Obstacle Avoidance of a Worm-Like Soft Robot",
+      "year": 2023,
+      "date": "2023-10-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5034900098",
+          "name": "Sean Even"
+        },
+        {
+          "id": "https://openalex.org/A5031304323",
+          "name": "Yasemin Ozkan-Aydin"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4416117953",
+      "title": "Flagellar swimming at low Reynolds numbers: zoospore-inspired robotic swimmers with dual flagella for high-speed locomotion",
+      "year": 2025,
+      "date": "2025-11-28",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5012726821",
+          "name": "Nnamdi Chikere"
+        },
+        {
+          "id": "https://openalex.org/A5115087094",
+          "name": "Sofia Lozano Voticky"
+        },
+        {
+          "id": "https://openalex.org/A5090066042",
+          "name": "Quang D. Tran"
+        },
+        {
+          "id": "https://openalex.org/A5031304323",
+          "name": "Yasemin Ozkan-Aydin"
         }
       ]
     },
@@ -822,7 +854,7 @@
       "id": "https://openalex.org/W2735411003",
       "title": "Geometric Mechanics Applied to Tetrapod Locomotion on Granular Media",
       "year": 2017,
-      "date": "2017-07-15",
+      "date": "2017-07-16",
       "coauthors": [
         {
           "id": "https://openalex.org/A5031304323",
@@ -867,18 +899,38 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4389666140",
-      "title": "Locomotion and Obstacle Avoidance of a Worm-Like Soft Robot",
-      "year": 2023,
-      "date": "2023-10-01",
+      "id": "https://openalex.org/W2946908456",
+      "title": "Nutation Aids Heterogeneous Substrate Exploration in a Robophysical Root",
+      "year": 2019,
+      "date": "2019-04-01",
       "coauthors": [
-        {
-          "id": "https://openalex.org/A5034900098",
-          "name": "Sean Even"
-        },
         {
           "id": "https://openalex.org/A5031304323",
           "name": "Yasemin Ozkan-Aydin"
+        },
+        {
+          "id": "https://openalex.org/A5050530370",
+          "name": "Mason Murray-Cooper"
+        },
+        {
+          "id": "https://openalex.org/A5075789903",
+          "name": "Enes Ayd\u0131n"
+        },
+        {
+          "id": "https://openalex.org/A5041821078",
+          "name": "Erin N. McCaskey"
+        },
+        {
+          "id": "https://openalex.org/A5059463904",
+          "name": "Nicholas D. Naclerio"
+        },
+        {
+          "id": "https://openalex.org/A5088329417",
+          "name": "Elliot Wright Hawkes"
+        },
+        {
+          "id": "https://openalex.org/A5078622216",
+          "name": "Daniel I. Goldman"
         }
       ]
     },
@@ -943,22 +995,14 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4389668019",
-      "title": "Stable Real-Time Feedback Control of a Pneumatic Soft Robot",
-      "year": 2023,
-      "date": "2023-10-01",
+      "id": "https://openalex.org/W4392642104",
+      "title": "Harnessing Flagella Dynamics for Enhanced Robot Locomotion at Low Reynolds Number",
+      "year": 2024,
+      "date": "2024-03-11",
       "coauthors": [
         {
-          "id": "https://openalex.org/A5034900098",
-          "name": "Sean Even"
-        },
-        {
-          "id": "https://openalex.org/A5056147954",
-          "name": "Tongjia Zheng"
-        },
-        {
-          "id": "https://openalex.org/A5045445273",
-          "name": "Hai Lin"
+          "id": "https://openalex.org/A5012726821",
+          "name": "Nnamdi Chikere"
         },
         {
           "id": "https://openalex.org/A5031304323",
@@ -991,46 +1035,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4392642104",
-      "title": "Harnessing Flagella Dynamics for Enhanced Robot Locomotion at Low Reynolds Number",
-      "year": 2024,
-      "date": "2024-03-11",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5012726821",
-          "name": "Nnamdi Chikere"
-        },
-        {
-          "id": "https://openalex.org/A5031304323",
-          "name": "Yasemin Ozkan-Aydin"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4416117953",
-      "title": "Flagellar swimming at low Reynolds numbers: zoospore-inspired robotic swimmers with dual flagella for high-speed locomotion",
-      "year": 2025,
-      "date": "2025-11-11",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5012726821",
-          "name": "Nnamdi Chikere"
-        },
-        {
-          "id": "https://openalex.org/A5115087094",
-          "name": "Sofia Lozano Voticky"
-        },
-        {
-          "id": "https://openalex.org/A5090066042",
-          "name": "Quang D. Tran"
-        },
-        {
-          "id": "https://openalex.org/A5031304323",
-          "name": "Yasemin Ozkan-Aydin"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W2015817385",
       "title": "Modeling the Compliance of a Variable Stiffness C-Shaped Leg Using Castigliano\u2019s Theorem",
       "year": 2010,
@@ -1051,6 +1055,78 @@
         {
           "id": "https://openalex.org/A5082032878",
           "name": "Daniel E. Koditschek"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4414430529",
+      "title": "Robust maneuverability in flipper-based systems across complex terrains",
+      "year": 2025,
+      "date": "2025-10-15",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5012726821",
+          "name": "Nnamdi Chikere"
+        },
+        {
+          "id": "https://openalex.org/A5007020673",
+          "name": "Frank E. Fish"
+        },
+        {
+          "id": "https://openalex.org/A5031304323",
+          "name": "Yasemin Ozkan-Aydin"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4389668019",
+      "title": "Stable Real-Time Feedback Control of a Pneumatic Soft Robot",
+      "year": 2023,
+      "date": "2023-10-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5034900098",
+          "name": "Sean Even"
+        },
+        {
+          "id": "https://openalex.org/A5056147954",
+          "name": "Tongjia Zheng"
+        },
+        {
+          "id": "https://openalex.org/A5045445273",
+          "name": "Hai Lin"
+        },
+        {
+          "id": "https://openalex.org/A5031304323",
+          "name": "Yasemin Ozkan-Aydin"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1993162280",
+      "title": "Optimal control of a half-circular compliant legged monopod",
+      "year": 2014,
+      "date": "2014-09-27",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5031304323",
+          "name": "Yasemin Ozkan-Aydin"
+        },
+        {
+          "id": "https://openalex.org/A5068719239",
+          "name": "Af\u015far Saranl\u0131"
+        },
+        {
+          "id": "https://openalex.org/A5076987817",
+          "name": "Yi\u011fit Yaz\u0131c\u0131o\u011flu"
+        },
+        {
+          "id": "https://openalex.org/A5071461538",
+          "name": "Uluc\u0323 Saranl\u0131"
+        },
+        {
+          "id": "https://openalex.org/A5013005701",
+          "name": "Kemal Leblebicio\u011flu"
         }
       ]
     },
@@ -1083,26 +1159,6 @@
         {
           "id": "https://openalex.org/A5078622216",
           "name": "Daniel I. Goldman"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W1933039687",
-      "title": "Struggles For Integration Of The Technologies Into Learning Environment In Turkey",
-      "year": 2009,
-      "date": "2009-07-27",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5075285873",
-          "name": "Hasan Karal"
-        },
-        {
-          "id": "https://openalex.org/A5031304323",
-          "name": "Yasemin Ozkan-Aydin"
-        },
-        {
-          "id": "https://openalex.org/A5015368686",
-          "name": "\u00d6mer Faruk Ursava\u015f"
         }
       ]
     },
@@ -1175,6 +1231,26 @@
       ]
     },
     {
+      "id": "https://openalex.org/W1933039687",
+      "title": "Struggles For Integration Of The Technologies Into Learning Environment In Turkey",
+      "year": 2009,
+      "date": "2009-07-27",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5075285873",
+          "name": "Hasan Karal"
+        },
+        {
+          "id": "https://openalex.org/A5031304323",
+          "name": "Yasemin Ozkan-Aydin"
+        },
+        {
+          "id": "https://openalex.org/A5015368686",
+          "name": "\u00d6mer Faruk Ursava\u015f"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W4288430363",
       "title": "Robotic swimming in curved space via geometric phase",
       "year": 2022,
@@ -1215,70 +1291,26 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4414430529",
-      "title": "Robust maneuverability in flipper-based systems across complex terrains",
-      "year": 2025,
-      "date": "2025-09-23",
+      "id": "https://openalex.org/W4403705537",
+      "title": "A variational approach to geometric mechanics for undulating robotic locomotion",
+      "year": 2024,
+      "date": "2024-09-17",
       "coauthors": [
         {
-          "id": "https://openalex.org/A5012726821",
-          "name": "Nnamdi Chikere"
+          "id": "https://openalex.org/A5034900098",
+          "name": "Sean Even"
         },
         {
-          "id": "https://openalex.org/A5007020673",
-          "name": "Frank E. Fish"
+          "id": "https://openalex.org/A5114387340",
+          "name": "Cora Keogh"
         },
-        {
-          "id": "https://openalex.org/A5031304323",
-          "name": "Yasemin Ozkan-Aydin"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W1993162280",
-      "title": "Optimal control of a half-circular compliant legged monopod",
-      "year": 2014,
-      "date": "2014-09-27",
-      "coauthors": [
         {
           "id": "https://openalex.org/A5031304323",
           "name": "Yasemin Ozkan-Aydin"
         },
         {
-          "id": "https://openalex.org/A5068719239",
-          "name": "Af\u015far Saranl\u0131"
-        },
-        {
-          "id": "https://openalex.org/A5076987817",
-          "name": "Yi\u011fit Yaz\u0131c\u0131o\u011flu"
-        },
-        {
-          "id": "https://openalex.org/A5071461538",
-          "name": "Uluc\u0323 Saranl\u0131"
-        },
-        {
-          "id": "https://openalex.org/A5013005701",
-          "name": "Kemal Leblebicio\u011flu"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W7148434313",
-      "title": "Embodied Intelligence through Appendages in Biology and Robotics",
-      "year": 2026,
-      "date": "2026-03-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5120579566",
-          "name": "Azhang Nazaripouya"
-        },
-        {
-          "id": "https://openalex.org/A5012726821",
-          "name": "Nnamdi Chikere"
-        },
-        {
-          "id": "https://openalex.org/A5031304323",
-          "name": "Yasemin Ozkan-Aydin"
+          "id": "https://openalex.org/A5053773781",
+          "name": "Peter Schr\u00f6der"
         }
       ]
     },
@@ -1295,6 +1327,26 @@
         {
           "id": "https://openalex.org/A5013005701",
           "name": "Kemal Leblebicio\u011flu"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4364383455",
+      "title": "Design of Soft, Modular Appendages for a Bio-inspired Multi-Legged Terrestrial Robot",
+      "year": 2023,
+      "date": "2023-04-09",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5018352007",
+          "name": "Abu Nayem Md. Asraf Siddiquee"
+        },
+        {
+          "id": "https://openalex.org/A5065226221",
+          "name": "Benjamin Colfer"
+        },
+        {
+          "id": "https://openalex.org/A5031304323",
+          "name": "Yasemin Ozkan-Aydin"
         }
       ]
     },
@@ -1371,50 +1423,6 @@
         {
           "id": "https://openalex.org/A5078622216",
           "name": "Daniel I. Goldman"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4364383455",
-      "title": "Design of Soft, Modular Appendages for a Bio-inspired Multi-Legged Terrestrial Robot",
-      "year": 2023,
-      "date": "2023-04-09",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5018352007",
-          "name": "Abu Nayem Md. Asraf Siddiquee"
-        },
-        {
-          "id": "https://openalex.org/A5065226221",
-          "name": "Benjamin Colfer"
-        },
-        {
-          "id": "https://openalex.org/A5031304323",
-          "name": "Yasemin Ozkan-Aydin"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4403705537",
-      "title": "A variational approach to geometric mechanics for undulating robotic locomotion",
-      "year": 2024,
-      "date": "2024-09-17",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5034900098",
-          "name": "Sean Even"
-        },
-        {
-          "id": "https://openalex.org/A5114387340",
-          "name": "Cora Keogh"
-        },
-        {
-          "id": "https://openalex.org/A5031304323",
-          "name": "Yasemin Ozkan-Aydin"
-        },
-        {
-          "id": "https://openalex.org/A5053773781",
-          "name": "Peter Schr\u00f6der"
         }
       ]
     },
@@ -1843,51 +1851,15 @@
       ]
     },
     {
-      "id": "https://openalex.org/W3015313897",
-      "title": "Self-propulsion on spandex: toward a robotic analog gravity system.",
-      "year": 2020,
-      "date": "2020-04-07",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5058768287",
-          "name": "Shengkai Li"
-        },
-        {
-          "id": "https://openalex.org/A5031304323",
-          "name": "Yasemin Ozkan-Aydin"
-        },
-        {
-          "id": "https://openalex.org/A5013353292",
-          "name": "Gabriella H. Small"
-        },
-        {
-          "id": "https://openalex.org/A5076950012",
-          "name": "Charles Xiao"
-        },
-        {
-          "id": "https://openalex.org/A5030457024",
-          "name": "Jennifer M. Rieser"
-        },
-        {
-          "id": "https://openalex.org/A5051842283",
-          "name": "Hussain N. Gynai"
-        },
-        {
-          "id": "https://openalex.org/A5057049811",
-          "name": "Pablo Laguna"
-        },
-        {
-          "id": "https://openalex.org/A5078622216",
-          "name": "Daniel I. Goldman"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W3028313729",
       "title": "Gait coordination and hydrodynamic performance of a quadriflagellate robophysical model",
       "year": 2020,
       "date": "2020-03-06",
       "coauthors": [
+        {
+          "id": "https://openalex.org/A5159917208",
+          "name": "Tommie Robinson"
+        },
         {
           "id": "https://openalex.org/A5085765881",
           "name": "Kelimar Diaz"
@@ -1899,46 +1871,6 @@
         {
           "id": "https://openalex.org/A5031324391",
           "name": "Kirsty Y. Wan"
-        },
-        {
-          "id": "https://openalex.org/A5078622216",
-          "name": "Daniel I. Goldman"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W3093223294",
-      "title": "Self-propulsion on spandex: general relativity inspired robot interaction dynamics in deformable environments",
-      "year": 2020,
-      "date": "2020-04-07",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5058768287",
-          "name": "Shengkai Li"
-        },
-        {
-          "id": "https://openalex.org/A5031304323",
-          "name": "Yasemin Ozkan-Aydin"
-        },
-        {
-          "id": "https://openalex.org/A5013353292",
-          "name": "Gabriella H. Small"
-        },
-        {
-          "id": "https://openalex.org/A5076950012",
-          "name": "Charles Xiao"
-        },
-        {
-          "id": "https://openalex.org/A5030457024",
-          "name": "Jennifer M. Rieser"
-        },
-        {
-          "id": "https://openalex.org/A5051842283",
-          "name": "Hussain N. Gynai"
-        },
-        {
-          "id": "https://openalex.org/A5057049811",
-          "name": "Pablo Laguna"
         },
         {
           "id": "https://openalex.org/A5078622216",
@@ -2197,6 +2129,10 @@
           "name": "Kelimar Diaz"
         },
         {
+          "id": "https://openalex.org/A5159917208",
+          "name": "Tommie Robinson"
+        },
+        {
           "id": "https://openalex.org/A5031304323",
           "name": "Yasemin Ozkan-Aydin"
         },
@@ -2237,8 +2173,16 @@
           "name": "Merve Atasever"
         },
         {
+          "id": "https://openalex.org/A5114729088",
+          "name": "Ali Okhovat"
+        },
+        {
           "id": "https://openalex.org/A5120579566",
           "name": "Azhang Nazaripouya"
+        },
+        {
+          "id": "https://openalex.org/A5125163620",
+          "name": "John Nisbet"
         },
         {
           "id": "https://openalex.org/A5120679123",
@@ -2291,6 +2235,78 @@
         {
           "id": "https://openalex.org/A5012726821",
           "name": "Nnamdi Chikere"
+        },
+        {
+          "id": "https://openalex.org/A5031304323",
+          "name": "Yasemin Ozkan-Aydin"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7238763979",
+      "title": "Maneuverability of an SMA-Embedded Soft/Rigid (Hybrid) Flagellated Swimmer in a Viscous Environment",
+      "year": 2026,
+      "date": "2026-09-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5163718509",
+          "name": "Elif Pinar Aydin"
+        },
+        {
+          "id": "https://openalex.org/A5031304323",
+          "name": "Yasemin Ozkan-Aydin"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7238846847",
+      "title": "Design and Iterative Evaluation of a Sea Star-Inspired Robot with Autonomous Rays",
+      "year": 2026,
+      "date": "2026-09-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5163907821",
+          "name": "Asraf Siddiquee"
+        },
+        {
+          "id": "https://openalex.org/A5087284032",
+          "name": "Mart\u00edn Castillo Gonz\u00e1lez"
+        },
+        {
+          "id": "https://openalex.org/A5111362658",
+          "name": "Vanessa Utama"
+        },
+        {
+          "id": "https://openalex.org/A5107199375",
+          "name": "Zhu Yuhan"
+        },
+        {
+          "id": "https://openalex.org/A5031304323",
+          "name": "Yasemin Ozkan-Aydin"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7238880587",
+      "title": "Topology and Coordination Govern Reconfigurable Multi-Module Robot Locomotion in Highly Viscous Environments",
+      "year": 2026,
+      "date": "2026-09-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5012726821",
+          "name": "Nnamdi Chikere"
+        },
+        {
+          "id": "https://openalex.org/A5163820602",
+          "name": "Winston Tumbelaka"
+        },
+        {
+          "id": "https://openalex.org/A5164012638",
+          "name": "Kieran Cosden"
+        },
+        {
+          "id": "https://openalex.org/A5163729842",
+          "name": "Gus Hann"
         },
         {
           "id": "https://openalex.org/A5031304323",
