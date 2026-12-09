@@ -1,0 +1,62 @@
+{
+  "title": "Faculty Collaboration Network",
+  "description": "Who co-authors with whom across the faculty of the Physical AI and Robotics Initiative at the University of Notre Dame, drawn from OpenAlex.",
+  "nav_current": "../people.html",
+  "head": "<script src=\"https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js\" defer></script>\n"
+}
+---
+  <main id="content" class="site-content">
+    <div class="page-header">
+      <div class="page-title-wrapper">
+        <nav aria-label="Breadcrumbs" class="breadcrumbs"><ol><li><a href="../">Home</a></li><li><a href="../people.html">People</a></li><li aria-current="page">Collaboration network</li></ol></nav>
+        <h1 class="page-title page-title--sm">Faculty Collaboration Network</h1>
+        <p class="page-lede" id="subtitle">Who co-authors with whom. Each node is a faculty member;
+          each link&rsquo;s thickness and number is how many papers the two have written together.</p>
+      </div>
+    </div>
+
+    <div class="page-secondary full-width">
+      <section class="section" aria-label="The network">
+<div class="fcn" id="app" hidden>
+  <div class="controls" role="group" aria-label="Network display options">
+    <label><input type="checkbox" id="tLabels" checked> names</label>
+    <label><input type="checkbox" id="tEdgeLabels" checked> edge weights</label>
+    <label><input type="checkbox" id="tIsolates" checked> show unconnected faculty</label>
+    <span class="legend" id="legend"></span>
+  </div>
+  <div class="wrap">
+    <div id="graph">
+      <div id="tip"></div>
+      <div id="timeline" hidden>
+        <button id="tlPlay" title="Play / pause">▶</button>
+        <div class="tl-slider">
+          <div class="track"></div><div class="fill" id="tlFill"></div><div class="ticks" id="tlTicks"></div>
+          <input type="range" id="tlLow" min="2020" max="2026" value="2020" step="any" aria-label="Start year" />
+          <input type="range" id="tlHigh" min="2020" max="2026" value="2026" step="any" aria-label="End year" />
+        </div>
+        <span class="tl-label" id="tlLabel"></span>
+      </div>
+    </div>
+    <aside>
+      <div id="detail" hidden></div>
+      <div id="overview">
+        <h2>Recent collaborations</h2>
+        <ol id="news"></ol>
+        <h2>Overview</h2>
+        <div id="stats"></div>
+        <h2>Strongest collaborations</h2>
+        <p class="fcn-hint">Click a row (or an edge number) to list the shared papers.</p>
+        <table><thead><tr><th>Faculty pair</th><th class="w">papers</th></tr></thead><tbody id="edgeTable"></tbody></table>
+        <h2>Most collaborative</h2>
+        <table><thead><tr><th>Faculty</th><th class="w">co-auth.</th></tr></thead><tbody id="nodeTable"></tbody></table>
+        <div class="foot" id="foot"></div>
+      </div>
+    </aside>
+  </div>
+</div>
+        <p class="fcn-note">Select an edge number to list the shared papers. The same figures are
+          listed, in reading order, under &ldquo;Strongest collaborations&rdquo; and &ldquo;Most
+          collaborative&rdquo;.</p>
+      </section>
+    </div>
+  </main>

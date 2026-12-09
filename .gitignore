@@ -6,3 +6,4 @@ venv/
 _site/
 data/scholar_profiles/
 node_modules
+.theme/

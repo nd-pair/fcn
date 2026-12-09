@@ -1,144 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<link rel="preconnect" href="https://conductor.nd.edu">
+<link rel="preconnect" href="https://static.nd.edu" crossorigin>
 <title>Faculty Collaboration Network | Physical AI and Robotics Initiative | University of Notre Dame</title>
-<meta property="og:description" name="description" content="Who co-authors with whom across the faculty of the Physical AI and Robotics Initiative at the University of Notre Dame, drawn from OpenAlex." />
-<meta name="author" content="Physical AI and Robotics Initiative, University of Notre Dame" />
-<meta property="og:title" content="Faculty Collaboration Network" />
-<meta property="og:site_name" content="Physical AI and Robotics Initiative" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://nd-pair.github.io/fcn/" />
-<link rel="canonical" href="https://nd-pair.github.io/fcn/" />
-<link rel="preconnect" href="https://conductor.nd.edu" />
-<link rel="preconnect" href="https://static.nd.edu" crossorigin />
-<link rel="icon" href="https://static.nd.edu/images/monogram/monogram.svg" type="image/svg+xml" />
-<link rel="apple-touch-icon" href="https://static.nd.edu/images/webclips/default/webclip-180.png" />
-<!-- The University's web theme, for the brand palette and type. This page is an
-     internal application, which the web standards exempt from the prescriptive
-     page layout, so the theme is used for branding rather than for chrome.
-     https://onmessage.nd.edu/university-branding/website-requirements/ -->
-<link rel="stylesheet" href="https://conductor.nd.edu/stylesheets/themes/ndt/4.0/ndt.css" />
-<style>
-  /* Colours come from the Web Theme's own tokens rather than hand-picked hexes, so
-     this page uses the real brand palette. Gold is a graphic colour only: on white
-     it reaches 3:1, which carries a line or a slider but not body text, so anything
-     readable uses the theme's ink and link colours. */
-  :root{
-    --nd-navy:var(--brand-blue); --nd-navy-2:var(--brand-blue-light);
-    --nd-gold:var(--brand-gold-bright); --nd-gold-2:var(--brand-gold-dark);
-    --bg:var(--warm-white); --panel:var(--white); --ink:var(--text-primary);
-    --muted:var(--text-secondary); --line:var(--gray-extra-light);
-  }
-  *{box-sizing:border-box}
-  html,body{margin:0;height:100%;background:var(--bg);color:var(--ink)}
-  header{padding:14px 22px 12px;border-bottom:1px solid var(--line);background:var(--panel)}
-  .brandbar{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-  .brandbar .mark svg{display:block;height:44px;width:auto;fill:var(--brand-blue)}
-  .brandbar .mark svg .shield{fill:var(--brand-gold)}
-  .brandbar .unit{margin:2px 0 0;font-size:13px}
-  .ndfooter .mark svg{display:block;height:38px;width:auto;fill:var(--brand-blue)}
-  .ndfooter .mark svg .shield{fill:var(--brand-gold)}
-  .visually-hidden{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-  header h1{margin:0;font-size:19px;letter-spacing:.2px}
-  header h1 .gold{color:var(--nd-gold)}
-  header p{margin:5px 0 0;font-size:13px;color:var(--muted);max-width:940px}
-  /* display:flex would otherwise defeat the hidden attribute, leaving the whole
-     application in the accessibility tree while the gate is still up. */
-  #app[hidden]{display:none}
-  #app{height:100%;display:flex;flex-direction:column}
-  #app > main{display:flex;flex-direction:column;flex:1;min-height:0}
-  .wrap{display:flex;flex:1;min-height:0}
-  #graph{flex:1;position:relative;overflow:hidden}
-  #timeline{position:absolute;left:16px;right:16px;bottom:12px;z-index:6;display:flex;align-items:center;gap:12px;
-    background:rgba(18,26,43,.55);backdrop-filter:blur(7px);border:1px solid var(--line);border-radius:11px;padding:8px 14px;box-shadow:0 4px 18px rgba(0,0,0,.14)}
-  @media (prefers-color-scheme: light){ #timeline{background:rgba(255,255,255,.78)} }
-  #timeline button{background:var(--nd-gold);color:#241a00;border:none;border-radius:7px;width:32px;height:28px;cursor:pointer;font-size:12px;flex:none}
-  /* dual-range (two overlaid thumbs sharing one track) */
-  .tl-slider{position:relative;flex:1;height:28px}
-  .tl-slider .track{position:absolute;top:12px;left:2px;right:2px;height:4px;background:var(--line);border-radius:2px}
-  .tl-slider .fill{position:absolute;top:12px;height:4px;background:var(--nd-gold);border-radius:2px}
-  .tl-slider .ticks{position:absolute;inset:0;pointer-events:none}
-  .tl-slider .ticks i{position:absolute;top:9px;width:2px;height:10px;background:var(--ink);opacity:.5;border-radius:1px;transform:translateX(-1px)}
-  .tl-slider input[type=range]{position:absolute;top:0;left:0;width:100%;height:28px;margin:0;background:none;pointer-events:none;-webkit-appearance:none;appearance:none}
-  .tl-slider input[type=range]::-webkit-slider-runnable-track{height:28px;background:none}
-  .tl-slider input[type=range]::-moz-range-track{height:28px;background:none}
-  .tl-slider input[type=range]::-webkit-slider-thumb{pointer-events:auto;-webkit-appearance:none;width:20px;height:20px;margin-top:4px;border-radius:50%;background:var(--nd-gold);border:2.5px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.4);cursor:grab}
-  .tl-slider input[type=range]::-webkit-slider-thumb:active{cursor:grabbing;transform:scale(1.12)}
-  .tl-slider input[type=range]::-moz-range-thumb{pointer-events:auto;width:20px;height:20px;border-radius:50%;background:var(--nd-gold);border:2.5px solid #fff;cursor:grab}
-  #timeline .tl-label{font-size:12.5px;color:var(--ink);min-width:172px;text-align:right;font-variant-numeric:tabular-nums}
-  #timeline .tl-label b{color:var(--ink)}
-  #timeline .tl-cap{font-size:11px;color:var(--muted);white-space:nowrap;flex:none}
-  aside{width:330px;border-left:1px solid var(--line);background:var(--panel);padding:16px 16px 24px;overflow-y:auto}
-  aside h2{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:18px 0 8px}
-  aside h2:first-child{margin-top:0}
-  .stat{display:flex;justify-content:space-between;font-size:13px;padding:3px 0;border-bottom:1px dashed var(--line)}
-  table{width:100%;border-collapse:collapse;font-size:12.5px}
-  th,td{text-align:left;padding:4px 6px}
-  th{color:var(--muted);font-weight:600;border-bottom:1px solid var(--line)}
-  tbody tr:hover{background:rgba(201,151,0,.10);cursor:pointer}
-  td.w{text-align:right;font-variant-numeric:tabular-nums;font-weight:700;color:var(--ink)}
-  .controls{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);padding:8px 22px;background:var(--panel);border-bottom:1px solid var(--line);align-items:center}
-  .controls label{display:flex;gap:5px;align-items:center;cursor:pointer}
-  .foot{font-size:11.5px;color:var(--muted);margin-top:14px;line-height:1.5}
-  .foot a{color:var(--link-blue)}
-  #graph svg{display:block;width:100%;height:100%}
-  .link{stroke:#8aa0c0;stroke-opacity:.5;cursor:pointer}
-  .link.hl{stroke:var(--nd-gold);stroke-opacity:.95}
-  .link.sel{stroke:var(--nd-gold);stroke-opacity:1}
-  .node{cursor:grab}
-  .node image{pointer-events:none}
-  .node .ring{fill:none;stroke-width:3px}
-  .node text{font-size:11px;font-weight:600;fill:var(--ink);paint-order:stroke;stroke:var(--panel);stroke-width:3px;pointer-events:none}
-  .node.dim{opacity:.16}
-  .link.dim{stroke-opacity:.05}
-  .elabel{font-size:11px;fill:#a11;font-weight:700;cursor:pointer;paint-order:stroke;stroke:var(--panel);stroke-width:3px}
-  .elabel:hover{fill:var(--nd-gold-2)}
-  #tip{position:absolute;pointer-events:none;background:var(--nd-navy);color:#fff;padding:10px 12px;border-radius:8px;font-size:12.5px;line-height:1.45;box-shadow:0 6px 20px rgba(0,0,0,.28);opacity:0;transition:opacity .12s;max-width:250px;z-index:5;display:flex;gap:10px;align-items:center}
-  #tip img{width:46px;height:46px;border-radius:50%;object-fit:cover;flex:none}
-  #tip b{color:var(--nd-gold)}
-  .legend{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;margin-top:6px}
-  .legend span{display:inline-flex;align-items:center;gap:5px}
-  .dot{width:11px;height:11px;border-radius:50%;display:inline-block;border:1px solid rgba(0,0,0,.25)}
-  /* recent news + papers panel */
-  #news,#detail ol{margin:0;padding:0;list-style:none}
-  #news li{padding:8px 0;border-bottom:1px solid var(--line);font-size:12.5px;line-height:1.4}
-  #news .when{color:var(--ink);font-weight:700;font-variant-numeric:tabular-nums}
-  #news .who{color:var(--muted)}
-  #news a{color:var(--ink);text-decoration:none;font-weight:600}
-  #news a:hover{color:var(--nd-gold-2);text-decoration:underline}
-  #detail .back{display:inline-flex;gap:5px;font-size:12.5px;color:var(--nd-gold-2);cursor:pointer;background:none;border:none;padding:0;margin-bottom:10px}
-  #detail h3{margin:2px 0;font-size:15px}
-  #detail .pair{font-size:12.5px;color:var(--muted);margin-bottom:10px}
-  #detail ol{counter-reset:p}
-  #detail li{counter-increment:p;padding:8px 0;border-bottom:1px solid var(--line);font-size:12.5px;line-height:1.4;display:flex;gap:8px}
-  #detail li::before{content:counter(p);color:var(--muted);min-width:18px;text-align:right}
-  #detail li a{color:var(--ink);text-decoration:none;font-weight:600}
-  #detail li a:hover{color:var(--nd-gold-2);text-decoration:underline}
-  #detail li .meta{display:block;margin-top:2px;color:var(--muted);font-size:11.5px}
-  #detail li .oa{color:var(--nd-gold-2);font-weight:600}
-  .flag{color:#b06a00;font-size:11px;font-style:italic}
-  /* password gate */
-  #gate{position:fixed;inset:0;z-index:50;background:var(--nd-navy);display:flex;align-items:center;justify-content:center;color:#fff}
-  #gate form{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);padding:30px 34px;border-radius:14px;max-width:360px;text-align:center}
-  #gate h1{margin:0 0 6px;font-size:20px;color:#fff}   /* the theme colours headings for a light ground */
-  #gate h1 .gold{color:var(--nd-gold)}
-  #gate p{margin:0 0 16px;font-size:13px;color:#c7d0dd}
-  #gate input{width:100%;padding:10px 12px;border-radius:8px;border:1px solid rgba(255,255,255,.25);background:rgba(0,0,0,.25);color:#fff;font-size:15px}
-  #gate button{margin-top:12px;width:100%;padding:10px;border:none;border-radius:8px;background:var(--nd-gold);color:#1a1200;font-weight:700;font-size:14px;cursor:pointer}
-  #gateErr{margin-top:10px;font-size:12.5px;color:#ff9a9a;min-height:16px}
-  #gateNote{margin-top:14px;font-size:11px;color:#9fb0c6}
-  @media (max-width:820px){ .wrap{flex-direction:column;height:auto} aside{width:auto;border-left:none;border-top:1px solid var(--line)} #graph{height:60vh} }
-
-  :focus-visible{outline:3px solid var(--nd-gold);outline-offset:2px}
-  .ndfooter{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
-  .ndfooter .nd{height:28px;width:auto;display:block;margin-bottom:6px}
-  .ndfooter .nd-white{display:none}
-  .ndfooter .cc{font-size:11px;color:var(--muted)}
-  @media (prefers-color-scheme: dark){ .ndfooter .nd-blue{display:none} .ndfooter .nd-white{display:block} }
-  @media (prefers-reduced-motion: reduce){ #tip{transition:none} }
-</style>
+<meta property="og:description" name="description" content="Who co-authors with whom across the faculty of the Physical AI and Robotics Initiative at the University of Notre Dame, drawn from OpenAlex.">
+<meta name="author" content="Physical AI and Robotics Initiative, University of Notre Dame">
+<meta property="og:title" content="Faculty Collaboration Network">
+<meta property="og:site_name" content="Physical AI and Robotics Initiative">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://nd-pair.github.io/fcn/">
+<meta property="og:image" content="https://nd-pair.github.io/fcn/assets/graph.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://nd-pair.github.io/fcn/">
+<link rel="icon" href="https://static.nd.edu/images/monogram/monogram.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="https://static.nd.edu/images/webclips/default/webclip-180.png">
+<link rel="stylesheet" href="https://conductor.nd.edu/stylesheets/themes/ndt/4.0/ndt.css">
+<link rel="stylesheet" href="styles.css">
+<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js" defer></script>
 </head>
 <body>
 <svg aria-hidden="true" style="position:absolute;width:0;height:0" width="0" height="0" version="1.1" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -233,43 +115,107 @@
 <symbol id="icon-linkedin" viewBox="0 0 448 512">
 	<path d="M100.3 480H7.4V180.9h92.9V480zM53.8 140.1C24.1 140.1 0 115.5 0 85.8 0 56.1 24.1 32 53.8 32c29.7 0 53.8 24.1 53.8 53.8 0 29.7-24.1 54.3-53.8 54.3zM448 480h-92.7V334.4c0-34.7-.7-79.2-48.3-79.2-48.3 0-55.7 37.7-55.7 76.7V480h-92.8V180.9h89.1v40.8h1.3c12.4-23.5 42.7-48.3 87.9-48.3 94 0 111.3 61.9 111.3 142.3V480z"/>
 </symbol>
+<!-- The Physical AI and Robotics Initiative logo, for the header's With Logo layout.
+     Traced from the supplied artwork; the heart-and-hands mark takes --brand-gold, the
+     academic mark's own shield colour (the artwork's #c99700 is not Notre Dame gold),
+     and the name follows the visitor's colour scheme. Needs Public Affairs and
+     Communications approval before the site goes live. -->
+<symbol id="logo-pair" viewBox="0 0 330 75">
+  <g transform="translate(0 2.5) scale(0.11327)" fill="var(--brand-gold)"><path fill-rule="evenodd" d="M203.3,613.0C198.5,611.0 197.7,602.6 200.6,584.6C204.6,560.0 200.1,536.1 188.7,521.1C182.4,512.8 180.8,511.4 155.5,491.3C143.9,482.1 128.2,469.4 120.5,463.0C112.8,456.6 101.8,447.6 95.9,442.8C77.6,427.8 71.9,420.5 62.1,399.3C58.9,392.3 49.9,373.8 42.2,358.2C22.3,318.0 21.9,316.7 12.9,258.0C10.7,243.4 7.8,224.5 6.4,216.0C3.2,195.3 3.2,181.1 6.2,175.0C9.2,169.2 11.7,168.0 21.6,168.0C32.2,168.0 37.5,170.6 46.7,180.3C56.9,191.1 62.4,203.8 68.5,230.5C76.6,266.2 83.0,289.6 86.5,296.3C92.1,306.9 105.7,325.8 114.4,334.8C121.8,342.5 132.3,351.0 134.4,351.0C134.7,351.0 132.5,347.5 129.6,343.2C122.5,333.1 114.9,318.9 110.9,308.7C106.8,298.2 105.7,283.4 108.4,275.2C110.5,269.0 116.7,262.5 121.8,261.0C129.1,259.0 140.7,259.7 146.4,262.6C159.6,269.2 173.6,284.4 192.0,312.0C205.6,332.4 214.5,341.5 235.5,356.7C262.3,376.1 274.5,389.0 286.9,411.5C300.6,436.2 303.9,451.1 310.0,517.0C312.2,540.4 314.7,566.5 315.5,575.0C319.3,613.1 319.4,613.0 308.0,613.0C298.6,613.0 298.5,612.8 296.6,591.0C295.7,581.4 294.4,566.3 293.5,557.5C292.7,548.7 290.9,528.5 289.5,512.5C284.9,462.3 280.9,445.1 268.3,422.7C257.7,403.7 249.4,395.0 223.0,375.3C197.6,356.3 187.2,345.5 171.5,321.0C155.3,295.8 136.4,277.5 130.5,281.4C123.3,286.1 129.4,303.5 147.6,330.5C152.4,337.6 159.7,348.4 163.7,354.5C178.0,375.8 187.0,398.3 187.0,413.0C187.0,420.4 184.4,423.0 176.9,423.0C170.8,423.0 168.7,421.1 167.0,413.9C163.3,398.2 160.7,394.8 144.6,384.3C122.4,369.8 112.7,363.2 106.7,358.5C99.6,352.9 87.2,338.0 77.5,323.5C65.8,305.9 66.1,306.5 56.6,271.0C54.6,263.6 51.2,249.8 49.1,240.5C43.1,214.3 36.4,199.3 27.4,192.5L23.7,189.7L24.4,195.6C24.8,198.8 26.2,208.2 27.5,216.5C29.7,229.8 36.7,275.9 39.0,291.3C40.8,303.6 46.1,317.4 58.4,342.0C65.2,355.5 74.5,374.4 79.0,384.0C88.3,403.5 90.9,407.7 97.5,414.3C101.7,418.6 123.4,437.2 129.1,441.5C130.5,442.6 139.5,449.8 149.1,457.4C158.7,465.1 171.9,475.7 178.5,480.9C203.7,500.8 213.3,513.8 219.2,536.0C223.5,552.1 221.6,606.8 216.6,611.8C214.9,613.6 206.4,614.4 203.3,613.0ZM438.3,613.0C434.8,611.6 434.1,606.7 432.6,573.6C431.5,547.2 431.0,542.5 429.6,541.5C426.9,539.5 366.1,526.8 364.8,527.9C363.9,528.7 361.4,545.3 360.0,559.5C359.4,565.5 358.5,574.8 358.0,580.0C357.5,585.2 356.8,592.9 356.5,597.0C355.3,611.1 353.9,613.0 344.7,613.0C334.5,613.0 334.5,612.2 339.0,566.5C343.8,518.9 344.3,516.3 351.0,510.6C357.1,505.5 378.4,507.6 418.2,516.9C437.7,521.5 445.6,524.5 448.3,528.2C450.5,531.2 451.2,537.1 452.9,570.5C454.6,601.4 454.4,609.3 452.0,611.5C449.7,613.6 441.6,614.5 438.3,613.0ZM436.8,519.9C430.7,519.0 424.5,517.0 390.5,504.5C355.6,491.7 352.0,489.4 348.4,477.4C345.3,466.9 346.8,459.0 357.5,429.8C369.9,396.0 389.1,370.1 414.5,353.0C418.5,350.3 422.9,346.6 424.1,344.8C425.4,343.0 429.6,337.7 433.5,333.0C437.4,328.3 443.0,321.4 446.0,317.5C449.0,313.6 453.8,307.7 456.8,304.3C459.7,300.8 463.3,295.9 464.6,293.3C467.8,287.3 486.6,264.6 492.2,260.0C499.6,253.9 504.5,252.0 512.7,252.0C521.7,252.0 525.6,253.5 530.2,258.9C537.4,267.4 538.4,280.3 533.0,296.0C527.4,312.2 521.7,322.4 512.5,332.0C507.6,337.1 500.1,348.3 492.1,362.2L488.9,368.0L497.2,362.8C501.8,360.0 507.3,356.5 509.5,355.0C519.8,348.0 527.1,346.3 534.4,349.4C537.7,350.8 576.6,394.0 581.0,401.2C583.4,405.2 583.7,414.4 581.6,419.4C579.8,423.8 580.7,423.0 499.1,489.5C469.7,513.5 464.3,517.2 455.5,519.5C449.1,521.1 445.6,521.2 436.8,519.9ZM450.6,498.5C454.8,496.8 454.6,497.0 490.0,468.1C505.1,455.8 527.0,438.1 538.5,428.8C550.0,419.4 559.6,411.4 559.8,410.9C560.0,410.4 558.4,408.0 556.3,405.6C554.2,403.2 546.7,394.6 539.6,386.4C532.6,378.2 526.5,371.4 526.1,371.3C525.8,371.1 523.1,372.5 520.3,374.3C517.4,376.0 509.0,381.2 501.6,385.8C484.1,396.6 484.3,396.4 481.7,404.0C474.0,426.8 453.3,446.0 430.5,451.7C418.7,454.6 394.9,454.1 383.7,450.7C378.9,449.2 374.6,448.0 374.1,448.0C373.6,448.0 371.8,452.5 370.0,458.0C365.1,472.7 363.7,471.5 402.7,486.1C440.7,500.4 444.1,501.2 450.6,498.5ZM420.1,432.6C437.4,428.9 451.9,417.0 460.0,399.8C464.3,390.8 464.2,390.6 455.8,389.2C446.2,387.5 435.2,382.1 430.0,376.3L425.8,371.9L423.2,373.6C418.4,376.7 402.5,393.3 396.8,401.0C391.4,408.2 382.0,424.6 382.0,426.6C382.0,427.9 393.1,431.9 399.6,432.9C407.1,434.2 412.9,434.1 420.1,432.6ZM578.0,393.0C574.2,389.2 575.2,383.0 582.4,366.9C592.9,343.1 599.3,327.9 598.9,327.7C597.1,326.4 592.0,323.4 585.3,319.7L577.3,315.3L572.4,323.4C569.6,327.9 565.0,335.6 562.1,340.5C554.6,353.1 553.7,354.0 547.8,354.0C540.3,354.0 537.6,350.9 538.2,342.7C538.6,336.9 539.4,335.3 548.5,320.5C559.3,302.8 561.8,299.7 567.2,296.9C570.9,295.0 571.0,294.9 571.0,289.0C571.0,281.7 581.8,245.3 584.6,243.3C587.4,241.2 595.3,241.7 598.4,244.1C602.5,247.3 602.0,254.4 596.6,271.1C588.3,296.5 588.1,295.7 609.9,309.0C616.9,313.2 619.5,318.0 619.5,326.9C619.5,335.3 619.6,334.9 606.9,364.8C594.1,394.5 593.8,395.0 585.5,395.0C581.3,395.0 579.5,394.5 578.0,393.0ZM474.0,349.8C480.3,339.3 485.6,330.5 485.7,330.1C485.8,329.8 482.8,327.3 479.0,324.7L472.1,319.9L465.9,327.7C462.6,332.0 456.4,339.7 452.2,344.8C440.8,358.8 441.4,357.2 446.1,361.5C450.5,365.5 457.3,369.0 460.5,368.9C462.0,368.9 465.2,364.4 474.0,349.8ZM297.4,351.4C216.9,297.8 156.2,230.3 137.6,174.0C130.0,151.0 126.9,120.7 130.0,99.8C134.6,68.2 155.6,36.5 183.4,19.1C201.8,7.7 213.9,4.5 239.5,4.5C260.1,4.5 265.1,5.3 279.4,11.1C294.8,17.3 313.0,31.4 323.6,45.4L326.6,49.2L329.3,45.2C339.5,29.8 365.2,12.1 385.3,6.7C392.5,4.8 396.0,4.5 414.0,4.5C433.6,4.6 434.9,4.7 443.5,7.3C480.1,18.7 510.4,49.8 519.5,85.4C526.3,112.1 524.8,143.8 515.3,172.5C496.0,230.7 435.3,298.1 352.0,353.6L333.3,366.0L326.3,366.0L319.3,366.0L297.4,351.4ZM338.3,332.3C363.2,316.2 396.7,289.3 419.3,267.1C464.0,223.4 489.4,182.5 498.2,140.2C507.1,97.7 485.5,55.4 444.3,34.6C433.5,29.2 422.6,26.8 411.5,27.3C381.1,28.9 355.2,47.9 336.0,82.8C330.0,93.6 329.7,94.0 326.4,94.0C322.6,94.0 323.3,94.8 314.4,79.0C303.3,59.2 289.5,45.1 273.2,36.7C250.0,24.7 232.3,24.1 209.2,34.2C191.0,42.2 173.1,58.9 164.5,76.0C152.4,100.0 149.7,116.1 154.0,138.3C159.6,167.5 169.1,188.3 190.5,219.0C215.3,254.4 264.4,299.2 315.0,332.8C327.0,340.7 325.1,340.8 338.3,332.3ZM505.5,304.2C510.4,295.9 516.0,282.4 516.0,279.0C516.0,276.0 514.2,273.0 512.4,273.0C510.6,273.0 498.3,285.1 490.7,294.4C486.1,300.0 485.3,301.6 486.2,302.8C488.0,304.9 498.3,311.9 499.7,311.9C500.4,312.0 503.0,308.5 505.5,304.2ZM616.0,310.9C614.7,310.4 613.2,309.4 612.8,308.7C611.7,307.0 611.8,297.2 613.0,293.0C613.5,291.1 615.3,281.4 617.0,271.5C618.6,261.6 620.2,252.3 620.4,250.9C620.9,248.4 620.6,248.2 613.0,246.6C593.3,242.3 588.2,235.5 590.8,217.1C592.1,207.8 599.6,185.2 603.7,177.9C610.1,166.4 623.7,159.4 637.9,160.2C642.2,160.4 645.7,161.2 647.5,162.4L650.3,164.2L649.7,173.4C648.9,186.4 645.1,225.5 644.0,232.0C643.4,235.0 642.1,238.7 641.1,240.1C639.8,241.8 639.5,243.1 640.1,244.1C642.0,247.2 640.3,261.7 634.4,290.9C632.0,302.7 630.5,307.9 629.2,309.3C626.9,311.6 619.7,312.5 616.0,310.9ZM624.4,224.2C625.2,220.2 626.8,205.8 627.5,195.5C627.9,190.6 628.4,185.6 628.6,184.5C628.9,183.2 627.7,184.0 624.8,187.1C620.4,191.8 616.3,201.3 612.4,215.7C610.4,223.0 610.8,224.6 615.2,225.9C621.5,227.7 623.8,227.3 624.4,224.2Z"/></g>
+  <g style="fill:var(--logo-text, light-dark(var(--brand-blue), #fff));font-family:var(--font-heading);font-size:28px">
+    <text x="86.1" y="34">Physical AI and</text>
+    <text x="86.1" y="66">Robotics Initiative</text>
+  </g>
+</symbol>
 </defs></svg>
 <nav class="skip-links" aria-label="Skip links">
-  <ul><li><a href="#main" accesskey="C" title="Skip to content = C">Skip to the network</a></li></ul>
+  <ul>
+    <li><a href="#content" accesskey="C" title="Skip to content = C">Skip to content</a></li>
+    <li><a href="#nav-primary" accesskey="S" title="Skip to navigation = S">Skip to navigation</a></li>
+  </ul>
 </nav>
-
-<div id="gate" role="main">
-  <form id="gateForm">
-    <h1>Physical <span class="gold">AI</span> and Robotics Initiative</h1>
-    <p>Internal page — please enter the access password.</p>
-    <input type="password" id="gatePw" aria-label="Access password" autocomplete="current-password" autofocus />
-    <button type="submit">Enter</button>
-    <div id="gateErr"></div>
-    <div id="gateNote">For ND PAIR members. This is a soft gate — the underlying
-      data is public. Do not treat as confidential.</div>
-  </form>
-</div>
-
-<div id="app" hidden>
-  <header>
-    <div class="brandbar">
-      <a class="mark" href="https://www.nd.edu/"><svg width="200" height="48" aria-hidden="true"><use xlink:href="#academic-mark"></use></svg><span class="visually-hidden">University of Notre Dame</span></a>
-      <div>
-        <h1>Faculty Collaboration Network</h1>
-        <p class="unit"><a href="https://nd-pair.github.io/web/">Physical AI and Robotics Initiative</a></p>
+<div class="wrapper page--full-width nav-top--false" id="wrapper">
+  <header id="header" class="site-header">
+    <a class="header-mark-mobile" href="https://www.nd.edu/" title="University of Notre Dame">
+      <svg width="512" height="86" aria-hidden="true"><use xlink:href="#mobile-mark"></use></svg>
+      <span class="visually-hidden">University of Notre Dame</span>
+    </a>
+    <div class="header-group header-group--inline-xl header-group--logo">
+      <div class="header-title">
+        <a class="header-mark" href="https://www.nd.edu/"><svg width="200" height="48" aria-hidden="true"><use xlink:href="#academic-mark"></use></svg><span class="visually-hidden">University of Notre Dame</span></a>
+        <div class="header-title-name">
+          <p id="site-title" class="site-title"><a href="../" accesskey="1" title="Homepage shortcut key = 1"><svg width="290" height="66" aria-hidden="true"><use xlink:href="#logo-pair"></use></svg><span class="visually-hidden">Physical AI and Robotics Initiative</span></a></p>
+          <p class="site-tagline">College of Engineering, University of Notre Dame</p>
+        </div>
+      </div>
+      <div class="header-nav">
+        <nav id="nav-primary" class="nav-primary" aria-label="Primary">
+          <div id="primary">
+            <ul>
+              <li><a href="../">Home</a></li>
+              <li><a href="../laboratories.html">Laboratories</a></li>
+              <li><a href="../projects.html">Projects</a></li>
+              <li class="active"><a href="../people.html" aria-current="page">People</a></li>
+              <li><a href="../publications.html">Publications</a></li>
+              <li><a href="../internal.html">Internal</a></li>
+            </ul>
+          </div>
+        </nav>
+        <div class="header-util">
+          <div class="header-nav-toggle">
+            <button class="btn btn--action global-menu-toggle" aria-label="Open global menu and search" aria-controls="global-menu" aria-haspopup="dialog">
+              <svg class="icon-search-menu" aria-hidden="true"><use xlink:href="#icon-search-menu"></use></svg>
+              <svg class="icon-search" aria-hidden="true"><use xlink:href="#icon-search"></use></svg>
+            </button>
+          </div>
+        </div>
       </div>
     </div>
-    <p id="subtitle">Who co-authors with whom. Each node is a faculty member (headshot);
-    each link's thickness and number is how many papers the two have co-authored.
-    Click an edge number to see the papers. The same figures are listed, in reading
-    order, under &ldquo;Strongest collaborations&rdquo; and &ldquo;Most collaborative&rdquo;.</p>
+    <!-- The theme's sticky navigation. ndt.js watches .header-nav and reveals this
+         bar once the header above has scrolled out of view; it stays `hidden`, and
+         therefore out of the accessibility tree, until then. -->
+    <div class="header-nav-fixed" id="nav-fixed" hidden>
+      <div class="nav-fixed-inner">
+        <nav id="fixed" class="fixed nav-primary" aria-label="Primary navigation">
+          <div id="primary_fixed">
+            <ul class="nav-level-1 depth_1">
+            <li id="primary_fixed_0"><a href="../">Home</a></li>
+            <li id="primary_fixed_1"><a href="../laboratories.html">Laboratories</a></li>
+            <li id="primary_fixed_2"><a href="../projects.html">Projects</a></li>
+            <li id="primary_fixed_3" class="active"><a href="../people.html" aria-current="page" class="current">People</a></li>
+            <li id="primary_fixed_4"><a href="../publications.html">Publications</a></li>
+            <li id="primary_fixed_5"><a href="../internal.html">Internal</a></li>
+            </ul>
+          </div>
+        </nav>
+        <div class="header-nav-toggle">
+          <button class="btn btn--action global-menu-toggle" aria-label="Open global menu and search" aria-controls="global-menu" aria-haspopup="dialog">
+            <svg class="icon-search-menu" aria-hidden="true"><use xlink:href="#icon-search-menu"></use></svg>
+            <svg class="icon-search" aria-hidden="true"><use xlink:href="#icon-search"></use></svg>
+          </button>
+        </div>
+      </div>
+    </div>
   </header>
-  <main id="main">
+
+<main id="content" class="site-content">
+    <div class="page-header">
+      <div class="page-title-wrapper">
+        <nav aria-label="Breadcrumbs" class="breadcrumbs"><ol><li><a href="../">Home</a></li><li><a href="../people.html">People</a></li><li aria-current="page">Collaboration network</li></ol></nav>
+        <h1 class="page-title page-title--sm">Faculty Collaboration Network</h1>
+        <p class="page-lede" id="subtitle">Who co-authors with whom. Each node is a faculty member;
+          each link&rsquo;s thickness and number is how many papers the two have written together.</p>
+      </div>
+    </div>
+
+    <div class="page-secondary full-width">
+      <section class="section" aria-label="The network">
+<div class="fcn" id="app" hidden>
   <div class="controls" role="group" aria-label="Network display options">
     <label><input type="checkbox" id="tLabels" checked> names</label>
     <label><input type="checkbox" id="tEdgeLabels" checked> edge weights</label>
     <label><input type="checkbox" id="tIsolates" checked> show unconnected faculty</label>
-    <span style="margin-left:auto" class="legend" id="legend"></span>
+    <span class="legend" id="legend"></span>
   </div>
   <div class="wrap">
     <div id="graph">
@@ -292,7 +238,7 @@
         <h2>Overview</h2>
         <div id="stats"></div>
         <h2>Strongest collaborations</h2>
-        <p style="font-size:11.5px;color:var(--muted);margin:0 0 6px">Click a row (or an edge number) to list the shared papers.</p>
+        <p class="fcn-hint">Click a row (or an edge number) to list the shared papers.</p>
         <table><thead><tr><th>Faculty pair</th><th class="w">papers</th></tr></thead><tbody id="edgeTable"></tbody></table>
         <h2>Most collaborative</h2>
         <table><thead><tr><th>Faculty</th><th class="w">co-auth.</th></tr></thead><tbody id="nodeTable"></tbody></table>
@@ -300,269 +246,128 @@
       </div>
     </aside>
   </div>
-  </main>
 </div>
+        <p class="fcn-note">Select an edge number to list the shared papers. The same figures are
+          listed, in reading order, under &ldquo;Strongest collaborations&rdquo; and &ldquo;Most
+          collaborative&rdquo;.</p>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer" id="footer">
+    <div class="footer-org" typeof="Organization" resource="#siteorg">
+      <meta property="parentOrganization" resource="#parentorg" content="University of Notre Dame">
+      <ul class="footer-breadcrumbs list-unstyled">
+        <li><a href="https://engineering.nd.edu/">College of Engineering</a></li>
+        <li><a href="https://robotics.nd.edu/">Robotics at Notre Dame</a></li>
+      </ul>
+      <p><a href="../" class="site-link" property="url"><span property="name">Physical AI and Robotics Initiative</span></a></p>
+      <div class="footer-contacts">
+        <p class="contact-info">
+          <span class="address" property="address" typeof="PostalAddress">
+            <span property="addressLocality">Notre Dame</span>, <span property="addressRegion">IN</span> <span property="postalCode">46556</span> <span property="addressCountry">USA</span>
+          </span>
+          <span class="footer-email" property="email"><a rel="noopener" href="mailto:ncorrell@nd.edu">ncorrell@nd.edu</a></span>
+        </p>
+      </div>
+      <div property="logo" typeof="ImageObject">
+        <meta property="url" content="https://static.nd.edu/images/webclips/default/webclip-60.png">
+      </div>
+    </div>
+    <div class="footer-nd" property="parentOrganization" typeof="CollegeOrUniversity" resource="#parentorg">
+      <meta property="name" content="University of Notre Dame">
+      <a href="https://www.nd.edu/" class="mark-footer" property="url logo" typeof="ImageObject" aria-label="University of Notre Dame">
+        <svg width="200" height="48" aria-hidden="true"><use xlink:href="#academic-mark"></use></svg>
+      </a>
+      <div class="footer-parent-links">
+        <nav class="footer--links" aria-label="Notre Dame network navigation">
+          <ul>
+            <li><a href="https://search.nd.edu/" aria-label="Search Notre Dame">Search</a></li>
+            <li><a href="https://news.nd.edu/" aria-label="Notre Dame News">News</a></li>
+            <li><a href="https://events.nd.edu/" aria-label="Notre Dame Events">Events</a></li>
+            <li><a href="https://www.nd.edu/visit/" aria-label="Visit Notre Dame">Visit</a></li>
+            <li><a href="https://mobile.nd.edu/" aria-label="Notre Dame Mobile App">Mobile App</a></li>
+            <li><a href="https://www.nd.edu/about/accessibility/" aria-label="Notre Dame Accessibility Information">Accessibility</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-social" aria-label="Notre Dame social media navigation" vocab="">
+          <ul>
+            <li><a class="soc-facebook" href="https://www.facebook.com/notredame/" rel="noopener" aria-label="Notre Dame on Facebook"><svg class="icon" width="16" height="16" aria-hidden="true"><use xlink:href="#icon-facebook"></use></svg> Facebook</a></li>
+            <li><a class="soc-twitter" href="https://twitter.com/NotreDame/" rel="noopener" aria-label="Notre Dame on X/Twitter"><svg class="icon" width="16" height="16" aria-hidden="true"><use xlink:href="#icon-twitter-x"></use></svg> X/Twitter</a></li>
+            <li><a class="soc-instagram" href="https://www.instagram.com/notredame/" rel="noopener" aria-label="Notre Dame on Instagram"><svg class="icon" width="16" height="16" aria-hidden="true"><use xlink:href="#icon-instagram"></use></svg> Instagram</a></li>
+            <li><a class="soc-youtube" href="https://www.youtube.com/user/NDdotEDU" rel="noopener" aria-label="Notre Dame on YouTube"><svg class="icon" width="16" height="16" aria-hidden="true"><use xlink:href="#icon-youtube"></use></svg> YouTube</a></li>
+            <li><a class="soc-linkedin" href="https://www.linkedin.com/school/university-of-notre-dame/" rel="noopener" aria-label="Notre Dame on Linkedin"><svg class="icon" width="16" height="16" aria-hidden="true"><use xlink:href="#icon-linkedin"></use></svg> LinkedIn</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div><!-- .footer-nd -->
+    <div class="footer-global">
+      <div class="footer-global--utils">
+        <ul class="list--inline justify-center m-0">
+          <li class="light-dark footer--utils-lightdark">
+            <label>
+              <span class="switch">
+                <input type="checkbox" name="light-dark" class="light-dark-toggle">
+                <span class="slider"><svg class="icon" data-icon="mode" aria-hidden="true" focusable="false"><use xlink:href="#icon-mode"></use></svg></span>
+              </span>
+              <span>Light/Dark</span>
+            </label>
+          </li>
+        </ul>
+      </div>
+      <p id="copyright" class="footer-global--copyright copyright url fn org">
+        <a href="https://www.nd.edu/copyright/"> &copy; 2026</a>
+        <a href="https://www.nd.edu/" class="url fn org">University of Notre Dame</a>
+      </p>
+    </div><!-- .footer-global -->
+  </footer>
 
-<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
-<script>
-// ---- soft password gate (SHA-256 of "pair@nd"; data is public, this is not real security) ----
-const PW_HASH = "7481995bf6b9ebdd5defda06e5d81290fe7dd29ae422ee1b8e0104c95296eb10";
-async function sha256(s){
-  const b = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s));
-  return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("");
-}
-function unlock(){
-  document.getElementById("gate").style.display="none";
-  document.getElementById("app").hidden=false;
-  if(!window.__rendered){ window.__rendered=true; start(); }
-}
-document.getElementById("gateForm").addEventListener("submit", async e=>{
-  e.preventDefault();
-  const pw = document.getElementById("gatePw").value;
-  if(await sha256(pw) === PW_HASH){ sessionStorage.setItem("nd_pair_auth","1"); unlock(); }
-  else document.getElementById("gateErr").textContent = "Incorrect password.";
-});
-if(sessionStorage.getItem("nd_pair_auth")==="1") unlock();
+</div><!-- .wrapper -->
+<dialog class="global-menu global-menu--search" id="global-menu" aria-modal="true">
+  <div class="global-menu-header">
+    <form method="dialog" class="global-menu-close">
+      <button class="btn btn--action" type="submit" aria-label="Close global menu">
+        <svg aria-hidden="true"><use xlink:href="#icon-close"></use></svg>
+      </button>
+    </form>
+    <div class="global-menu-search">
+      <form method="get" action="https://www.google.com/search" class="search-form" role="search" aria-label="Site search" id="site-search">
+        <input type="search" name="q" class="search-input" placeholder="Search this site" aria-label="Search this site">
+        <button type="submit" class="search-button btn--action" aria-label="Search"><svg class="icon" width="16" height="16" aria-hidden="true"><use xlink:href="#icon-search"></use></svg></button>
+      </form>
+    </div>
+  </div>
+  <div class="global-menu-body">
+    <nav class="nav-site nav-mobile" aria-label="Mobile navigation">
+      <ul class="nav-level-1 depth_1">
+        <li class="first"><a href="../">Home</a></li>
+        <li><a href="../laboratories.html">Laboratories</a></li>
+        <li><a href="../projects.html">Projects</a></li>
+        <li class="active"><a href="../people.html" aria-current="page" class="current">People</a></li>
+        <li><a href="../publications.html">Publications</a></li>
+        <li class="last"><a href="../internal.html">Internal</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="global-menu-footer">
+    <div class="global-menu-nav-secondary"></div>
+    <ul class="global-menu-utils list--inline">
+      <li class="light-dark global-menu-utils-lightdark">
+        <label>
+          <span class="switch">
+            <input type="checkbox" name="light-dark" class="light-dark-toggle">
+            <span class="slider"><svg class="icon" data-icon="mode" aria-hidden="true" focusable="false"><use xlink:href="#icon-mode"></use></svg></span>
+          </span>
+          <span>Light/Dark</span>
+        </label>
+      </li>
+    </ul>
+  </div>
+</dialog>
 
-// ---- graph ----
-const COLORS = d3.schemeTableau10;
-const groupColor = g => g < 0 ? "#9aa4b2" : COLORS[g % COLORS.length];
-const R = 27;                          // uniform node radius (headshots)
-
-function start(){
-  fetch("data/graph.json").then(r=>r.json()).then(render).catch(e=>{
-    document.getElementById("graph").innerHTML =
-      '<p style="padding:24px;color:#a11">Could not load <code>data/graph.json</code>.</p>';
-    console.error(e);
-  });
-}
-
-function render(data){
-  document.getElementById("subtitle").innerHTML +=
-    ` &nbsp;·&nbsp; <b>${data.nodeCount}</b> faculty, <b>${data.edgeCount}</b> collaborations.`;
-  const el = document.getElementById("graph");
-  const tip = document.getElementById("tip");
-  const W = 1000, H = 720;
-  const svg = d3.select("#graph").append("svg")
-    .attr("viewBox",[0,0,W,H]).attr("preserveAspectRatio","xMidYMid meet");
-  const root = svg.append("g");
-  const zoom = d3.zoom().scaleExtent([0.4,5]).on("zoom", e=>root.attr("transform", e.transform));
-  svg.call(zoom);
-
-  const nodes = data.nodes.map(d=>Object.assign({},d));
-  const links = data.links.map(d=>Object.assign({},d));
-  const maxW = d3.max(links, d=>d.weight)||1;
-  const wOf = d => 1 + 8*d.weight/maxW;
-  const neighbors = new Map(nodes.map(n=>[n.id,new Set([n.id])]));
-  links.forEach(l=>{ neighbors.get(l.source).add(l.target); neighbors.get(l.target).add(l.source); });
-
-  // park unconnected faculty in a tidy top row; force-lay the rest
-  const iso = nodes.filter(n=>n.degree===0);
-  const topY=78, mL=70, mR=70;
-  iso.forEach((n,i)=>{ n.fx = mL + (W-mL-mR)*(iso.length>1? i/(iso.length-1):0.5); n.fy=topY; n.pinned=true; });
-
-  const sim = d3.forceSimulation(nodes)
-    .force("link", d3.forceLink(links).id(d=>d.id).distance(d=>96 + 70/(d.weight)).strength(d=>Math.min(1,0.03*d.weight+0.14)))
-    .force("charge", d3.forceManyBody().strength(d=>d.pinned?0:-720).distanceMax(500))
-    .force("collide", d3.forceCollide(R+9).strength(1))
-    .force("x", d3.forceX(W/2).strength(0.09))
-    .force("y", d3.forceY(d=>d.pinned?topY:H*0.56).strength(d=>d.pinned?0:0.13))
-    .alpha(1).alphaDecay(matchMedia("(prefers-reduced-motion: reduce)").matches?0.12:0.02);
-
-  const link = root.append("g").selectAll("line").data(links).join("line")
-    .attr("class","link").attr("stroke-width",wOf);
-  const elabel = root.append("g").selectAll("text").data(links).join("text")
-    .attr("class","elabel").attr("text-anchor","middle").text(d=>d.weight);
-
-  const node = root.append("g").selectAll("g").data(nodes).join("g").attr("class","node")
-    .call(d3.drag()
-      .on("start",(e,d)=>{ if(!e.active) sim.alphaTarget(.3).restart(); d.fx=d.x; d.fy=d.y; })
-      .on("drag",(e,d)=>{ d.fx=e.x; d.fy=e.y; })
-      .on("end",(e,d)=>{ if(!e.active) sim.alphaTarget(0); if(!d.pinned){ d.fx=null; d.fy=null; } }));
-
-  // headshot fill (uniform size): base circle -> clipped image -> colored ring
-  node.append("circle").attr("r",R).attr("fill",d=>groupColor(d.group));
-  node.filter(d=>d.photo).append("image")
-    .attr("href",d=>d.photo).attr("x",-R).attr("y",-R).attr("width",2*R).attr("height",2*R)
-    .attr("preserveAspectRatio","xMidYMid slice").style("clip-path","circle(50%)");
-  node.append("circle").attr("class","ring").attr("r",R).attr("stroke",d=>groupColor(d.group));
-  node.append("text").attr("y",R+13).attr("text-anchor","middle").text(d=>d.id);
-
-  node.on("mouseover",(e,d)=>{
-      tip.style.opacity=1;
-      tip.innerHTML = (d.photo?`<img src="${d.photo}" alt="">`:"")+
-        `<div><b>${d.id}</b><br>${d.affiliation||"—"}<br>`+
-        `Co-authored papers w/ ND: <b>${d.weightedDegree}</b> (across ${d.degree})</div>`;
-      const nb=neighbors.get(d.id);
-      node.classed("dim",n=>!nb.has(n.id));
-      link.classed("hl",l=>l.source.id===d.id||l.target.id===d.id)
-          .classed("dim",l=>!(l.source.id===d.id||l.target.id===d.id));
-    })
-    .on("mousemove",e=>{ const b=el.getBoundingClientRect(); tip.style.left=(e.clientX-b.left+16)+"px"; tip.style.top=(e.clientY-b.top+16)+"px"; })
-    .on("mouseout",()=>{ tip.style.opacity=0; node.classed("dim",false); link.classed("hl",false).classed("dim",false); applySel(); })
-    .on("click",(e,d)=>{ if(d.openalex) window.open(d.openalex,"_blank","noopener"); });
-
-  // ---- edge exploration ----
-  const detail=document.getElementById("detail"), overview=document.getElementById("overview");
-  const aside=document.querySelector("aside");
-  const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-  const BOILER=/list of contributors|front ?matter|author index|editorial board|table of contents|acknowledg|copyright|^index$/i;
-  let selected=null;
-  function applySel(){
-    if(!selected) return;
-    const a=selected.source.id, b=selected.target.id;
-    link.classed("sel",l=>l===selected).classed("dim",l=>l!==selected);
-    node.classed("dim",n=>n.id!==a&&n.id!==b);
-  }
-  function openEdge(d){
-    selected=d;
-    const a=d.source.id||d.source, b=d.target.id||d.target;
-    const items=(d.papers||[]).map(p=>{
-      const flag=BOILER.test(p.title)?` <span class="flag">⚠ likely book front-matter, not a joint paper</span>`:"";
-      return `<li><div><a href="${p.id}" target="_blank" rel="noopener">${esc(p.title)}</a>${flag}`+
-             `<span class="meta">${p.date||p.year||"n.d."} · <a class="oa" href="${p.id}" target="_blank" rel="noopener">OpenAlex ↗</a></span></div></li>`;
-    }).join("");
-    detail.innerHTML=`<button class="back">← back to overview</button>`+
-      `<h3>${esc(a)} &amp; ${esc(b)}</h3>`+
-      `<div class="pair">${d.weight} shared ${d.weight===1?"paper":"papers"} · newest first</div>`+
-      `<ol>${items}</ol>`;
-    detail.querySelector(".back").onclick=clearEdge;
-    overview.hidden=true; detail.hidden=false; aside.scrollTop=0;
-    applySel();
-  }
-  function clearEdge(){ selected=null; link.classed("sel",false).classed("dim",false); node.classed("dim",false); detail.hidden=true; overview.hidden=false; }
-  elabel.on("click",(e,d)=>{ e.stopPropagation(); openEdge(d); });
-  link.on("click",(e,d)=>openEdge(d));
-
-  sim.on("tick",()=>{
-    link.attr("x1",d=>d.source.x).attr("y1",d=>d.source.y).attr("x2",d=>d.target.x).attr("y2",d=>d.target.y);
-    elabel.attr("x",d=>(d.source.x+d.target.x)/2).attr("y",d=>(d.source.y+d.target.y)/2);
-    node.attr("transform",d=>`translate(${d.x},${d.y})`);
-  });
-
-  // ---- timeline: filter edges to a year window [lo, hi] (two handles) ----
-  const nowY = new Date().getFullYear();
-  const maxDataY = d3.max(links, l=>d3.max(l.papers, p=>p.year)) || nowY;
-  const MINY = 2020, MAXY = Math.max(nowY, maxDataY);
-  const low=document.getElementById("tlLow"), high=document.getElementById("tlHigh");
-  const fill=document.getElementById("tlFill"), lab=document.getElementById("tlLabel");
-  [low,high].forEach(s=>{ s.min=MINY; s.max=MAXY; });
-  low.value=MINY; high.value=MAXY;
-  let curLo=MINY, curHi=MAXY;
-  const span=Math.max(1,MAXY-MINY);
-  // year tick marks
-  const ticks=document.getElementById("tlTicks");
-  for(let y=MINY;y<=MAXY;y++){ const i=document.createElement("i"); i.style.left=((y-MINY)/span*100)+"%"; ticks.appendChild(i); }
-  // fill tracks the raw (continuous) thumb positions for a smooth drag
-  const updFill=()=>{ const a=(+low.value-MINY)/span, b=(+high.value-MINY)/span;
-    fill.style.left=(Math.min(a,b)*100)+"%"; fill.style.width=(Math.abs(b-a)*100)+"%"; };
-  // low handle at its minimum = "from the beginning" (include pre-2020 papers)
-  const inWin=y=> y!=null && y<=curHi && (curLo<=MINY || y>=curLo);
-  function refreshEdges(){
-    const showLabels=document.getElementById("tEdgeLabels").checked;
-    let activeLinks=0, papers=0;
-    link.each(function(l){ let c=0; for(const p of l.papers) if(inWin(p.year)) c++; l._wY=c; if(c>0){activeLinks++; papers+=c;} });
-    link.attr("stroke-width",l=> l._wY>0 ? (1+8*l._wY/maxW) : 0)
-        .style("display",l=> l._wY>0 ? null : "none");
-    elabel.text(l=>l._wY).style("display",l=> (l._wY>0 && showLabels) ? null : "none");
-    const range = (curLo<=MINY)
-      ? (curHi>=MAXY ? "Today" : "through <b>"+curHi+"</b>")
-      : "<b>"+curLo+"</b>–<b>"+curHi+"</b>";
-    lab.innerHTML = range + ` · ${activeLinks} link${activeLinks===1?"":"s"}, ${papers} paper${papers===1?"":"s"}`;
-  }
-  // keep the still-movable thumb on top when both pile up (so it stays grabbable)
-  function setStack(){
-    let lowTop;
-    if(curHi>=MAXY) lowTop=true;              // piled at the right -> grab low (drag it left)
-    else if(curLo<=MINY) lowTop=false;        // piled at the left  -> grab high (drag it right)
-    else if(curLo===curHi) lowTop = curLo >= (MINY+MAXY)/2;  // overlapped mid -> pick the roomier side
-    else lowTop=false;
-    low.style.zIndex = lowTop?5:4; high.style.zIndex = lowTop?4:5;
-  }
-  function onSlide(e){
-    // prevent the thumbs from crossing (raw, continuous values)
-    if(+low.value > +high.value){ if(e && e.target===low) low.value=high.value; else high.value=low.value; }
-    curLo=Math.round(+low.value); curHi=Math.round(+high.value);   // filter snaps to the year
-    updFill(); refreshEdges(); setStack();                         // thumb/fill glide smoothly
-  }
-  function snap(){ low.value=Math.round(+low.value); high.value=Math.round(+high.value);
-    curLo=+low.value; curHi=+high.value; updFill(); refreshEdges(); setStack(); }   // land on a tick when released
-  low.addEventListener("input",onSlide); high.addEventListener("input",onSlide);
-  low.addEventListener("change",snap);   high.addEventListener("change",snap);
-  updFill(); setStack();
-
-  // ---- checkbox controls ----
-  const upd=()=>{
-    node.select("text").style("display",document.getElementById("tLabels").checked?null:"none");
-    const showIso=document.getElementById("tIsolates").checked;
-    node.style("display",d=>(!showIso&&d.degree===0)?"none":null);
-    refreshEdges();
-  };
-  ["tLabels","tEdgeLabels","tIsolates"].forEach(id=>document.getElementById(id).addEventListener("change",upd));
-
-  // ---- play / pause auto-sweep ----
-  const playBtn=document.getElementById("tlPlay"); let timer=null;
-  const stopPlay=()=>{ if(timer){clearInterval(timer);timer=null;} playBtn.textContent="▶"; };
-  playBtn.addEventListener("click",()=>{
-    if(timer){ stopPlay(); return; }
-    playBtn.textContent="⏸";
-    if(curHi>=MAXY){ curHi=Math.max(curLo,MINY); high.value=curHi; onSlide(); }  // restart the sweep
-    timer=setInterval(()=>{
-      curHi++;
-      if(curHi>MAXY){ curHi=MAXY; high.value=curHi; onSlide(); stopPlay(); return; }
-      high.value=curHi; onSlide();
-    }, 650);
-  });
-
-  document.getElementById("timeline").hidden=false;
-  refreshEdges();
-
-  // ---- recent news ----
-  const byId=new Map(nodes.map(n=>[n.id,n]));
-  const nl=d3.select("#news");
-  (data.news||[]).forEach(x=>{
-    const who=x.faculty.join(" · ");
-    nl.append("li").html(
-      `<span class="when">${x.date||x.year||""}</span> — `+
-      `<a href="${x.id}" target="_blank" rel="noopener">${x.title}</a>`+
-      `<br><span class="who">${who}</span>`);
-  });
-  if(!(data.news||[]).length) nl.append("li").html('<span class="who">No dated collaborations found.</span>');
-
-  // ---- side panel ----
-  document.getElementById("stats").innerHTML =
-    `<div class="stat"><span>Faculty</span><b>${data.nodeCount}</b></div>`+
-    `<div class="stat"><span>Collaboration links</span><b>${data.edgeCount}</b></div>`+
-    `<div class="stat"><span>Co-authored papers (total)</span><b>${d3.sum(links,l=>l.weight)}</b></div>`+
-    `<div class="stat"><span>Unconnected faculty</span><b>${nodes.filter(n=>n.degree===0).length}</b></div>`;
-
-  const et=d3.select("#edgeTable");
-  links.slice(0,10).forEach(l=>{
-    et.append("tr").html(`<td>${l.source.id||l.source} — ${l.target.id||l.target}</td><td class="w">${l.weight}</td>`)
-      .on("mouseover",()=>flash(l.source.id||l.source,l.target.id||l.target))
-      .on("click",()=>openEdge(l));
-  });
-  const nt=d3.select("#nodeTable");
-  [...nodes].filter(n=>n.degree>0).sort((a,b)=>b.weightedDegree-a.weightedDegree).slice(0,8).forEach(n=>{
-    nt.append("tr").html(`<td>${n.id}</td><td class="w">${n.weightedDegree}</td>`);
-  });
-  function flash(a,b){
-    link.classed("hl",l=>(l.source.id===a&&l.target.id===b)||(l.source.id===b&&l.target.id===a));
-    setTimeout(()=>link.classed("hl",false),900);
-  }
-
-  const groups=[...new Set(nodes.map(n=>n.group))].sort((a,b)=>a-b);
-  document.getElementById("legend").innerHTML = groups.map(g=>
-    `<span><i class="dot" style="background:${groupColor(g)}"></i>${g<0?"no ND co-authors":"cluster "+(g+1)}</span>`).join("");
-
-  document.getElementById("foot").innerHTML =
-    `Data: ${data.source}. Generated ${data.generated}.<br>`+
-    `Node = faculty headshot from robotics.nd.edu · edge = shared authorship on OpenAlex. `+
-    `Roster, photos and papers refresh weekly via GitHub Actions. `+
-    `Publication totals are omitted (OpenAlex over-counts them); collaboration counts are shown.`+`<div class="ndfooter"><a class="mark" href="https://www.nd.edu/" aria-label="University of Notre Dame"><svg width="180" height="43" aria-hidden="true"><use xlink:href="#academic-mark"></use></svg></a><div class="cc">&copy; ${new Date().getFullYear()} <a href="https://www.nd.edu/">University of Notre Dame</a> &middot; <a href="https://www.nd.edu/about/accessibility/">Accessibility</a></div></div>`;
-}
-</script>
 <script>window.NDTConductorHost='https://conductor.nd.edu';</script>
 <script src="https://conductor.nd.edu/javascripts/themes/ndt/4.0/ndt.js"></script>
+<script src="gate.js"></script>
+<script src="app.js"></script>
+
 </body>
 </html>

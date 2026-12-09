@@ -42,6 +42,13 @@ jobs:
       - name: Install dependencies
         run: pip install -r scripts/requirements.txt
 
+      # The page's chrome (header, nav, footer, members' gate) is PAIR's, from
+      # nd-pair/pair-theme at the version in theme.lock.
+      - name: Fetch the shared theme
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: scripts/fetch_theme.sh
+
       - name: Crawl OpenAlex and rebuild graph
         env:
           # Set an OPENALEX_MAILTO repo secret to join OpenAlex's faster "polite pool".
@@ -49,12 +56,13 @@ jobs:
         run: |
           python scripts/crawl_openalex.py
           python scripts/build_site.py
+          python scripts/build_page.py
 
       - name: Commit refreshed data
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data assets
+          git add data assets index.html gate.js
           if git diff --cached --quiet; then
             echo "No data changes."
           else
@@ -67,7 +75,7 @@ jobs:
       - name: Assemble static site
         run: |
           rm -rf _site && mkdir -p _site
-          cp index.html _site/
+          cp index.html styles.css app.js gate.js _site/
           cp -r data _site/
           cp -r assets _site/ 2>/dev/null || true
           touch _site/.nojekyll
@@ -82,7 +90,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: >
-          node scripts/a11y_check.js --root _site
+          node scripts/a11y_check.js --root _site --session-storage nd_pair_site=1
           ${{ github.event_name == 'schedule' && '--warn-only' || '' }}
 
       - uses: actions/upload-pages-artifact@v3

@@ -16,6 +16,17 @@ hallucinated, are what the site displays.
 
 **Live site:** https://nd-pair.github.io/fcn/ — **internal page, password: `pair@nd`.**
 
+The page is part of the Physical AI and Robotics Initiative site: its header,
+navigation, footer and members' gate come from
+[`nd-pair/pair-theme`](https://github.com/nd-pair/pair-theme) (pinned in
+`theme.lock`), the same chrome as the main site, and the gate is answered once for
+both. `page/index.html` is the page's `<main>`; `styles.css` and `app.js` are the
+graph. Build it with:
+
+```bash
+scripts/fetch_theme.sh && python3 scripts/build_page.py
+```
+
 > **Note on the password.** This is a *soft* gate: the site is a public GitHub
 > Pages repo, so anyone can read `data/graph.json` directly regardless of the
 > password. It keeps casual visitors out and marks the page as internal, but it

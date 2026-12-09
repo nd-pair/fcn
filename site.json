@@ -1,0 +1,51 @@
+{
+  "name": "Physical AI and Robotics Initiative",
+  "tagline": "College of Engineering, University of Notre Dame",
+  "email": "ncorrell@nd.edu",
+  "base": "https://nd-pair.github.io/fcn/",
+  "home": "../",
+  "og_image": "assets/graph.png",
+  "breadcrumbs": [
+    {
+      "name": "College of Engineering",
+      "url": "https://engineering.nd.edu/"
+    },
+    {
+      "name": "Robotics at Notre Dame",
+      "url": "https://robotics.nd.edu/"
+    }
+  ],
+  "nav": [
+    [
+      "../",
+      "Home"
+    ],
+    [
+      "../laboratories.html",
+      "Laboratories"
+    ],
+    [
+      "../projects.html",
+      "Projects"
+    ],
+    [
+      "../people.html",
+      "People"
+    ],
+    [
+      "../publications.html",
+      "Publications"
+    ],
+    [
+      "../internal.html",
+      "Internal"
+    ]
+  ],
+  "logo": {
+    "sprite": "assets/pair-logo.svg",
+    "id": "logo-pair",
+    "width": 290,
+    "height": 66
+  },
+  "gate": true
+}
