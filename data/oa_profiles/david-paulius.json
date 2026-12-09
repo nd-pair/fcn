@@ -6,7 +6,7 @@
   "openalex_name": "David Paulius",
   "affiliation": "Brown University",
   "works_count": 25,
-  "cited_by_count": 691,
+  "cited_by_count": 698,
   "photo": "assets/faculty/david-paulius.jpg",
   "num_works_fetched": 22,
   "works": [
@@ -147,6 +147,26 @@
       ]
     },
     {
+      "id": "https://openalex.org/W4285044929",
+      "title": "Approximate Task Tree Retrieval in a Knowledge Network for Robotic Cooking",
+      "year": 2022,
+      "date": "2022-07-15",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5088099151",
+          "name": "Md Sadman Sakib"
+        },
+        {
+          "id": "https://openalex.org/A5040257276",
+          "name": "David Paulius"
+        },
+        {
+          "id": "https://openalex.org/A5100772261",
+          "name": "Yu Sun"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W4417011634",
       "title": "SkillWrapper: Generative Predicate Invention for Task-level Robot Planning",
       "year": 2025,
@@ -191,26 +211,6 @@
         {
           "id": "https://openalex.org/A5102284241",
           "name": "Naman Shah"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4285044929",
-      "title": "Approximate Task Tree Retrieval in a Knowledge Network for Robotic Cooking",
-      "year": 2022,
-      "date": "2022-07-15",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5088099151",
-          "name": "Md Sadman Sakib"
-        },
-        {
-          "id": "https://openalex.org/A5040257276",
-          "name": "David Paulius"
-        },
-        {
-          "id": "https://openalex.org/A5100772261",
-          "name": "Yu Sun"
         }
       ]
     },
@@ -275,6 +275,18 @@
       ]
     },
     {
+      "id": "https://openalex.org/W3042811070",
+      "title": "A Motion Taxonomy for Manipulation Embedding",
+      "year": 2020,
+      "date": "2020-07-12",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5040257276",
+          "name": "David Paulius"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W2977286734",
       "title": "Manipulation Motion Taxonomy and Coding for Robots",
       "year": 2019,
@@ -299,23 +311,15 @@
       ]
     },
     {
-      "id": "https://openalex.org/W3042811070",
-      "title": "A Motion Taxonomy for Manipulation Embedding",
-      "year": 2020,
-      "date": "2020-07-12",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5040257276",
-          "name": "David Paulius"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W3170222945",
       "title": "Evaluating Recipes Generated from Functional Object-Oriented Network",
       "year": 2021,
       "date": "2021-06-01",
       "coauthors": [
+        {
+          "id": "https://openalex.org/A5088099151",
+          "name": "Md Sadman Sakib"
+        },
         {
           "id": "https://openalex.org/A5028530825",
           "name": "Hailey Baez"
@@ -355,6 +359,26 @@
       ]
     },
     {
+      "id": "https://openalex.org/W3046248787",
+      "title": "Estimating Motion Codes from Demonstration Videos",
+      "year": 2020,
+      "date": "2020-10-24",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5026314173",
+          "name": "Maxat Alibayev"
+        },
+        {
+          "id": "https://openalex.org/A5040257276",
+          "name": "David Paulius"
+        },
+        {
+          "id": "https://openalex.org/A5107072461",
+          "name": "Yu Ming Sun"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W4312266818",
       "title": "Robot Learning of Assembly Tasks from Non-expert Demonstrations using Functional Object-Oriented Network",
       "year": 2022,
@@ -375,26 +399,6 @@
         {
           "id": "https://openalex.org/A5015201721",
           "name": "Yunyi Jia"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W3046248787",
-      "title": "Estimating Motion Codes from Demonstration Videos",
-      "year": 2020,
-      "date": "2020-10-24",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5026314173",
-          "name": "Maxat Alibayev"
-        },
-        {
-          "id": "https://openalex.org/A5040257276",
-          "name": "David Paulius"
-        },
-        {
-          "id": "https://openalex.org/A5107072461",
-          "name": "Yu Ming Sun"
         }
       ]
     },

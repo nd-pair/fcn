@@ -4,11 +4,11 @@
   "query_name": "Zhi Zheng",
   "openalex_id": "https://openalex.org/A5065741205",
   "openalex_name": "Zhi Zheng",
-  "affiliation": "Wuhan University",
-  "works_count": 55,
-  "cited_by_count": 1585,
+  "affiliation": "University of Notre Dame",
+  "works_count": 56,
+  "cited_by_count": 1595,
   "photo": "assets/faculty/zhi-zheng.jpg",
-  "num_works_fetched": 55,
+  "num_works_fetched": 56,
   "works": [
     {
       "id": "https://openalex.org/W2063238761",
@@ -287,38 +287,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W3005368745",
-      "title": "A Randomized Controlled Trial of an Intelligent Robotic Response to Joint Attention Intervention System",
-      "year": 2020,
-      "date": "2020-02-05",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5065741205",
-          "name": "Zhi Zheng"
-        },
-        {
-          "id": "https://openalex.org/A5042012742",
-          "name": "Guangtao Nie"
-        },
-        {
-          "id": "https://openalex.org/A5005610402",
-          "name": "Amy R. Swanson"
-        },
-        {
-          "id": "https://openalex.org/A5012357013",
-          "name": "Amy S. Weitlauf"
-        },
-        {
-          "id": "https://openalex.org/A5050040186",
-          "name": "Zachary E. Warren"
-        },
-        {
-          "id": "https://openalex.org/A5076622286",
-          "name": "Nilanjan Sarkar"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W1974454998",
       "title": "Autonomous robot-mediated imitation learning for children with autism",
       "year": 2014,
@@ -339,6 +307,38 @@
         {
           "id": "https://openalex.org/A5005610402",
           "name": "Amy R. Swanson"
+        },
+        {
+          "id": "https://openalex.org/A5050040186",
+          "name": "Zachary E. Warren"
+        },
+        {
+          "id": "https://openalex.org/A5076622286",
+          "name": "Nilanjan Sarkar"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3005368745",
+      "title": "A Randomized Controlled Trial of an Intelligent Robotic Response to Joint Attention Intervention System",
+      "year": 2020,
+      "date": "2020-02-05",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5065741205",
+          "name": "Zhi Zheng"
+        },
+        {
+          "id": "https://openalex.org/A5042012742",
+          "name": "Guangtao Nie"
+        },
+        {
+          "id": "https://openalex.org/A5005610402",
+          "name": "Amy R. Swanson"
+        },
+        {
+          "id": "https://openalex.org/A5012357013",
+          "name": "Amy S. Weitlauf"
         },
         {
           "id": "https://openalex.org/A5050040186",
@@ -971,18 +971,18 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2529160023",
-      "title": "Longitudinal Impact of Autonomous Robot-Mediated Joint Attention Intervention for Young Children with ASD",
-      "year": 2016,
-      "date": "2016-10-07",
+      "id": "https://openalex.org/W1566088435",
+      "title": "Robot-mediated mixed gesture imitation skill training for young children with ASD",
+      "year": 2015,
+      "date": "2015-07-01",
       "coauthors": [
         {
           "id": "https://openalex.org/A5065741205",
           "name": "Zhi Zheng"
         },
         {
-          "id": "https://openalex.org/A5042012742",
-          "name": "Guangtao Nie"
+          "id": "https://openalex.org/A5015239299",
+          "name": "Eric M. Young"
         },
         {
           "id": "https://openalex.org/A5005610402",
@@ -1003,18 +1003,18 @@
       ]
     },
     {
-      "id": "https://openalex.org/W1566088435",
-      "title": "Robot-mediated mixed gesture imitation skill training for young children with ASD",
-      "year": 2015,
-      "date": "2015-07-01",
+      "id": "https://openalex.org/W2529160023",
+      "title": "Longitudinal Impact of Autonomous Robot-Mediated Joint Attention Intervention for Young Children with ASD",
+      "year": 2016,
+      "date": "2016-10-07",
       "coauthors": [
         {
           "id": "https://openalex.org/A5065741205",
           "name": "Zhi Zheng"
         },
         {
-          "id": "https://openalex.org/A5015239299",
-          "name": "Eric M. Young"
+          "id": "https://openalex.org/A5042012742",
+          "name": "Guangtao Nie"
         },
         {
           "id": "https://openalex.org/A5005610402",
@@ -1241,6 +1241,10 @@
       "date": "2021-11-01",
       "coauthors": [
         {
+          "id": "https://openalex.org/A5077751339",
+          "name": "Zhiwei Yu"
+        },
+        {
           "id": "https://openalex.org/A5004595272",
           "name": "Cory A. Crane"
         },
@@ -1315,6 +1319,34 @@
       ]
     },
     {
+      "id": "https://openalex.org/W4366826851",
+      "title": "An Exploration of Robot-Mediated Tai Chi Exercise for Older Adults",
+      "year": 2023,
+      "date": "2023-04-24",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5065741205",
+          "name": "Zhi Zheng"
+        },
+        {
+          "id": "https://openalex.org/A5047621140",
+          "name": "Hyunkyoung Oh"
+        },
+        {
+          "id": "https://openalex.org/A5011898322",
+          "name": "Mayesha Sahir Mim"
+        },
+        {
+          "id": "https://openalex.org/A5058027944",
+          "name": "Wonchan Choi"
+        },
+        {
+          "id": "https://openalex.org/A5087302608",
+          "name": "Yura Lee"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W3199926313",
       "title": "The impact of robots on children with autism spectrum disorder",
       "year": 2017,
@@ -1343,34 +1375,6 @@
         {
           "id": "https://openalex.org/A5076622286",
           "name": "Nilanjan Sarkar"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4366826851",
-      "title": "An Exploration of Robot-Mediated Tai Chi Exercise for Older Adults",
-      "year": 2023,
-      "date": "2023-04-24",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5065741205",
-          "name": "Zhi Zheng"
-        },
-        {
-          "id": "https://openalex.org/A5047621140",
-          "name": "Hyunkyoung Oh"
-        },
-        {
-          "id": "https://openalex.org/A5011898322",
-          "name": "Mayesha Sahir Mim"
-        },
-        {
-          "id": "https://openalex.org/A5058027944",
-          "name": "Wonchan Choi"
-        },
-        {
-          "id": "https://openalex.org/A5087302608",
-          "name": "Yura Lee"
         }
       ]
     },
@@ -1643,6 +1647,46 @@
         {
           "id": "https://openalex.org/A5123017837",
           "name": "Ze Zhou"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7128729663",
+      "title": "Identifying Evidence-Based Nudges in Biomedical Literature with Large Language Models",
+      "year": 2026,
+      "date": "2026-02-10",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5125690227",
+          "name": "Jaydeep Chauhan"
+        },
+        {
+          "id": "https://openalex.org/A5107454516",
+          "name": "Mark Seidman"
+        },
+        {
+          "id": "https://openalex.org/A5107609258",
+          "name": "Pezhman Raeisian Parvari"
+        },
+        {
+          "id": "https://openalex.org/A5065741205",
+          "name": "Zhi Zheng"
+        },
+        {
+          "id": "https://openalex.org/A5083472980",
+          "name": "Zina Ben Miled"
+        },
+        {
+          "id": "https://openalex.org/A5012273620",
+          "name": "Cristina Barboi"
+        },
+        {
+          "id": "https://openalex.org/A5064156865",
+          "name": "Andrew Alexander Gonzalez"
+        },
+        {
+          "id": "https://openalex.org/A5019055956",
+          "name": "Malaz A. Boustani"
         }
       ]
     },

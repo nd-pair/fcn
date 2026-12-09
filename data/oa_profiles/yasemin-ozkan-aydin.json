@@ -5,8 +5,8 @@
   "openalex_id": "https://openalex.org/A5031304323",
   "openalex_name": "Yasemin Ozkan-Aydin",
   "affiliation": "University of Notre Dame",
-  "works_count": 77,
-  "cited_by_count": 1466,
+  "works_count": 76,
+  "cited_by_count": 1463,
   "photo": "assets/faculty/yasemin-ozkan-aydin.jpeg",
   "num_works_fetched": 76,
   "works": [
@@ -353,16 +353,12 @@
       "date": "2025-03-05",
       "coauthors": [
         {
-          "id": "https://openalex.org/A5031304323",
-          "name": "Yasemin Ozkan-Aydin"
-        },
-        {
           "id": "https://openalex.org/A5012726821",
           "name": "Nnamdi Chikere"
         },
         {
-          "id": "https://openalex.org/A5160577637",
-          "name": "John Mcelroy"
+          "id": "https://openalex.org/A5166410479",
+          "name": "John Simon McElroy"
         },
         {
           "id": "https://openalex.org/A5031304323",
@@ -935,6 +931,26 @@
       ]
     },
     {
+      "id": "https://openalex.org/W4386126125",
+      "title": "The effect of tail stiffness on a sprawling quadruped locomotion",
+      "year": 2023,
+      "date": "2023-08-24",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5030397890",
+          "name": "Josh Buckley"
+        },
+        {
+          "id": "https://openalex.org/A5012726821",
+          "name": "Nnamdi Chikere"
+        },
+        {
+          "id": "https://openalex.org/A5031304323",
+          "name": "Yasemin Ozkan-Aydin"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W2968154301",
       "title": "A Hierarchical Geometric Framework to Design Locomotive Gaits for Highly Articulated Robots",
       "year": 2019,
@@ -971,26 +987,6 @@
         {
           "id": "https://openalex.org/A5078622216",
           "name": "Daniel I. Goldman"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4386126125",
-      "title": "The effect of tail stiffness on a sprawling quadruped locomotion",
-      "year": 2023,
-      "date": "2023-08-24",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5030397890",
-          "name": "Josh Buckley"
-        },
-        {
-          "id": "https://openalex.org/A5012726821",
-          "name": "Nnamdi Chikere"
-        },
-        {
-          "id": "https://openalex.org/A5031304323",
-          "name": "Yasemin Ozkan-Aydin"
         }
       ]
     },
@@ -1301,8 +1297,16 @@
           "name": "Sean Even"
         },
         {
+          "id": "https://openalex.org/A5166010387",
+          "name": "Patrick S. Martinez"
+        },
+        {
           "id": "https://openalex.org/A5114387340",
           "name": "Cora Keogh"
+        },
+        {
+          "id": "https://openalex.org/A5166010388",
+          "name": "Oliver Gross"
         },
         {
           "id": "https://openalex.org/A5031304323",
@@ -1379,6 +1383,10 @@
         {
           "id": "https://openalex.org/A5048906141",
           "name": "Howie Choset"
+        },
+        {
+          "id": "https://openalex.org/A5078622216",
+          "name": "Daniel I. Goldman"
         }
       ]
     },

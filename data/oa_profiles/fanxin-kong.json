@@ -6,7 +6,7 @@
   "openalex_name": "Fanxin Kong",
   "affiliation": "University of Notre Dame",
   "works_count": 84,
-  "cited_by_count": 3426,
+  "cited_by_count": 3454,
   "photo": "assets/faculty/fanxin-kong.jpg",
   "num_works_fetched": 84,
   "works": [
@@ -259,6 +259,26 @@
       ]
     },
     {
+      "id": "https://openalex.org/W2152696988",
+      "title": "Energy-efficient scheduling of real-time tasks on cluster-based multicores",
+      "year": 2011,
+      "date": "2011-03-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5007560139",
+          "name": "Fanxin Kong"
+        },
+        {
+          "id": "https://openalex.org/A5100364988",
+          "name": "Yi Wang"
+        },
+        {
+          "id": "https://openalex.org/A5001074845",
+          "name": "Qingxu Deng"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W2040597306",
       "title": "Quantity Versus Quality: Optimal Harvesting Wind Power for the Smart Grid",
       "year": 2014,
@@ -387,26 +407,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2152696988",
-      "title": "Energy-efficient scheduling of real-time tasks on cluster-based multicores",
-      "year": 2011,
-      "date": "2011-03-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5007560139",
-          "name": "Fanxin Kong"
-        },
-        {
-          "id": "https://openalex.org/A5100364988",
-          "name": "Yi Wang"
-        },
-        {
-          "id": "https://openalex.org/A5001074845",
-          "name": "Qingxu Deng"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W2596202947",
       "title": "Reliability and Temporality Optimization for Multiple Coexisting WirelessHART Networks in Industrial Environments",
       "year": 2017,
@@ -431,6 +431,42 @@
         {
           "id": "https://openalex.org/A5005866333",
           "name": "Peng Zeng"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2597605236",
+      "title": "A Hierarchical Data Transmission Framework for Industrial Wireless Sensor and Actuator Networks",
+      "year": 2017,
+      "date": "2017-03-23",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5100607357",
+          "name": "Xi Hai Jin"
+        },
+        {
+          "id": "https://openalex.org/A5007560139",
+          "name": "Fanxin Kong"
+        },
+        {
+          "id": "https://openalex.org/A5072308822",
+          "name": "Linghe Kong"
+        },
+        {
+          "id": "https://openalex.org/A5100371075",
+          "name": "Huihui Helen Wang"
+        },
+        {
+          "id": "https://openalex.org/A5007491154",
+          "name": "Changqing Xia"
+        },
+        {
+          "id": "https://openalex.org/A5005866333",
+          "name": "Peng Zeng"
+        },
+        {
+          "id": "https://openalex.org/A5001074845",
+          "name": "Qingxu Deng"
         }
       ]
     },
@@ -499,42 +535,6 @@
         {
           "id": "https://openalex.org/A5030456600",
           "name": "Insup Lee"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2597605236",
-      "title": "A Hierarchical Data Transmission Framework for Industrial Wireless Sensor and Actuator Networks",
-      "year": 2017,
-      "date": "2017-03-23",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5100607357",
-          "name": "Xi Hai Jin"
-        },
-        {
-          "id": "https://openalex.org/A5007560139",
-          "name": "Fanxin Kong"
-        },
-        {
-          "id": "https://openalex.org/A5072308822",
-          "name": "Linghe Kong"
-        },
-        {
-          "id": "https://openalex.org/A5100371075",
-          "name": "Huihui Helen Wang"
-        },
-        {
-          "id": "https://openalex.org/A5007491154",
-          "name": "Changqing Xia"
-        },
-        {
-          "id": "https://openalex.org/A5005866333",
-          "name": "Peng Zeng"
-        },
-        {
-          "id": "https://openalex.org/A5001074845",
-          "name": "Qingxu Deng"
         }
       ]
     },
@@ -679,6 +679,54 @@
       ]
     },
     {
+      "id": "https://openalex.org/W3202898377",
+      "title": "Recovery-by-Learning: Restoring Autonomous Cyber-physical Systems from Sensor Attacks",
+      "year": 2021,
+      "date": "2021-08-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5013819603",
+          "name": "Francis E. Akowuah"
+        },
+        {
+          "id": "https://openalex.org/A5030401140",
+          "name": "Romesh Prasad"
+        },
+        {
+          "id": "https://openalex.org/A5087208536",
+          "name": "Carlos Omar Espinoza"
+        },
+        {
+          "id": "https://openalex.org/A5007560139",
+          "name": "Fanxin Kong"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3123597170",
+      "title": "A Data-Driven Model Predictive Control for Alleviating Thermal Overloads in the Presence of Possible False Data",
+      "year": 2021,
+      "date": "2021-01-15",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5009578306",
+          "name": "Rui Ma"
+        },
+        {
+          "id": "https://openalex.org/A5074477879",
+          "name": "Sagnik Basumallik"
+        },
+        {
+          "id": "https://openalex.org/A5069239725",
+          "name": "Sara Eftekharnejad"
+        },
+        {
+          "id": "https://openalex.org/A5007560139",
+          "name": "Fanxin Kong"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W4391583783",
       "title": "Learn-to-Respond: Sequence-Predictive Recovery from Sensor Attacks in Cyber-Physical Systems",
       "year": 2023,
@@ -719,54 +767,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W3123597170",
-      "title": "A Data-Driven Model Predictive Control for Alleviating Thermal Overloads in the Presence of Possible False Data",
-      "year": 2021,
-      "date": "2021-01-15",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5009578306",
-          "name": "Rui Ma"
-        },
-        {
-          "id": "https://openalex.org/A5074477879",
-          "name": "Sagnik Basumallik"
-        },
-        {
-          "id": "https://openalex.org/A5069239725",
-          "name": "Sara Eftekharnejad"
-        },
-        {
-          "id": "https://openalex.org/A5007560139",
-          "name": "Fanxin Kong"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W3202898377",
-      "title": "Recovery-by-Learning: Restoring Autonomous Cyber-physical Systems from Sensor Attacks",
-      "year": 2021,
-      "date": "2021-08-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5013819603",
-          "name": "Francis E. Akowuah"
-        },
-        {
-          "id": "https://openalex.org/A5030401140",
-          "name": "Romesh Prasad"
-        },
-        {
-          "id": "https://openalex.org/A5087208536",
-          "name": "Carlos Omar Espinoza"
-        },
-        {
-          "id": "https://openalex.org/A5007560139",
-          "name": "Fanxin Kong"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W2246825951",
       "title": "Distributed Deadline and Renewable Aware Electric Vehicle Demand Response in the Smart Grid",
       "year": 2015,
@@ -779,6 +779,30 @@
         {
           "id": "https://openalex.org/A5100372152",
           "name": "Xue Liu"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2123209897",
+      "title": "Minimizing Multi-resource Energy for Real-Time Systems with Discrete Operation Modes",
+      "year": 2010,
+      "date": "2010-07-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5007560139",
+          "name": "Fanxin Kong"
+        },
+        {
+          "id": "https://openalex.org/A5036674802",
+          "name": "Yiqun Wang"
+        },
+        {
+          "id": "https://openalex.org/A5001074845",
+          "name": "Qingxu Deng"
+        },
+        {
+          "id": "https://openalex.org/A5100748818",
+          "name": "Wang Yi"
         }
       ]
     },
@@ -843,26 +867,22 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2123209897",
-      "title": "Minimizing Multi-resource Energy for Real-Time Systems with Discrete Operation Modes",
-      "year": 2010,
-      "date": "2010-07-01",
+      "id": "https://openalex.org/W4404101567",
+      "title": "Backdoor Attacks on Safe Reinforcement Learning-Enabled Cyber\u2013Physical Systems",
+      "year": 2024,
+      "date": "2024-11-01",
       "coauthors": [
+        {
+          "id": "https://openalex.org/A5108999535",
+          "name": "Shixiong Jiang"
+        },
+        {
+          "id": "https://openalex.org/A5100761835",
+          "name": "Mengyu Liu"
+        },
         {
           "id": "https://openalex.org/A5007560139",
           "name": "Fanxin Kong"
-        },
-        {
-          "id": "https://openalex.org/A5036674802",
-          "name": "Yiqun Wang"
-        },
-        {
-          "id": "https://openalex.org/A5001074845",
-          "name": "Qingxu Deng"
-        },
-        {
-          "id": "https://openalex.org/A5100748818",
-          "name": "Wang Yi"
         }
       ]
     },
@@ -1011,26 +1031,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4404101567",
-      "title": "Backdoor Attacks on Safe Reinforcement Learning-Enabled Cyber\u2013Physical Systems",
-      "year": 2024,
-      "date": "2024-11-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5108999535",
-          "name": "Shixiong Jiang"
-        },
-        {
-          "id": "https://openalex.org/A5100761835",
-          "name": "Mengyu Liu"
-        },
-        {
-          "id": "https://openalex.org/A5007560139",
-          "name": "Fanxin Kong"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W2015020077",
       "title": "Auc2Charge: An Online Auction Framework for Eectric Vehicle Park-and-Charge",
       "year": 2015,
@@ -1095,6 +1095,18 @@
       ]
     },
     {
+      "id": "https://openalex.org/W2775898841",
+      "title": "Sustainable Transportation with Electric Vehicles",
+      "year": 2017,
+      "date": "2017-12-18",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5007560139",
+          "name": "Fanxin Kong"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W3011776991",
       "title": "Recovery-based Model Predictive Control for Cascade Mitigation under Cyber-Physical Attacks",
       "year": 2020,
@@ -1112,18 +1124,6 @@
           "id": "https://openalex.org/A5069239725",
           "name": "Sara Eftekharnejad"
         },
-        {
-          "id": "https://openalex.org/A5007560139",
-          "name": "Fanxin Kong"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2775898841",
-      "title": "Sustainable Transportation with Electric Vehicles",
-      "year": 2017,
-      "date": "2017-12-18",
-      "coauthors": [
         {
           "id": "https://openalex.org/A5007560139",
           "name": "Fanxin Kong"
@@ -1240,6 +1240,10 @@
       "year": 2025,
       "date": "2025-05-21",
       "coauthors": [
+        {
+          "id": "https://openalex.org/A5047269850",
+          "name": "Jialiang Fan"
+        },
         {
           "id": "https://openalex.org/A5007560139",
           "name": "Fanxin Kong"
@@ -1607,6 +1611,26 @@
       ]
     },
     {
+      "id": "https://openalex.org/W4245750689",
+      "title": "Optimal energy source selection and capacity planning for green datacenters",
+      "year": 2014,
+      "date": "2014-06-16",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5007560139",
+          "name": "Fanxin Kong"
+        },
+        {
+          "id": "https://openalex.org/A5100372152",
+          "name": "Xue Liu"
+        },
+        {
+          "id": "https://openalex.org/A5102903314",
+          "name": "Lei Rao"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W1574056692",
       "title": "A feedback scheduling framework for component-based soft real-time systems",
       "year": 2015,
@@ -1631,26 +1655,6 @@
         {
           "id": "https://openalex.org/A5047385412",
           "name": "Thomas Nolte"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4245750689",
-      "title": "Optimal energy source selection and capacity planning for green datacenters",
-      "year": 2014,
-      "date": "2014-06-16",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5007560139",
-          "name": "Fanxin Kong"
-        },
-        {
-          "id": "https://openalex.org/A5100372152",
-          "name": "Xue Liu"
-        },
-        {
-          "id": "https://openalex.org/A5102903314",
-          "name": "Lei Rao"
         }
       ]
     },

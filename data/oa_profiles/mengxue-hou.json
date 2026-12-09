@@ -6,7 +6,7 @@
   "openalex_name": "Mengxue Hou",
   "affiliation": "University of Notre Dame",
   "works_count": 32,
-  "cited_by_count": 293,
+  "cited_by_count": 295,
   "photo": "assets/faculty/mengxue-hou.jpg",
   "num_works_fetched": 32,
   "works": [
@@ -219,6 +219,26 @@
       ]
     },
     {
+      "id": "https://openalex.org/W4416726780",
+      "title": "Active Perception for Underwater Vehicle Navigation based on Belief Space Planning",
+      "year": 2025,
+      "date": "2025-09-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5089297052",
+          "name": "Zongyao Liu"
+        },
+        {
+          "id": "https://openalex.org/A5040769000",
+          "name": "Ruochu Yang"
+        },
+        {
+          "id": "https://openalex.org/A5063884621",
+          "name": "Mengxue Hou"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W4283834141",
       "title": "Human pointing motion during interaction with an autonomous blimp",
       "year": 2022,
@@ -263,26 +283,6 @@
         {
           "id": "https://openalex.org/A5068994727",
           "name": "Fumin Zhang"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4416726780",
-      "title": "Active Perception for Underwater Vehicle Navigation based on Belief Space Planning",
-      "year": 2025,
-      "date": "2025-09-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5089297052",
-          "name": "Zongyao Liu"
-        },
-        {
-          "id": "https://openalex.org/A5040769000",
-          "name": "Ruochu Yang"
-        },
-        {
-          "id": "https://openalex.org/A5063884621",
-          "name": "Mengxue Hou"
         }
       ]
     },

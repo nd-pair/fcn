@@ -6,7 +6,7 @@
   "openalex_name": "Michael D. Lemmon",
   "affiliation": "University of Notre Dame",
   "works_count": 233,
-  "cited_by_count": 7557,
+  "cited_by_count": 7589,
   "photo": "assets/faculty/michael-lemmon.jpg",
   "num_works_fetched": 197,
   "works": [
@@ -139,6 +139,10 @@
         {
           "id": "https://openalex.org/A5003896287",
           "name": "Martin Haenggi"
+        },
+        {
+          "id": "https://openalex.org/A5101611201",
+          "name": "Min Xie"
         }
       ]
     },
@@ -403,26 +407,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2115329200",
-      "title": "A logical DES approach to the design of hybrid control systems",
-      "year": 1996,
-      "date": "1996-06-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5011661477",
-          "name": "James A. Stiver"
-        },
-        {
-          "id": "https://openalex.org/A5077171773",
-          "name": "Panos J. Antsaklis"
-        },
-        {
-          "id": "https://openalex.org/A5022295836",
-          "name": "Michael D. Lemmon"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W2124901174",
       "title": "Feedback control of Petri nets based on place invariants",
       "year": 2002,
@@ -443,6 +427,26 @@
         {
           "id": "https://openalex.org/A5077171773",
           "name": "Panos J. Antsaklis"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2115329200",
+      "title": "A logical DES approach to the design of hybrid control systems",
+      "year": 1996,
+      "date": "1996-06-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5011661477",
+          "name": "James A. Stiver"
+        },
+        {
+          "id": "https://openalex.org/A5077171773",
+          "name": "Panos J. Antsaklis"
+        },
+        {
+          "id": "https://openalex.org/A5022295836",
+          "name": "Michael D. Lemmon"
         }
       ]
     },
@@ -565,8 +569,8 @@
           "name": "Lindsay A. Seders"
         },
         {
-          "id": "https://openalex.org/A5113585141",
-          "name": "Caitlyn Shea"
+          "id": "https://openalex.org/A5063117969",
+          "name": "Caitlyn S. Butler"
         },
         {
           "id": "https://openalex.org/A5022295836",
@@ -599,18 +603,22 @@
       ]
     },
     {
-      "id": "https://openalex.org/W1965585108",
-      "title": "Globally Coordinated Distributed Storm Water Management System",
-      "year": 2015,
-      "date": "2015-04-13",
+      "id": "https://openalex.org/W2740090334",
+      "title": "Formal Methods for Stability Analysis of Networked Control Systems With IEEE 802.15.4 Protocol",
+      "year": 2017,
+      "date": "2017-07-26",
       "coauthors": [
         {
-          "id": "https://openalex.org/A5074199849",
-          "name": "Luis A. Montestruque"
+          "id": "https://openalex.org/A5100672632",
+          "name": "Bo Wu"
         },
         {
           "id": "https://openalex.org/A5022295836",
           "name": "Michael D. Lemmon"
+        },
+        {
+          "id": "https://openalex.org/A5045445273",
+          "name": "Hai Lin"
         }
       ]
     },
@@ -671,22 +679,18 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2740090334",
-      "title": "Formal Methods for Stability Analysis of Networked Control Systems With IEEE 802.15.4 Protocol",
-      "year": 2017,
-      "date": "2017-07-26",
+      "id": "https://openalex.org/W1965585108",
+      "title": "Globally Coordinated Distributed Storm Water Management System",
+      "year": 2015,
+      "date": "2015-04-13",
       "coauthors": [
         {
-          "id": "https://openalex.org/A5100672632",
-          "name": "Bo Wu"
+          "id": "https://openalex.org/A5074199849",
+          "name": "Luis A. Montestruque"
         },
         {
           "id": "https://openalex.org/A5022295836",
           "name": "Michael D. Lemmon"
-        },
-        {
-          "id": "https://openalex.org/A5045445273",
-          "name": "Hai Lin"
         }
       ]
     },
@@ -855,22 +859,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2105810686",
-      "title": "Self-triggered feedback systems with state-independent disturbances",
-      "year": 2009,
-      "date": "2009-01-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5100333208",
-          "name": "Xiaofeng Wang"
-        },
-        {
-          "id": "https://openalex.org/A5022295836",
-          "name": "Michael D. Lemmon"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W2036542986",
       "title": "Voltage stability of weak power distribution networks with inverter connected sources",
       "year": 2013,
@@ -883,6 +871,26 @@
         {
           "id": "https://openalex.org/A5080268090",
           "name": "Meng Xia"
+        },
+        {
+          "id": "https://openalex.org/A5022295836",
+          "name": "Michael D. Lemmon"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2050453521",
+      "title": "Resilient event triggered systems with limited communication",
+      "year": 2012,
+      "date": "2012-12-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5046121646",
+          "name": "Lichun Li"
+        },
+        {
+          "id": "https://openalex.org/A5026465150",
+          "name": "Bin Hu"
         },
         {
           "id": "https://openalex.org/A5022295836",
@@ -931,14 +939,14 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2122679182",
-      "title": "Distributed flow control using embedded sensor-actuator networks for the reduction of Combined Sewer Overflow (CSO) events",
-      "year": 2007,
-      "date": "2007-01-01",
+      "id": "https://openalex.org/W2105810686",
+      "title": "Self-triggered feedback systems with state-independent disturbances",
+      "year": 2009,
+      "date": "2009-01-01",
       "coauthors": [
         {
-          "id": "https://openalex.org/A5030450582",
-          "name": "Pu Wan"
+          "id": "https://openalex.org/A5100333208",
+          "name": "Xiaofeng Wang"
         },
         {
           "id": "https://openalex.org/A5022295836",
@@ -947,18 +955,14 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2050453521",
-      "title": "Resilient event triggered systems with limited communication",
-      "year": 2012,
-      "date": "2012-12-01",
+      "id": "https://openalex.org/W2122679182",
+      "title": "Distributed flow control using embedded sensor-actuator networks for the reduction of Combined Sewer Overflow (CSO) events",
+      "year": 2007,
+      "date": "2007-01-01",
       "coauthors": [
         {
-          "id": "https://openalex.org/A5046121646",
-          "name": "Lichun Li"
-        },
-        {
-          "id": "https://openalex.org/A5026465150",
-          "name": "Bin Hu"
+          "id": "https://openalex.org/A5030450582",
+          "name": "Pu Wan"
         },
         {
           "id": "https://openalex.org/A5022295836",
@@ -1171,22 +1175,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2140739342",
-      "title": "Competitive learning with generalized winner-take-all activation",
-      "year": 1992,
-      "date": "1992-03-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5022295836",
-          "name": "Michael D. Lemmon"
-        },
-        {
-          "id": "https://openalex.org/A5055345322",
-          "name": "B. V. K. Vijaya Kumar"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W1523125488",
       "title": "Finite-gain L2 stability in distributed event-triggered networked control systems with data dropouts",
       "year": 2009,
@@ -1271,6 +1259,22 @@
         {
           "id": "https://openalex.org/A5100623628",
           "name": "Song Han"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2140739342",
+      "title": "Competitive learning with generalized winner-take-all activation",
+      "year": 1992,
+      "date": "1992-03-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5022295836",
+          "name": "Michael D. Lemmon"
+        },
+        {
+          "id": "https://openalex.org/A5055345322",
+          "name": "B. V. K. Vijaya Kumar"
         }
       ]
     },
@@ -1567,6 +1571,46 @@
       ]
     },
     {
+      "id": "https://openalex.org/W2727562789",
+      "title": "An Invariant based Approach to the Design of Hybrid Control Systems",
+      "year": 1996,
+      "date": "1996-06-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5011661477",
+          "name": "James A. Stiver"
+        },
+        {
+          "id": "https://openalex.org/A5077171773",
+          "name": "Panos J. Antsaklis"
+        },
+        {
+          "id": "https://openalex.org/A5022295836",
+          "name": "Michael D. Lemmon"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2022765575",
+      "title": "Formal methods for stability analysis of networked control systems with IEEE 802.15.4 protocol",
+      "year": 2014,
+      "date": "2014-12-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5100672632",
+          "name": "Bo Wu"
+        },
+        {
+          "id": "https://openalex.org/A5045445273",
+          "name": "Hai Lin"
+        },
+        {
+          "id": "https://openalex.org/A5022295836",
+          "name": "Michael D. Lemmon"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W2062021735",
       "title": "Stability analysis for wireless networked control system in unslotted IEEE 802.15.4 protocol",
       "year": 2014,
@@ -1695,26 +1739,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2022765575",
-      "title": "Formal methods for stability analysis of networked control systems with IEEE 802.15.4 protocol",
-      "year": 2014,
-      "date": "2014-12-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5100672632",
-          "name": "Bo Wu"
-        },
-        {
-          "id": "https://openalex.org/A5045445273",
-          "name": "Hai Lin"
-        },
-        {
-          "id": "https://openalex.org/A5022295836",
-          "name": "Michael D. Lemmon"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W1927720263",
       "title": "Event identification in hybrid control systems",
       "year": 2002,
@@ -1835,6 +1859,22 @@
       ]
     },
     {
+      "id": "https://openalex.org/W2171343298",
+      "title": "On the transformation of maximally permissive marking-based liveness enforcing supervisors into monitor supervisors",
+      "year": 2002,
+      "date": "2002-11-11",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5052459444",
+          "name": "Kun He"
+        },
+        {
+          "id": "https://openalex.org/A5022295836",
+          "name": "Michael D. Lemmon"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W2116727377",
       "title": "Cohesive Swarming under Consensus",
       "year": 2006,
@@ -1875,22 +1915,6 @@
         {
           "id": "https://openalex.org/A5025702566",
           "name": "Tua A. Tamba"
-        },
-        {
-          "id": "https://openalex.org/A5022295836",
-          "name": "Michael D. Lemmon"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2171343298",
-      "title": "On the transformation of maximally permissive marking-based liveness enforcing supervisors into monitor supervisors",
-      "year": 2002,
-      "date": "2002-11-11",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5052459444",
-          "name": "Kun He"
         },
         {
           "id": "https://openalex.org/A5022295836",
@@ -2199,26 +2223,6 @@
         {
           "id": "https://openalex.org/A5108194644",
           "name": "Christopher J. Bett"
-        },
-        {
-          "id": "https://openalex.org/A5022295836",
-          "name": "Michael D. Lemmon"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2727562789",
-      "title": "An Invariant based Approach to the Design of Hybrid Control Systems",
-      "year": 1996,
-      "date": "1996-06-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5011661477",
-          "name": "James A. Stiver"
-        },
-        {
-          "id": "https://openalex.org/A5077171773",
-          "name": "Panos J. Antsaklis"
         },
         {
           "id": "https://openalex.org/A5022295836",
@@ -2699,22 +2703,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W1521631800",
-      "title": "Extracting Stable Timed Automata from Switched Model Reference Systems",
-      "year": 1999,
-      "date": "1999-11-19",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5022295836",
-          "name": "Michael D. Lemmon"
-        },
-        {
-          "id": "https://openalex.org/A5108194644",
-          "name": "Christopher J. Bett"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W1485553699",
       "title": "Safe implementations of supervisory commands",
       "year": 1997,
@@ -2731,14 +2719,18 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2160368942",
-      "title": "Self-Organizing Neural Networks for Multitarget Track Initiation",
-      "year": 1989,
-      "date": "1989-06-01",
+      "id": "https://openalex.org/W1521631800",
+      "title": "Extracting Stable Timed Automata from Switched Model Reference Systems",
+      "year": 1999,
+      "date": "1999-11-19",
       "coauthors": [
         {
           "id": "https://openalex.org/A5022295836",
           "name": "Michael D. Lemmon"
+        },
+        {
+          "id": "https://openalex.org/A5108194644",
+          "name": "Christopher J. Bett"
         }
       ]
     },
@@ -2831,22 +2823,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W1482204353",
-      "title": "Consistent Measures and Bounds For Control Policies",
-      "year": 1993,
-      "date": "1993-06-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5090415241",
-          "name": "Peter T. Szymanski"
-        },
-        {
-          "id": "https://openalex.org/A5022295836",
-          "name": "Michael D. Lemmon"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W2006980759",
       "title": "Interior-point competitive learning of control agents in colony-style systems",
       "year": 1995,
@@ -2863,6 +2839,34 @@
         {
           "id": "https://openalex.org/A5108194644",
           "name": "Christopher J. Bett"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2160368942",
+      "title": "Self-Organizing Neural Networks for Multitarget Track Initiation",
+      "year": 1989,
+      "date": "1989-06-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5022295836",
+          "name": "Michael D. Lemmon"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1482204353",
+      "title": "Consistent Measures and Bounds For Control Policies",
+      "year": 1993,
+      "date": "1993-06-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5090415241",
+          "name": "Peter T. Szymanski"
+        },
+        {
+          "id": "https://openalex.org/A5022295836",
+          "name": "Michael D. Lemmon"
         }
       ]
     },

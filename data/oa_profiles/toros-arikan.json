@@ -313,6 +313,10 @@
       "date": "2024-10-24",
       "coauthors": [
         {
+          "id": "https://openalex.org/A5166011927",
+          "name": "Gabriel D\u00edaz Ramos"
+        },
+        {
           "id": "https://openalex.org/A5066250773",
           "name": "Toros Arikan"
         },

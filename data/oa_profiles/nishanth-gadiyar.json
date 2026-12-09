@@ -6,7 +6,7 @@
   "openalex_name": "Nishanth Gadiyar",
   "affiliation": "Oak Ridge National Laboratory",
   "works_count": 31,
-  "cited_by_count": 678,
+  "cited_by_count": 688,
   "photo": "assets/faculty/nishanth-gadiyar.jpg",
   "num_works_fetched": 31,
   "works": [
@@ -151,6 +151,50 @@
       ]
     },
     {
+      "id": "https://openalex.org/W7161340809",
+      "title": "Multi-Objective Optimization Framework for the Design of Wireless Power Transfer Systems",
+      "year": 2026,
+      "date": "2026-02-09",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5118648716",
+          "name": "Lidya Mussie Weldehawaryat"
+        },
+        {
+          "id": "https://openalex.org/A5136259553",
+          "name": "Subho Mukherjee"
+        },
+        {
+          "id": "https://openalex.org/A5088254237",
+          "name": "Wajiha Shireen"
+        },
+        {
+          "id": "https://openalex.org/A5034423437",
+          "name": "Nishanth Gadiyar"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3216698538",
+      "title": "Recent Advances in Analysis and Design of Axial Flux Permanent Magnet Electric Machines",
+      "year": 2021,
+      "date": "2021-10-10",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5034423437",
+          "name": "Nishanth Gadiyar"
+        },
+        {
+          "id": "https://openalex.org/A5058007268",
+          "name": "Joachim Van Verdeghem"
+        },
+        {
+          "id": "https://openalex.org/A5000789420",
+          "name": "Eric Loren Severson"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W4310449835",
       "title": "Topology Optimization of Electric Machines: A Review",
       "year": 2022,
@@ -231,26 +275,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W3216698538",
-      "title": "Recent Advances in Analysis and Design of Axial Flux Permanent Magnet Electric Machines",
-      "year": 2021,
-      "date": "2021-10-10",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5034423437",
-          "name": "Nishanth Gadiyar"
-        },
-        {
-          "id": "https://openalex.org/A5058007268",
-          "name": "Joachim Van Verdeghem"
-        },
-        {
-          "id": "https://openalex.org/A5000789420",
-          "name": "Eric Loren Severson"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W4388544012",
       "title": "Design of Electric Machine Windings to Independently Control Multiple Airgap Harmonics",
       "year": 2023,
@@ -267,30 +291,6 @@
         {
           "id": "https://openalex.org/A5000789420",
           "name": "Eric Loren Severson"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W7161340809",
-      "title": "Multi-Objective Optimization Framework for the Design of Wireless Power Transfer Systems",
-      "year": 2026,
-      "date": "2026-02-09",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5118648716",
-          "name": "Lidya Mussie Weldehawaryat"
-        },
-        {
-          "id": "https://openalex.org/A5136259553",
-          "name": "Subho Mukherjee"
-        },
-        {
-          "id": "https://openalex.org/A5088254237",
-          "name": "Wajiha Shireen"
-        },
-        {
-          "id": "https://openalex.org/A5034423437",
-          "name": "Nishanth Gadiyar"
         }
       ]
     },

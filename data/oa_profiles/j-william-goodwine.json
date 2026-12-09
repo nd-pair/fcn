@@ -6,9 +6,9 @@
   "openalex_name": "Bill Goodwine",
   "affiliation": "University of Notre Dame",
   "works_count": 152,
-  "cited_by_count": 1881,
+  "cited_by_count": 1898,
   "photo": "assets/faculty/j-william-goodwine.jpg",
-  "num_works_fetched": 130,
+  "num_works_fetched": 131,
   "works": [
     {
       "id": "https://openalex.org/W2005140205",
@@ -375,6 +375,26 @@
       ]
     },
     {
+      "id": "https://openalex.org/W2654892760",
+      "title": "On Passivity of Fractional Order Systems",
+      "year": 2019,
+      "date": "2019-01-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5000579062",
+          "name": "Mohsen Rakhshan"
+        },
+        {
+          "id": "https://openalex.org/A5024301984",
+          "name": "Vijay Gupta"
+        },
+        {
+          "id": "https://openalex.org/A5042951623",
+          "name": "Bill Goodwine"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W2789316480",
       "title": "Design and Experimental Validation of a Velocity Decomposition-Based Controller for Underactuated Planar Bipeds",
       "year": 2018,
@@ -527,42 +547,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2654892760",
-      "title": "On Passivity of Fractional Order Systems",
-      "year": 2019,
-      "date": "2019-01-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5000579062",
-          "name": "Mohsen Rakhshan"
-        },
-        {
-          "id": "https://openalex.org/A5024301984",
-          "name": "Vijay Gupta"
-        },
-        {
-          "id": "https://openalex.org/A5042951623",
-          "name": "Bill Goodwine"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W1125759779",
-      "title": "Recent Results in Fractional-Order Modeling in Multi-Agent Systems and Linear Friction Welding",
-      "year": 2015,
-      "date": "2015-01-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5042951623",
-          "name": "Bill Goodwine"
-        },
-        {
-          "id": "https://openalex.org/A5069492907",
-          "name": "Kevin Leyden"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W2128351799",
       "title": "Controllability with unilateral control inputs",
       "year": 2002,
@@ -599,6 +583,22 @@
         {
           "id": "https://openalex.org/A5022199441",
           "name": "K. T. Yang"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1125759779",
+      "title": "Recent Results in Fractional-Order Modeling in Multi-Agent Systems and Linear Friction Welding",
+      "year": 2015,
+      "date": "2015-01-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5042951623",
+          "name": "Bill Goodwine"
+        },
+        {
+          "id": "https://openalex.org/A5069492907",
+          "name": "Kevin Leyden"
         }
       ]
     },
@@ -915,6 +915,22 @@
       ]
     },
     {
+      "id": "https://openalex.org/W2116227560",
+      "title": "Stratified Motion Planning on Nonsmooth Domains With Robotic Applications",
+      "year": 2004,
+      "date": "2004-02-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5061574707",
+          "name": "Yejun Wei"
+        },
+        {
+          "id": "https://openalex.org/A5042951623",
+          "name": "Bill Goodwine"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W2758176302",
       "title": "Using a nonlinear mechanical control coupling metric for biped robot control and design",
       "year": 2017,
@@ -975,22 +991,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2116227560",
-      "title": "Stratified Motion Planning on Nonsmooth Domains With Robotic Applications",
-      "year": 2004,
-      "date": "2004-02-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5061574707",
-          "name": "Yejun Wei"
-        },
-        {
-          "id": "https://openalex.org/A5042951623",
-          "name": "Bill Goodwine"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W2012295901",
       "title": "Adaptive-Optic Correction of a Regularized Compressible Shear Layer",
       "year": 2006,
@@ -1031,22 +1031,6 @@
         {
           "id": "https://openalex.org/A5033117424",
           "name": "Richard Hind"
-        },
-        {
-          "id": "https://openalex.org/A5042951623",
-          "name": "Bill Goodwine"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W1528091710",
-      "title": "Symmetries and reduction for multi-agent control",
-      "year": 2015,
-      "date": "2015-05-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5062139215",
-          "name": "Ashley Marie Nettleman"
         },
         {
           "id": "https://openalex.org/A5042951623",
@@ -1099,6 +1083,38 @@
         {
           "id": "https://openalex.org/A5029245145",
           "name": "Tan Chen"
+        },
+        {
+          "id": "https://openalex.org/A5042951623",
+          "name": "Bill Goodwine"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3094002026",
+      "title": "Frequency Response and Transfer Functions of Large Self-Similar Networks",
+      "year": 2022,
+      "date": "2022-06-15",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5078723285",
+          "name": "Xiangyu Ni"
+        },
+        {
+          "id": "https://openalex.org/A5042951623",
+          "name": "Bill Goodwine"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1528091710",
+      "title": "Symmetries and reduction for multi-agent control",
+      "year": 2015,
+      "date": "2015-05-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5062139215",
+          "name": "Ashley Marie Nettleman"
         },
         {
           "id": "https://openalex.org/A5042951623",
@@ -1211,15 +1227,11 @@
       ]
     },
     {
-      "id": "https://openalex.org/W3094002026",
-      "title": "Frequency Response and Transfer Functions of Large Self-Similar Networks",
-      "year": 2022,
-      "date": "2022-06-15",
+      "id": "https://openalex.org/W2144638627",
+      "title": "Compositional stability of approximately symmetric systems: Initial results",
+      "year": 2013,
+      "date": "2013-06-01",
       "coauthors": [
-        {
-          "id": "https://openalex.org/A5078723285",
-          "name": "Xiangyu Ni"
-        },
         {
           "id": "https://openalex.org/A5042951623",
           "name": "Bill Goodwine"
@@ -1227,10 +1239,10 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2144638627",
-      "title": "Compositional stability of approximately symmetric systems: Initial results",
-      "year": 2013,
-      "date": "2013-06-01",
+      "id": "https://openalex.org/W2094438928",
+      "title": "Compositional boundedness of solutions for symmetric nonautonomous control systems",
+      "year": 2014,
+      "date": "2014-06-01",
       "coauthors": [
         {
           "id": "https://openalex.org/A5042951623",
@@ -1252,18 +1264,6 @@
           "id": "https://openalex.org/A5073029557",
           "name": "James P. Schmiedeler"
         },
-        {
-          "id": "https://openalex.org/A5042951623",
-          "name": "Bill Goodwine"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2094438928",
-      "title": "Compositional boundedness of solutions for symmetric nonautonomous control systems",
-      "year": 2014,
-      "date": "2014-06-01",
-      "coauthors": [
         {
           "id": "https://openalex.org/A5042951623",
           "name": "Bill Goodwine"
@@ -1315,6 +1315,22 @@
       ]
     },
     {
+      "id": "https://openalex.org/W2053493771",
+      "title": "Feedback Stabilization of a Class of Unstable Nonholonomic Systems",
+      "year": 2000,
+      "date": "2000-10-11",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5042951623",
+          "name": "Bill Goodwine"
+        },
+        {
+          "id": "https://openalex.org/A5062331167",
+          "name": "Milo\u0161 \u017defran"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W2888191277",
       "title": "Approximations for Implicitly-Defined Dynamics of Networks of Simple Mechanical Components",
       "year": 2018,
@@ -1343,22 +1359,6 @@
         {
           "id": "https://openalex.org/A5032499606",
           "name": "C\u00e9sar\u2010Fernando M\u00e9ndez\u2010Barrios"
-        },
-        {
-          "id": "https://openalex.org/A5042951623",
-          "name": "Bill Goodwine"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2101780882",
-      "title": "Pancreas Modeling from IVGTT Data Using a Deterministic Optimal Search Method",
-      "year": 2009,
-      "date": "2009-11-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5111986958",
-          "name": "Dayu Lv"
         },
         {
           "id": "https://openalex.org/A5042951623",
@@ -1431,6 +1431,22 @@
       ]
     },
     {
+      "id": "https://openalex.org/W2101780882",
+      "title": "Pancreas Modeling from IVGTT Data Using a Deterministic Optimal Search Method",
+      "year": 2009,
+      "date": "2009-11-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5111986958",
+          "name": "Dayu Lv"
+        },
+        {
+          "id": "https://openalex.org/A5042951623",
+          "name": "Bill Goodwine"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W2122210808",
       "title": "\"Feedforward\" Adaptive-Optic Mitigation of Aero-Optic Disturbances",
       "year": 2008,
@@ -1471,42 +1487,6 @@
         {
           "id": "https://openalex.org/A5042951623",
           "name": "Bill Goodwine"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2053493771",
-      "title": "Feedback Stabilization of a Class of Unstable Nonholonomic Systems",
-      "year": 2000,
-      "date": "2000-10-11",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5042951623",
-          "name": "Bill Goodwine"
-        },
-        {
-          "id": "https://openalex.org/A5062331167",
-          "name": "Milo\u0161 \u017defran"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2765672626",
-      "title": "Postural Balance of an Underactuated Biped Robot With a Reaction Wheel",
-      "year": 2017,
-      "date": "2017-08-06",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5087244827",
-          "name": "Chris M. Maurice"
-        },
-        {
-          "id": "https://openalex.org/A5042951623",
-          "name": "Bill Goodwine"
-        },
-        {
-          "id": "https://openalex.org/A5073029557",
-          "name": "James P. Schmiedeler"
         }
       ]
     },
@@ -1555,6 +1535,26 @@
         {
           "id": "https://openalex.org/A5042951623",
           "name": "Bill Goodwine"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2765672626",
+      "title": "Postural Balance of an Underactuated Biped Robot With a Reaction Wheel",
+      "year": 2017,
+      "date": "2017-08-06",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5087244827",
+          "name": "Chris M. Maurice"
+        },
+        {
+          "id": "https://openalex.org/A5042951623",
+          "name": "Bill Goodwine"
+        },
+        {
+          "id": "https://openalex.org/A5073029557",
+          "name": "James P. Schmiedeler"
         }
       ]
     },
@@ -1683,22 +1683,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4403535130",
-      "title": "Using a Neural Network Trained Only on Integer Order Systems to Identify Fractional Order Dynamics in Networked Systems",
-      "year": 2024,
-      "date": "2024-07-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5042951623",
-          "name": "Bill Goodwine"
-        },
-        {
-          "id": "https://openalex.org/A5100763142",
-          "name": "Tan Chen"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W63683268",
       "title": "Single Degree of Freedom Vibrations",
       "year": 2010,
@@ -1767,6 +1751,22 @@
         {
           "id": "https://openalex.org/A5042951623",
           "name": "Bill Goodwine"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4403535130",
+      "title": "Using a Neural Network Trained Only on Integer Order Systems to Identify Fractional Order Dynamics in Networked Systems",
+      "year": 2024,
+      "date": "2024-07-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5042951623",
+          "name": "Bill Goodwine"
+        },
+        {
+          "id": "https://openalex.org/A5100763142",
+          "name": "Tan Chen"
         }
       ]
     },
@@ -1959,6 +1959,22 @@
         {
           "id": "https://openalex.org/A5051853078",
           "name": "Qun Ma"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2079838607",
+      "title": "Modeling of glucose transport in skeletal muscle",
+      "year": 2010,
+      "date": "2010-12-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5111986958",
+          "name": "Dayu Lv"
+        },
+        {
+          "id": "https://openalex.org/A5042951623",
+          "name": "Bill Goodwine"
         }
       ]
     },

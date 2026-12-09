@@ -5,10 +5,10 @@
   "openalex_id": "https://openalex.org/A5074821819",
   "openalex_name": "Meng Jiang",
   "affiliation": "University of Notre Dame",
-  "works_count": 199,
-  "cited_by_count": 10460,
+  "works_count": 198,
+  "cited_by_count": 10570,
   "photo": "assets/faculty/meng-jiang.jpg",
-  "num_works_fetched": 196,
+  "num_works_fetched": 198,
   "works": [
     {
       "id": "https://openalex.org/W4416411532",
@@ -55,6 +55,10 @@
         {
           "id": "https://openalex.org/A5042601761",
           "name": "Christopher E. Potts"
+        },
+        {
+          "id": "https://openalex.org/A5101569699",
+          "name": "Koushik Sen"
         },
         {
           "id": "https://openalex.org/A5014141359",
@@ -597,6 +601,10 @@
           "name": "Tianyi Ma"
         },
         {
+          "id": "https://openalex.org/A5166027494",
+          "name": "Jiazheng Li"
+        },
+        {
           "id": "https://openalex.org/A5064016224",
           "name": "Zheyuan Zhang"
         },
@@ -617,8 +625,16 @@
           "name": "Wei Song"
         },
         {
+          "id": "https://openalex.org/A5166027495",
+          "name": "Yijun Ma"
+        },
+        {
           "id": "https://openalex.org/A5110416544",
           "name": "Qingkai Zeng"
+        },
+        {
+          "id": "https://openalex.org/A5166027493",
+          "name": "Xiusi Chen"
         },
         {
           "id": "https://openalex.org/A5103004802",
@@ -1827,6 +1843,38 @@
       ]
     },
     {
+      "id": "https://openalex.org/W4409149660",
+      "title": "Learning Attribute as Explicit Relation for Sequential Recommendation",
+      "year": 2025,
+      "date": "2025-07-20",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5100739873",
+          "name": "Gang Liu"
+        },
+        {
+          "id": "https://openalex.org/A5102014086",
+          "name": "Fan Yang"
+        },
+        {
+          "id": "https://openalex.org/A5010965630",
+          "name": "Yang Jiao"
+        },
+        {
+          "id": "https://openalex.org/A5012371482",
+          "name": "Alireza Bagheri Garakani"
+        },
+        {
+          "id": "https://openalex.org/A5021319176",
+          "name": "Yan Gao"
+        },
+        {
+          "id": "https://openalex.org/A5074821819",
+          "name": "Meng Jiang"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W2740454492",
       "title": "Embedding Learning with Events in Heterogeneous Information Networks",
       "year": 2017,
@@ -2023,38 +2071,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4409149660",
-      "title": "Learning Attribute as Explicit Relation for Sequential Recommendation",
-      "year": 2025,
-      "date": "2025-07-20",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5100739873",
-          "name": "Gang Liu"
-        },
-        {
-          "id": "https://openalex.org/A5102014086",
-          "name": "Fan Yang"
-        },
-        {
-          "id": "https://openalex.org/A5010965630",
-          "name": "Yang Jiao"
-        },
-        {
-          "id": "https://openalex.org/A5012371482",
-          "name": "Alireza Bagheri Garakani"
-        },
-        {
-          "id": "https://openalex.org/A5021319176",
-          "name": "Yan Gao"
-        },
-        {
-          "id": "https://openalex.org/A5074821819",
-          "name": "Meng Jiang"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W2337240321",
       "title": "Spotting Suspicious Behaviors in Multimodal Data: A General Metric and Algorithms",
       "year": 2016,
@@ -2083,26 +2099,6 @@
         {
           "id": "https://openalex.org/A5035605036",
           "name": "Christos Faloutsos"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W3097732124",
-      "title": "Leverage electron properties to predict phonon properties via transfer learning for semiconductors",
-      "year": 2020,
-      "date": "2020-11-05",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5100376635",
-          "name": "Zeyu Liu"
-        },
-        {
-          "id": "https://openalex.org/A5074821819",
-          "name": "Meng Jiang"
-        },
-        {
-          "id": "https://openalex.org/A5065387614",
-          "name": "Tengfei Luo"
         }
       ]
     },
@@ -2143,6 +2139,66 @@
       ]
     },
     {
+      "id": "https://openalex.org/W3097732124",
+      "title": "Leverage electron properties to predict phonon properties via transfer learning for semiconductors",
+      "year": 2020,
+      "date": "2020-11-05",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5100376635",
+          "name": "Zeyu Liu"
+        },
+        {
+          "id": "https://openalex.org/A5074821819",
+          "name": "Meng Jiang"
+        },
+        {
+          "id": "https://openalex.org/A5065387614",
+          "name": "Tengfei Luo"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2979542579",
+      "title": "MSU-Net: Multiscale Statistical U-Net for Real-Time 3D Cardiac MRI Video Segmentation",
+      "year": 2019,
+      "date": "2019-10-10",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5051391822",
+          "name": "Tianchen Wang"
+        },
+        {
+          "id": "https://openalex.org/A5030156276",
+          "name": "Jinjun Xiong"
+        },
+        {
+          "id": "https://openalex.org/A5071529609",
+          "name": "Xiaowei Xu"
+        },
+        {
+          "id": "https://openalex.org/A5074821819",
+          "name": "Meng Jiang"
+        },
+        {
+          "id": "https://openalex.org/A5037197076",
+          "name": "Haiyun Yuan"
+        },
+        {
+          "id": "https://openalex.org/A5003562224",
+          "name": "Meiping Huang"
+        },
+        {
+          "id": "https://openalex.org/A5029085468",
+          "name": "Jian Zhuang"
+        },
+        {
+          "id": "https://openalex.org/A5000141831",
+          "name": "Yiyu Shi"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W3198839083",
       "title": "Action Sequence Augmentation for Early Graph-based Anomaly Detection",
       "year": 2021,
@@ -2151,6 +2207,10 @@
         {
           "id": "https://openalex.org/A5035766567",
           "name": "Tong Zhao"
+        },
+        {
+          "id": "https://openalex.org/A5134399106",
+          "name": "Bo Ni"
         },
         {
           "id": "https://openalex.org/A5028597555",
@@ -2259,74 +2319,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2979542579",
-      "title": "MSU-Net: Multiscale Statistical U-Net for Real-Time 3D Cardiac MRI Video Segmentation",
-      "year": 2019,
-      "date": "2019-10-10",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5051391822",
-          "name": "Tianchen Wang"
-        },
-        {
-          "id": "https://openalex.org/A5030156276",
-          "name": "Jinjun Xiong"
-        },
-        {
-          "id": "https://openalex.org/A5071529609",
-          "name": "Xiaowei Xu"
-        },
-        {
-          "id": "https://openalex.org/A5074821819",
-          "name": "Meng Jiang"
-        },
-        {
-          "id": "https://openalex.org/A5037197076",
-          "name": "Haiyun Yuan"
-        },
-        {
-          "id": "https://openalex.org/A5003562224",
-          "name": "Meiping Huang"
-        },
-        {
-          "id": "https://openalex.org/A5029085468",
-          "name": "Jian Zhuang"
-        },
-        {
-          "id": "https://openalex.org/A5000141831",
-          "name": "Yiyu Shi"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2118422001",
-      "title": "Detecting suspicious following behavior in multimillion-node social networks",
-      "year": 2014,
-      "date": "2014-04-07",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5074821819",
-          "name": "Meng Jiang"
-        },
-        {
-          "id": "https://openalex.org/A5009228005",
-          "name": "Peng Cui"
-        },
-        {
-          "id": "https://openalex.org/A5080988309",
-          "name": "Alex Beutel"
-        },
-        {
-          "id": "https://openalex.org/A5035605036",
-          "name": "Christos Faloutsos"
-        },
-        {
-          "id": "https://openalex.org/A5024669831",
-          "name": "Shiqiang Yang"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W3139833441",
       "title": "Collaborative Filtering Recommendation Algorithm Based on Multi-Relationship Social Network",
       "year": 2019,
@@ -2367,6 +2359,26 @@
         {
           "id": "https://openalex.org/A5065252882",
           "name": "Lina Xu"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4300772735",
+      "title": "Leveraging low-fidelity data to improve machine learning of sparse high-fidelity thermal conductivity data via transfer learning",
+      "year": 2022,
+      "date": "2022-10-03",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5100376635",
+          "name": "Zeyu Liu"
+        },
+        {
+          "id": "https://openalex.org/A5074821819",
+          "name": "Meng Jiang"
+        },
+        {
+          "id": "https://openalex.org/A5065387614",
+          "name": "Tengfei Luo"
         }
       ]
     },
@@ -2471,6 +2483,34 @@
       ]
     },
     {
+      "id": "https://openalex.org/W2118422001",
+      "title": "Detecting suspicious following behavior in multimillion-node social networks",
+      "year": 2014,
+      "date": "2014-04-07",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5074821819",
+          "name": "Meng Jiang"
+        },
+        {
+          "id": "https://openalex.org/A5009228005",
+          "name": "Peng Cui"
+        },
+        {
+          "id": "https://openalex.org/A5080988309",
+          "name": "Alex Beutel"
+        },
+        {
+          "id": "https://openalex.org/A5035605036",
+          "name": "Christos Faloutsos"
+        },
+        {
+          "id": "https://openalex.org/A5024669831",
+          "name": "Shiqiang Yang"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W3099378125",
       "title": "Few-Shot Multi-Hop Relation Reasoning over Knowledge Bases",
       "year": 2020,
@@ -2499,22 +2539,22 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4300772735",
-      "title": "Leveraging low-fidelity data to improve machine learning of sparse high-fidelity thermal conductivity data via transfer learning",
-      "year": 2022,
-      "date": "2022-10-03",
+      "id": "https://openalex.org/W4401042880",
+      "title": "Instructing Large Language Models to Identify and Ignore Irrelevant Conditions",
+      "year": 2024,
+      "date": "2024-01-01",
       "coauthors": [
         {
-          "id": "https://openalex.org/A5100376635",
-          "name": "Zeyu Liu"
+          "id": "https://openalex.org/A5102165780",
+          "name": "Zhenyu Wu"
+        },
+        {
+          "id": "https://openalex.org/A5101843177",
+          "name": "Chao Qun Shen"
         },
         {
           "id": "https://openalex.org/A5074821819",
           "name": "Meng Jiang"
-        },
-        {
-          "id": "https://openalex.org/A5065387614",
-          "name": "Tengfei Luo"
         }
       ]
     },
@@ -2591,6 +2631,30 @@
       ]
     },
     {
+      "id": "https://openalex.org/W3003730536",
+      "title": "Improving Generalizability of Fake News Detection Methods using Propensity Score Matching",
+      "year": 2020,
+      "date": "2020-01-28",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5165976517",
+          "name": "Bo Ni"
+        },
+        {
+          "id": "https://openalex.org/A5100932875",
+          "name": "Zhichun Guo"
+        },
+        {
+          "id": "https://openalex.org/A5100402798",
+          "name": "Jianing Li"
+        },
+        {
+          "id": "https://openalex.org/A5074821819",
+          "name": "Meng Jiang"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W3009551409",
       "title": "Treatment Effect Estimation via Differentiated Confounder Balancing and Regression",
       "year": 2019,
@@ -2623,26 +2687,6 @@
         {
           "id": "https://openalex.org/A5024669831",
           "name": "Shiqiang Yang"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W3003730536",
-      "title": "Improving Generalizability of Fake News Detection Methods using Propensity Score Matching",
-      "year": 2020,
-      "date": "2020-01-28",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5100932875",
-          "name": "Zhichun Guo"
-        },
-        {
-          "id": "https://openalex.org/A5100402798",
-          "name": "Jianing Li"
-        },
-        {
-          "id": "https://openalex.org/A5074821819",
-          "name": "Meng Jiang"
         }
       ]
     },
@@ -2715,66 +2759,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4401042880",
-      "title": "Instructing Large Language Models to Identify and Ignore Irrelevant Conditions",
-      "year": 2024,
-      "date": "2024-01-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5102165780",
-          "name": "Zhenyu Wu"
-        },
-        {
-          "id": "https://openalex.org/A5101843177",
-          "name": "Chao Qun Shen"
-        },
-        {
-          "id": "https://openalex.org/A5074821819",
-          "name": "Meng Jiang"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4390605387",
-      "title": "MM DialogueGAT\u2014A Fusion Graph Attention Network for Emotion Recognition Using Multi-Model System",
-      "year": 2024,
-      "date": "2024-01-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5029059665",
-          "name": "Rui Fu"
-        },
-        {
-          "id": "https://openalex.org/A5110702730",
-          "name": "Xiaomei Gai"
-        },
-        {
-          "id": "https://openalex.org/A5074894055",
-          "name": "Ahmed Abdulhakim Al-Absi"
-        },
-        {
-          "id": "https://openalex.org/A5005514435",
-          "name": "Mohammed Abdulhakim Al-Absi"
-        },
-        {
-          "id": "https://openalex.org/A5047146376",
-          "name": "Muhammad Alam"
-        },
-        {
-          "id": "https://openalex.org/A5100339190",
-          "name": "Ye Li"
-        },
-        {
-          "id": "https://openalex.org/A5074821819",
-          "name": "Meng Jiang"
-        },
-        {
-          "id": "https://openalex.org/A5100684662",
-          "name": "Xuewei Wang"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W2808746993",
       "title": "TruePIE: Discovering Reliable Patterns in Pattern-Based Information Extraction",
       "year": 2018,
@@ -2826,7 +2810,7 @@
         },
         {
           "id": "https://openalex.org/A5100347746",
-          "name": "Ming zhu Liu"
+          "name": "Ming Liu"
         },
         {
           "id": "https://openalex.org/A5017671620",
@@ -2863,6 +2847,66 @@
       ]
     },
     {
+      "id": "https://openalex.org/W4390605387",
+      "title": "MM DialogueGAT\u2014A Fusion Graph Attention Network for Emotion Recognition Using Multi-Model System",
+      "year": 2024,
+      "date": "2024-01-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5029059665",
+          "name": "Rui Fu"
+        },
+        {
+          "id": "https://openalex.org/A5110702730",
+          "name": "Xiaomei Gai"
+        },
+        {
+          "id": "https://openalex.org/A5074894055",
+          "name": "Ahmed Abdulhakim Al-Absi"
+        },
+        {
+          "id": "https://openalex.org/A5005514435",
+          "name": "Mohammed Abdulhakim Al-Absi"
+        },
+        {
+          "id": "https://openalex.org/A5047146376",
+          "name": "Muhammad Alam"
+        },
+        {
+          "id": "https://openalex.org/A5100339190",
+          "name": "Ye Li"
+        },
+        {
+          "id": "https://openalex.org/A5074821819",
+          "name": "Meng Jiang"
+        },
+        {
+          "id": "https://openalex.org/A5100684662",
+          "name": "Xuewei Wang"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3013561828",
+      "title": "\u57fa\u4e8eBERT\u7684\u4e2d\u6587\u547d\u540d\u5b9e\u4f53\u8bc6\u522b\u65b9\u6cd5 (Chinese Named Entity Recognition Method Based on BERT).",
+      "year": 2019,
+      "date": "2019-01-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5045902671",
+          "name": "Ziniu Wang"
+        },
+        {
+          "id": "https://openalex.org/A5074821819",
+          "name": "Meng Jiang"
+        },
+        {
+          "id": "https://openalex.org/A5020130449",
+          "name": "Yaxian Chen"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W2809441541",
       "title": "Multi-Type Itemset Embedding for Learning Behavior Success",
       "year": 2018,
@@ -2887,26 +2931,6 @@
         {
           "id": "https://openalex.org/A5068157871",
           "name": "Nitesh V. Chawla"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W3013561828",
-      "title": "\u57fa\u4e8eBERT\u7684\u4e2d\u6587\u547d\u540d\u5b9e\u4f53\u8bc6\u522b\u65b9\u6cd5 (Chinese Named Entity Recognition Method Based on BERT).",
-      "year": 2019,
-      "date": "2019-01-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5045902671",
-          "name": "Ziniu Wang"
-        },
-        {
-          "id": "https://openalex.org/A5074821819",
-          "name": "Meng Jiang"
-        },
-        {
-          "id": "https://openalex.org/A5020130449",
-          "name": "Yaxian Chen"
         }
       ]
     },
@@ -3119,38 +3143,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2970224261",
-      "title": "Multi-Input Multi-Output Sequence Labeling for Joint Extraction of Fact and Condition Tuples from Scientific Text",
-      "year": 2019,
-      "date": "2019-01-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5007299588",
-          "name": "Tianwen Jiang"
-        },
-        {
-          "id": "https://openalex.org/A5035766567",
-          "name": "Tong Zhao"
-        },
-        {
-          "id": "https://openalex.org/A5017671620",
-          "name": "Bing Qin"
-        },
-        {
-          "id": "https://openalex.org/A5100418171",
-          "name": "Ting Liu"
-        },
-        {
-          "id": "https://openalex.org/A5068157871",
-          "name": "Nitesh V. Chawla"
-        },
-        {
-          "id": "https://openalex.org/A5074821819",
-          "name": "Meng Jiang"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W2703391456",
       "title": "Network coding\u2010based multi\u2010path routing algorithm in two\u2010layered satellite networks",
       "year": 2017,
@@ -3203,6 +3195,38 @@
       ]
     },
     {
+      "id": "https://openalex.org/W2970224261",
+      "title": "Multi-Input Multi-Output Sequence Labeling for Joint Extraction of Fact and Condition Tuples from Scientific Text",
+      "year": 2019,
+      "date": "2019-01-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5007299588",
+          "name": "Tianwen Jiang"
+        },
+        {
+          "id": "https://openalex.org/A5035766567",
+          "name": "Tong Zhao"
+        },
+        {
+          "id": "https://openalex.org/A5017671620",
+          "name": "Bing Qin"
+        },
+        {
+          "id": "https://openalex.org/A5100418171",
+          "name": "Ting Liu"
+        },
+        {
+          "id": "https://openalex.org/A5068157871",
+          "name": "Nitesh V. Chawla"
+        },
+        {
+          "id": "https://openalex.org/A5074821819",
+          "name": "Meng Jiang"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W2584124644",
       "title": "Steering Social Media Promotions with Effective Strategies",
       "year": 2016,
@@ -3251,66 +3275,6 @@
         {
           "id": "https://openalex.org/A5074821819",
           "name": "Meng Jiang"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4394584167",
-      "title": "Knowledge-augmented Methods for Natural Language Processing",
-      "year": 2024,
-      "date": "2024-01-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5074821819",
-          "name": "Meng Jiang"
-        },
-        {
-          "id": "https://openalex.org/A5104078857",
-          "name": "Bill Yuchen Lin"
-        },
-        {
-          "id": "https://openalex.org/A5034826937",
-          "name": "Shuohang Wang"
-        },
-        {
-          "id": "https://openalex.org/A5070165835",
-          "name": "Xu Yi\u2010chong"
-        },
-        {
-          "id": "https://openalex.org/A5055111969",
-          "name": "Wenhao Yu"
-        },
-        {
-          "id": "https://openalex.org/A5034687114",
-          "name": "Chenguang Zhu"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4394584404",
-      "title": "Knowledge-augmented Methods for Natural Language Generation",
-      "year": 2024,
-      "date": "2024-04-09",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5074821819",
-          "name": "Meng Jiang"
-        },
-        {
-          "id": "https://openalex.org/A5034826937",
-          "name": "Shuohang Wang"
-        },
-        {
-          "id": "https://openalex.org/A5070165835",
-          "name": "Xu Yi\u2010chong"
-        },
-        {
-          "id": "https://openalex.org/A5028597555",
-          "name": "Wenhao Yu"
-        },
-        {
-          "id": "https://openalex.org/A5034687114",
-          "name": "Chenguang Zhu"
         }
       ]
     },
@@ -3435,6 +3399,66 @@
         {
           "id": "https://openalex.org/A5074821819",
           "name": "Meng Jiang"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4394584167",
+      "title": "Knowledge-augmented Methods for Natural Language Processing",
+      "year": 2024,
+      "date": "2024-01-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5074821819",
+          "name": "Meng Jiang"
+        },
+        {
+          "id": "https://openalex.org/A5104078857",
+          "name": "Bill Yuchen Lin"
+        },
+        {
+          "id": "https://openalex.org/A5034826937",
+          "name": "Shuohang Wang"
+        },
+        {
+          "id": "https://openalex.org/A5070165835",
+          "name": "Xu Yi\u2010chong"
+        },
+        {
+          "id": "https://openalex.org/A5055111969",
+          "name": "Wenhao Yu"
+        },
+        {
+          "id": "https://openalex.org/A5034687114",
+          "name": "Chenguang Zhu"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4394584404",
+      "title": "Knowledge-augmented Methods for Natural Language Generation",
+      "year": 2024,
+      "date": "2024-04-09",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5074821819",
+          "name": "Meng Jiang"
+        },
+        {
+          "id": "https://openalex.org/A5034826937",
+          "name": "Shuohang Wang"
+        },
+        {
+          "id": "https://openalex.org/A5070165835",
+          "name": "Xu Yi\u2010chong"
+        },
+        {
+          "id": "https://openalex.org/A5028597555",
+          "name": "Wenhao Yu"
+        },
+        {
+          "id": "https://openalex.org/A5034687114",
+          "name": "Chenguang Zhu"
         }
       ]
     },
@@ -3579,6 +3603,34 @@
       ]
     },
     {
+      "id": "https://openalex.org/W3206772907",
+      "title": "Sentence-Permuted Paragraph Generation",
+      "year": 2021,
+      "date": "2021-01-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5028597555",
+          "name": "Wenhao Yu"
+        },
+        {
+          "id": "https://openalex.org/A5034687114",
+          "name": "Chenguang Zhu"
+        },
+        {
+          "id": "https://openalex.org/A5035766567",
+          "name": "Tong Zhao"
+        },
+        {
+          "id": "https://openalex.org/A5100932875",
+          "name": "Zhichun Guo"
+        },
+        {
+          "id": "https://openalex.org/A5074821819",
+          "name": "Meng Jiang"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W4409348705",
       "title": "Pre-trained Behavioral Model for Malicious User Prediction on Social Platform",
       "year": 2025,
@@ -3595,6 +3647,10 @@
         {
           "id": "https://openalex.org/A5059240498",
           "name": "Shaofeng Hu"
+        },
+        {
+          "id": "https://openalex.org/A5120301773",
+          "name": "Kaishen Ou"
         },
         {
           "id": "https://openalex.org/A5051925942",
@@ -3691,34 +3747,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W3206772907",
-      "title": "Sentence-Permuted Paragraph Generation",
-      "year": 2021,
-      "date": "2021-01-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5028597555",
-          "name": "Wenhao Yu"
-        },
-        {
-          "id": "https://openalex.org/A5034687114",
-          "name": "Chenguang Zhu"
-        },
-        {
-          "id": "https://openalex.org/A5035766567",
-          "name": "Tong Zhao"
-        },
-        {
-          "id": "https://openalex.org/A5100932875",
-          "name": "Zhichun Guo"
-        },
-        {
-          "id": "https://openalex.org/A5074821819",
-          "name": "Meng Jiang"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W2951681101",
       "title": "TUBE: Embedding Behavior Outcomes for Predicting Success",
       "year": 2019,
@@ -3735,6 +3763,30 @@
         {
           "id": "https://openalex.org/A5068157871",
           "name": "Nitesh V. Chawla"
+        },
+        {
+          "id": "https://openalex.org/A5074821819",
+          "name": "Meng Jiang"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3012847979",
+      "title": "Experimental Evidence Extraction System in Data Science with Hybrid Table Features and Ensemble Learning",
+      "year": 2020,
+      "date": "2020-04-20",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5028597555",
+          "name": "Wenhao Yu"
+        },
+        {
+          "id": "https://openalex.org/A5100701893",
+          "name": "Wei Peng"
+        },
+        {
+          "id": "https://openalex.org/A5030469532",
+          "name": "Qingkai Zeng"
         },
         {
           "id": "https://openalex.org/A5074821819",
@@ -3791,30 +3843,6 @@
         {
           "id": "https://openalex.org/A5040125616",
           "name": "Di He"
-        },
-        {
-          "id": "https://openalex.org/A5074821819",
-          "name": "Meng Jiang"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W3012847979",
-      "title": "Experimental Evidence Extraction System in Data Science with Hybrid Table Features and Ensemble Learning",
-      "year": 2020,
-      "date": "2020-04-20",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5028597555",
-          "name": "Wenhao Yu"
-        },
-        {
-          "id": "https://openalex.org/A5100701893",
-          "name": "Wei Peng"
-        },
-        {
-          "id": "https://openalex.org/A5030469532",
-          "name": "Qingkai Zeng"
         },
         {
           "id": "https://openalex.org/A5074821819",
@@ -4059,26 +4087,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4413612765",
-      "title": "Can LLMs Beat Humans on Discerning Human-written and LLM-generated Science News?",
-      "year": 2025,
-      "date": "2025-09-15",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5015568562",
-          "name": "Dominik So\u00f3s"
-        },
-        {
-          "id": "https://openalex.org/A5074821819",
-          "name": "Meng Jiang"
-        },
-        {
-          "id": "https://openalex.org/A5075242841",
-          "name": "Jian Feng Wu"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W4414688037",
       "title": "Spectral Manifold Harmonization for Graph Imbalanced Regression",
       "year": 2025,
@@ -4167,6 +4175,26 @@
         {
           "id": "https://openalex.org/A5074821819",
           "name": "Meng Jiang"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4413612765",
+      "title": "Can LLMs Beat Humans on Discerning Human-written and LLM-generated Science News?",
+      "year": 2025,
+      "date": "2025-09-15",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5015568562",
+          "name": "Dominik So\u00f3s"
+        },
+        {
+          "id": "https://openalex.org/A5074821819",
+          "name": "Meng Jiang"
+        },
+        {
+          "id": "https://openalex.org/A5075242841",
+          "name": "Jian Feng Wu"
         }
       ]
     },
@@ -4271,34 +4299,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W3080220224",
-      "title": "Multi-modal Network Representation Learning",
-      "year": 2020,
-      "date": "2020-08-20",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5022275632",
-          "name": "Chuxu Zhang"
-        },
-        {
-          "id": "https://openalex.org/A5074821819",
-          "name": "Meng Jiang"
-        },
-        {
-          "id": "https://openalex.org/A5000755750",
-          "name": "Xiangliang Zhang"
-        },
-        {
-          "id": "https://openalex.org/A5027601906",
-          "name": "Yanfang Ye"
-        },
-        {
-          "id": "https://openalex.org/A5068157871",
-          "name": "Nitesh V. Chawla"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W3107130209",
       "title": "Structural and Textual Information Fusion for Symptom and Disease Representation Learning",
       "year": 2020,
@@ -4327,6 +4327,34 @@
         {
           "id": "https://openalex.org/A5100455805",
           "name": "Fei Wang"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3080220224",
+      "title": "Multi-modal Network Representation Learning",
+      "year": 2020,
+      "date": "2020-08-20",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5022275632",
+          "name": "Chuxu Zhang"
+        },
+        {
+          "id": "https://openalex.org/A5074821819",
+          "name": "Meng Jiang"
+        },
+        {
+          "id": "https://openalex.org/A5000755750",
+          "name": "Xiangliang Zhang"
+        },
+        {
+          "id": "https://openalex.org/A5027601906",
+          "name": "Yanfang Ye"
+        },
+        {
+          "id": "https://openalex.org/A5068157871",
+          "name": "Nitesh V. Chawla"
         }
       ]
     },
@@ -4763,6 +4791,34 @@
       ]
     },
     {
+      "id": "https://openalex.org/W2970523669",
+      "title": "Research on Internet Financial Personalized Services Based on Big Data Analysis",
+      "year": 2019,
+      "date": "2019-08-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5074821819",
+          "name": "Meng Jiang"
+        },
+        {
+          "id": "https://openalex.org/A5100339329",
+          "name": "Junfeng Liu"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4289783150",
+      "title": "Behavior Modeling in Social Networks",
+      "year": 2017,
+      "date": "2017-08-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5074821819",
+          "name": "Meng Jiang"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W2788397540",
       "title": "Contrast Subgraph Mining from Coherent Cores",
       "year": 2018,
@@ -4791,22 +4847,6 @@
         {
           "id": "https://openalex.org/A5019539533",
           "name": "Jiawei Han"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2970523669",
-      "title": "Research on Internet Financial Personalized Services Based on Big Data Analysis",
-      "year": 2019,
-      "date": "2019-08-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5074821819",
-          "name": "Meng Jiang"
-        },
-        {
-          "id": "https://openalex.org/A5100339329",
-          "name": "Junfeng Liu"
         }
       ]
     },
@@ -4903,6 +4943,10 @@
         {
           "id": "https://openalex.org/A5074821819",
           "name": "Meng Jiang"
+        },
+        {
+          "id": "https://openalex.org/A5165969301",
+          "name": "Huan Gui"
         }
       ]
     },
@@ -4959,6 +5003,10 @@
         {
           "id": "https://openalex.org/A5077662090",
           "name": "Hy Dang"
+        },
+        {
+          "id": "https://openalex.org/A5137642060",
+          "name": "Bang Nguyen"
         },
         {
           "id": "https://openalex.org/A5032058128",
@@ -5026,7 +5074,7 @@
         },
         {
           "id": "https://openalex.org/A5100347746",
-          "name": "Ming zhu Liu"
+          "name": "Ming Liu"
         },
         {
           "id": "https://openalex.org/A5074821819",
@@ -5179,6 +5227,18 @@
         {
           "id": "https://openalex.org/A5115603175",
           "name": "Chunhui Chen"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2919327248",
+      "title": "Behavior Modeling in Social Networks",
+      "year": 2018,
+      "date": "2018-06-12",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5074821819",
+          "name": "Meng Jiang"
         }
       ]
     },
@@ -5456,6 +5516,10 @@
       "year": 2023,
       "date": "2023-06-27",
       "coauthors": [
+        {
+          "id": "https://openalex.org/A5165996552",
+          "name": "Albert Lu"
+        },
         {
           "id": "https://openalex.org/A5074821819",
           "name": "Meng Jiang"

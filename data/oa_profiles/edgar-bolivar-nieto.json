@@ -77,6 +77,10 @@
           "name": "Axel Gonz\u00e1lez Cornejo"
         },
         {
+          "id": "https://openalex.org/A5102785035",
+          "name": "Junsang Lee"
+        },
+        {
           "id": "https://openalex.org/A5045075194",
           "name": "Taewoong Park"
         },
@@ -87,6 +91,62 @@
         {
           "id": "https://openalex.org/A5076214359",
           "name": "Edgar Bol\u00edvar-Nieto"
+        },
+        {
+          "id": "https://openalex.org/A5088885773",
+          "name": "Chi Hwan Lee"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7135025937",
+      "title": "Ion\u2010Pair\u2010Tuned Ionogels for Broad\u2010Range Linear Pressure Sensing",
+      "year": 2026,
+      "date": "2026-03-12",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5070883033",
+          "name": "Hyeonseo Joo"
+        },
+        {
+          "id": "https://openalex.org/A5044232156",
+          "name": "Tianhao Yu"
+        },
+        {
+          "id": "https://openalex.org/A5101757403",
+          "name": "Yumin Dai"
+        },
+        {
+          "id": "https://openalex.org/A5091114127",
+          "name": "Seokkyoon Hong"
+        },
+        {
+          "id": "https://openalex.org/A5128867853",
+          "name": "Axel Gonz\u00e1lez Cornejo"
+        },
+        {
+          "id": "https://openalex.org/A5128876759",
+          "name": "Tristan Michael Long"
+        },
+        {
+          "id": "https://openalex.org/A5049733448",
+          "name": "Sang Mok Park"
+        },
+        {
+          "id": "https://openalex.org/A5027616549",
+          "name": "Pete S Kollbaum"
+        },
+        {
+          "id": "https://openalex.org/A5076214359",
+          "name": "Edgar Bol\u00edvar-Nieto"
+        },
+        {
+          "id": "https://openalex.org/A5049431271",
+          "name": "Young L. Kim"
+        },
+        {
+          "id": "https://openalex.org/A5059437431",
+          "name": "Dong Rip Kim"
         },
         {
           "id": "https://openalex.org/A5088885773",
@@ -179,58 +239,22 @@
       ]
     },
     {
-      "id": "https://openalex.org/W7135025937",
-      "title": "Ion\u2010Pair\u2010Tuned Ionogels for Broad\u2010Range Linear Pressure Sensing",
-      "year": 2026,
-      "date": "2026-03-12",
+      "id": "https://openalex.org/W4412605479",
+      "title": "Extending the Benefits of Parallel Elasticity Across Multiple Actuation Tasks: A Geometric and Optimization-Based Approach",
+      "year": 2025,
+      "date": "2025-07-23",
       "coauthors": [
         {
-          "id": "https://openalex.org/A5070883033",
-          "name": "Hyeonseo Joo"
+          "id": "https://openalex.org/A5114367867",
+          "name": "Myia Dickens"
         },
         {
-          "id": "https://openalex.org/A5044232156",
-          "name": "Tianhao Yu"
-        },
-        {
-          "id": "https://openalex.org/A5101757403",
-          "name": "Yumin Dai"
-        },
-        {
-          "id": "https://openalex.org/A5091114127",
-          "name": "Seokkyoon Hong"
-        },
-        {
-          "id": "https://openalex.org/A5128867853",
-          "name": "Axel Gonz\u00e1lez Cornejo"
-        },
-        {
-          "id": "https://openalex.org/A5128876759",
-          "name": "Tristan Michael Long"
-        },
-        {
-          "id": "https://openalex.org/A5049733448",
-          "name": "Sang Mok Park"
-        },
-        {
-          "id": "https://openalex.org/A5027616549",
-          "name": "Pete S Kollbaum"
+          "id": "https://openalex.org/A5073029557",
+          "name": "James P. Schmiedeler"
         },
         {
           "id": "https://openalex.org/A5076214359",
           "name": "Edgar Bol\u00edvar-Nieto"
-        },
-        {
-          "id": "https://openalex.org/A5049431271",
-          "name": "Young L. Kim"
-        },
-        {
-          "id": "https://openalex.org/A5059437431",
-          "name": "Dong Rip Kim"
-        },
-        {
-          "id": "https://openalex.org/A5088885773",
-          "name": "Chi Hwan Lee"
         }
       ]
     },
@@ -255,26 +279,6 @@
         {
           "id": "https://openalex.org/A5051369788",
           "name": "Robert D. Gregg"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4412605479",
-      "title": "Extending the Benefits of Parallel Elasticity Across Multiple Actuation Tasks: A Geometric and Optimization-Based Approach",
-      "year": 2025,
-      "date": "2025-07-23",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5114367867",
-          "name": "Myia Dickens"
-        },
-        {
-          "id": "https://openalex.org/A5073029557",
-          "name": "James P. Schmiedeler"
-        },
-        {
-          "id": "https://openalex.org/A5076214359",
-          "name": "Edgar Bol\u00edvar-Nieto"
         }
       ]
     },
@@ -716,9 +720,9 @@
     },
     {
       "id": "https://openalex.org/W7165054088",
-      "title": "Nested Split-Tube Flexure: Design, Modeling, and Characterization of a Compact Torsional Compliant Mechanism",
+      "title": "Nested split-tube flexure: Design, modeling, and characterization of a compact torsional compliant mechanism",
       "year": 2026,
-      "date": "2026-01-01",
+      "date": "2026-12-03",
       "coauthors": [
         {
           "id": "https://openalex.org/A5138773365",
