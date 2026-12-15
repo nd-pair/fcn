@@ -6,7 +6,7 @@
   "openalex_name": "Tingyu Cheng",
   "affiliation": "University of Notre Dame",
   "works_count": 44,
-  "cited_by_count": 943,
+  "cited_by_count": 953,
   "photo": "assets/faculty/tingyu-cheng.jpg",
   "num_works_fetched": 43,
   "works": [
@@ -155,46 +155,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4366547558",
-      "title": "Functional Destruction: Utilizing Sustainable Materials\u2019 Physical Transiency for Electronics Applications",
-      "year": 2023,
-      "date": "2023-04-19",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5011017276",
-          "name": "Tingyu Cheng"
-        },
-        {
-          "id": "https://openalex.org/A5017520463",
-          "name": "Taylor Tabb"
-        },
-        {
-          "id": "https://openalex.org/A5082801999",
-          "name": "Jung Wook Park"
-        },
-        {
-          "id": "https://openalex.org/A5103127803",
-          "name": "Eric M. Gallo"
-        },
-        {
-          "id": "https://openalex.org/A5087924849",
-          "name": "Aditi Maheshwari"
-        },
-        {
-          "id": "https://openalex.org/A5017564609",
-          "name": "Gregory D. Abowd"
-        },
-        {
-          "id": "https://openalex.org/A5080271962",
-          "name": "Hyunjoo Oh"
-        },
-        {
-          "id": "https://openalex.org/A5017602213",
-          "name": "Andreea Danielescu"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W7154116567",
       "title": "Circuit2Yarn: From Planar Circuits to Electronic Yarns for Textile-Based Interactions",
       "year": 2026,
@@ -235,6 +195,46 @@
         {
           "id": "https://openalex.org/A5011017276",
           "name": "Tingyu Cheng"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4366547558",
+      "title": "Functional Destruction: Utilizing Sustainable Materials\u2019 Physical Transiency for Electronics Applications",
+      "year": 2023,
+      "date": "2023-04-19",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5011017276",
+          "name": "Tingyu Cheng"
+        },
+        {
+          "id": "https://openalex.org/A5017520463",
+          "name": "Taylor Tabb"
+        },
+        {
+          "id": "https://openalex.org/A5082801999",
+          "name": "Jung Wook Park"
+        },
+        {
+          "id": "https://openalex.org/A5103127803",
+          "name": "Eric M. Gallo"
+        },
+        {
+          "id": "https://openalex.org/A5087924849",
+          "name": "Aditi Maheshwari"
+        },
+        {
+          "id": "https://openalex.org/A5017564609",
+          "name": "Gregory D. Abowd"
+        },
+        {
+          "id": "https://openalex.org/A5080271962",
+          "name": "Hyunjoo Oh"
+        },
+        {
+          "id": "https://openalex.org/A5017602213",
+          "name": "Andreea Danielescu"
         }
       ]
     },
@@ -635,6 +635,38 @@
       ]
     },
     {
+      "id": "https://openalex.org/W4413019846",
+      "title": "From Component to System: Rethinking Edge Computing Design through a Carbon-Aware Lens",
+      "year": 2025,
+      "date": "2025-07-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5106973417",
+          "name": "Xuesi Chen"
+        },
+        {
+          "id": "https://openalex.org/A5009379863",
+          "name": "Eren Y\u0131ld\u0131z"
+        },
+        {
+          "id": "https://openalex.org/A5055913950",
+          "name": "Ilan Mandel"
+        },
+        {
+          "id": "https://openalex.org/A5011017276",
+          "name": "Tingyu Cheng"
+        },
+        {
+          "id": "https://openalex.org/A5026852792",
+          "name": "Josiah D. Hester"
+        },
+        {
+          "id": "https://openalex.org/A5035704218",
+          "name": "Udit Gupta"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W4224982745",
       "title": "FlexHaptics: A Design Method for Passive Haptic Inputs Using Planar Compliant Structures",
       "year": 2022,
@@ -763,38 +795,6 @@
         {
           "id": "https://openalex.org/A5028366101",
           "name": "Hongli Zhu"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4413019846",
-      "title": "From Component to System: Rethinking Edge Computing Design through a Carbon-Aware Lens",
-      "year": 2025,
-      "date": "2025-07-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5106973417",
-          "name": "Xuesi Chen"
-        },
-        {
-          "id": "https://openalex.org/A5009379863",
-          "name": "Eren Y\u0131ld\u0131z"
-        },
-        {
-          "id": "https://openalex.org/A5055913950",
-          "name": "Ilan Mandel"
-        },
-        {
-          "id": "https://openalex.org/A5011017276",
-          "name": "Tingyu Cheng"
-        },
-        {
-          "id": "https://openalex.org/A5026852792",
-          "name": "Josiah D. Hester"
-        },
-        {
-          "id": "https://openalex.org/A5035704218",
-          "name": "Udit Gupta"
         }
       ]
     },
@@ -1187,38 +1187,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4413468155",
-      "title": "On-demand RFID: Improving Privacy, Security, and User Trust in RFID Activation through Physically-Intuitive Design",
-      "year": 2025,
-      "date": "2025-01-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5049871944",
-          "name": "Youngwook Do"
-        },
-        {
-          "id": "https://openalex.org/A5011017276",
-          "name": "Tingyu Cheng"
-        },
-        {
-          "id": "https://openalex.org/A5058926016",
-          "name": "Yuxi Wu"
-        },
-        {
-          "id": "https://openalex.org/A5080271962",
-          "name": "Hyunjoo Oh"
-        },
-        {
-          "id": "https://openalex.org/A5017564609",
-          "name": "Gregory D. Abowd"
-        },
-        {
-          "id": "https://openalex.org/A5006053551",
-          "name": "Sauvik Das"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W4361770602",
       "title": "Exergy: A Toolkit to Simplify Creative Applications of Wind Energy Harvesting",
       "year": 2023,
@@ -1299,6 +1267,38 @@
         {
           "id": "https://openalex.org/A5007246518",
           "name": "Yiyue Luo"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4413468155",
+      "title": "On-demand RFID: Improving Privacy, Security, and User Trust in RFID Activation through Physically-Intuitive Design",
+      "year": 2025,
+      "date": "2025-01-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5049871944",
+          "name": "Youngwook Do"
+        },
+        {
+          "id": "https://openalex.org/A5011017276",
+          "name": "Tingyu Cheng"
+        },
+        {
+          "id": "https://openalex.org/A5058926016",
+          "name": "Yuxi Wu"
+        },
+        {
+          "id": "https://openalex.org/A5080271962",
+          "name": "Hyunjoo Oh"
+        },
+        {
+          "id": "https://openalex.org/A5017564609",
+          "name": "Gregory D. Abowd"
+        },
+        {
+          "id": "https://openalex.org/A5006053551",
+          "name": "Sauvik Das"
         }
       ]
     },

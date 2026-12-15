@@ -5,10 +5,10 @@
   "openalex_id": "https://openalex.org/A5047458039",
   "openalex_name": "Nikolaus Correll",
   "affiliation": "University of Notre Dame",
-  "works_count": 166,
-  "cited_by_count": 7640,
+  "works_count": 164,
+  "cited_by_count": 7710,
   "photo": "assets/faculty/nikolaus-correll.jpg",
-  "num_works_fetched": 165,
+  "num_works_fetched": 163,
   "works": [
     {
       "id": "https://openalex.org/W2618733545",
@@ -211,6 +211,38 @@
       ]
     },
     {
+      "id": "https://openalex.org/W2099604484",
+      "title": "SwisTrack - A Flexible Open Source Tracking Software for Multi-Agent Systems",
+      "year": 2008,
+      "date": "2008-09-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5000789756",
+          "name": "Thomas Lochmatter"
+        },
+        {
+          "id": "https://openalex.org/A5084704695",
+          "name": "Pierre Roduit"
+        },
+        {
+          "id": "https://openalex.org/A5111479933",
+          "name": "Christopher M. Cianci"
+        },
+        {
+          "id": "https://openalex.org/A5047458039",
+          "name": "Nikolaus Correll"
+        },
+        {
+          "id": "https://openalex.org/A5018217185",
+          "name": "Jacques Jacot"
+        },
+        {
+          "id": "https://openalex.org/A5080713076",
+          "name": "Alcherio Martinoli"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W4385424581",
       "title": "A multifunctional soft robotic shape display with high-speed actuation, sensing, and control",
       "year": 2023,
@@ -283,34 +315,18 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2099604484",
-      "title": "SwisTrack - A Flexible Open Source Tracking Software for Multi-Agent Systems",
-      "year": 2008,
-      "date": "2008-09-01",
+      "id": "https://openalex.org/W4416541426",
+      "title": "Towards Forceful Robotic Foundation Models: a Literature Survey",
+      "year": 2025,
+      "date": "2025-04-16",
       "coauthors": [
         {
-          "id": "https://openalex.org/A5000789756",
-          "name": "Thomas Lochmatter"
-        },
-        {
-          "id": "https://openalex.org/A5084704695",
-          "name": "Pierre Roduit"
-        },
-        {
-          "id": "https://openalex.org/A5111479933",
-          "name": "Christopher M. Cianci"
+          "id": "https://openalex.org/A5019978536",
+          "name": "William Xie"
         },
         {
           "id": "https://openalex.org/A5047458039",
           "name": "Nikolaus Correll"
-        },
-        {
-          "id": "https://openalex.org/A5018217185",
-          "name": "Jacques Jacot"
-        },
-        {
-          "id": "https://openalex.org/A5080713076",
-          "name": "Alcherio Martinoli"
         }
       ]
     },
@@ -407,22 +423,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4416541426",
-      "title": "Towards Forceful Robotic Foundation Models: a Literature Survey",
-      "year": 2025,
-      "date": "2025-04-16",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5019978536",
-          "name": "William Xie"
-        },
-        {
-          "id": "https://openalex.org/A5047458039",
-          "name": "Nikolaus Correll"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W7158052700",
       "title": "Egocentric Tactile and Proximity Sensors as Observation Priors for Humanoid Collision Avoidance",
       "year": 2026,
@@ -483,34 +483,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W1485661534",
-      "title": "Experience-based planning with sparse roadmap spanners",
-      "year": 2015,
-      "date": "2015-05-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5108932755",
-          "name": "David Coleman"
-        },
-        {
-          "id": "https://openalex.org/A5078911730",
-          "name": "Ioan Alexandru Sucan"
-        },
-        {
-          "id": "https://openalex.org/A5061397940",
-          "name": "Mark Moll"
-        },
-        {
-          "id": "https://openalex.org/A5112883439",
-          "name": "Kei Okada"
-        },
-        {
-          "id": "https://openalex.org/A5047458039",
-          "name": "Nikolaus Correll"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W4394655480",
       "title": "Organizing the Aggregate: Languages for Spatial Computing",
       "year": 2012,
@@ -531,6 +503,34 @@
         {
           "id": "https://openalex.org/A5014225579",
           "name": "Mirko Viroli"
+        },
+        {
+          "id": "https://openalex.org/A5047458039",
+          "name": "Nikolaus Correll"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1485661534",
+      "title": "Experience-based planning with sparse roadmap spanners",
+      "year": 2015,
+      "date": "2015-05-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5108932755",
+          "name": "David Coleman"
+        },
+        {
+          "id": "https://openalex.org/A5078911730",
+          "name": "Ioan Alexandru Sucan"
+        },
+        {
+          "id": "https://openalex.org/A5061397940",
+          "name": "Mark Moll"
+        },
+        {
+          "id": "https://openalex.org/A5112883439",
+          "name": "Kei Okada"
         },
         {
           "id": "https://openalex.org/A5047458039",
@@ -755,6 +755,26 @@
       ]
     },
     {
+      "id": "https://openalex.org/W2148992977",
+      "title": "Collaborative coverage using a swarm of networked miniature robots",
+      "year": 2008,
+      "date": "2008-11-26",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5005796321",
+          "name": "Samuel Rutishauser"
+        },
+        {
+          "id": "https://openalex.org/A5047458039",
+          "name": "Nikolaus Correll"
+        },
+        {
+          "id": "https://openalex.org/A5080713076",
+          "name": "Alcherio Martinoli"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W2117881755",
       "title": "Building a distributed robot garden",
       "year": 2009,
@@ -963,26 +983,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2148992977",
-      "title": "Collaborative coverage using a swarm of networked miniature robots",
-      "year": 2008,
-      "date": "2008-11-26",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5005796321",
-          "name": "Samuel Rutishauser"
-        },
-        {
-          "id": "https://openalex.org/A5047458039",
-          "name": "Nikolaus Correll"
-        },
-        {
-          "id": "https://openalex.org/A5080713076",
-          "name": "Alcherio Martinoli"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W2169944694",
       "title": "Ad-hoc wireless network coverage with networked robots that cannot localize",
       "year": 2009,
@@ -1083,26 +1083,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W1888497568",
-      "title": "Distributed Autonomous Robotic Systems: The 14th International Symposium",
-      "year": 2019,
-      "date": "2019-01-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5047458039",
-          "name": "Nikolaus Correll"
-        },
-        {
-          "id": "https://openalex.org/A5081950488",
-          "name": "Mac Schwager"
-        },
-        {
-          "id": "https://openalex.org/A5010568864",
-          "name": "Michael Otte"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W3012297501",
       "title": "Identification and Control of a Nonlinear Soft Actuator and Sensor System",
       "year": 2020,
@@ -1139,6 +1119,26 @@
         {
           "id": "https://openalex.org/A5041822706",
           "name": "Mark E. Rentschler"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1888497568",
+      "title": "Distributed Autonomous Robotic Systems: The 14th International Symposium",
+      "year": 2019,
+      "date": "2019-01-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5047458039",
+          "name": "Nikolaus Correll"
+        },
+        {
+          "id": "https://openalex.org/A5081950488",
+          "name": "Mac Schwager"
+        },
+        {
+          "id": "https://openalex.org/A5010568864",
+          "name": "Michael Otte"
         }
       ]
     },
@@ -1347,30 +1347,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2163173276",
-      "title": "Miniature six-channel range and bearing system: Algorithm, analysis and experimental validation",
-      "year": 2014,
-      "date": "2014-05-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5014641617",
-          "name": "Nicholas Farrow"
-        },
-        {
-          "id": "https://openalex.org/A5009742991",
-          "name": "John Klingner"
-        },
-        {
-          "id": "https://openalex.org/A5063641281",
-          "name": "Dustin Reishus"
-        },
-        {
-          "id": "https://openalex.org/A5047458039",
-          "name": "Nikolaus Correll"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W2769044080",
       "title": "Will robots be bodies with brains or brains with bodies?",
       "year": 2017,
@@ -1411,6 +1387,30 @@
       ]
     },
     {
+      "id": "https://openalex.org/W2163173276",
+      "title": "Miniature six-channel range and bearing system: Algorithm, analysis and experimental validation",
+      "year": 2014,
+      "date": "2014-05-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5014641617",
+          "name": "Nicholas Farrow"
+        },
+        {
+          "id": "https://openalex.org/A5009742991",
+          "name": "John Klingner"
+        },
+        {
+          "id": "https://openalex.org/A5063641281",
+          "name": "Dustin Reishus"
+        },
+        {
+          "id": "https://openalex.org/A5047458039",
+          "name": "Nikolaus Correll"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W2738751727",
       "title": "Recognizing social touch gestures using recurrent and convolutional neural networks",
       "year": 2017,
@@ -1431,62 +1431,10 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2180025243",
-      "title": "Detecting and Identifying Tactile Gestures using Deep Autoencoders, Geometric Moments and Gesture Level Features",
-      "year": 2015,
-      "date": "2015-11-09",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5036897495",
-          "name": "Dana Hughes"
-        },
-        {
-          "id": "https://openalex.org/A5014641617",
-          "name": "Nicholas Farrow"
-        },
-        {
-          "id": "https://openalex.org/A5013647146",
-          "name": "Halley P. Profita"
-        },
-        {
-          "id": "https://openalex.org/A5047458039",
-          "name": "Nikolaus Correll"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W1810559892",
       "title": "Modeling Self-Organized Aggregation in a Swarm of Miniature Robots",
       "year": 2007,
       "date": "2007-01-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5047458039",
-          "name": "Nikolaus Correll"
-        },
-        {
-          "id": "https://openalex.org/A5080713076",
-          "name": "Alcherio Martinoli"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2139610651",
-      "title": "Parameter estimation and optimal control of swarm-robotic systems: A case study in distributed task allocation",
-      "year": 2008,
-      "date": "2008-05-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5047458039",
-          "name": "Nikolaus Correll"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2152360806",
-      "title": "Robust Distributed Coverage using a Swarm of Miniature Robots",
-      "year": 2007,
-      "date": "2007-04-01",
       "coauthors": [
         {
           "id": "https://openalex.org/A5047458039",
@@ -1515,6 +1463,34 @@
         {
           "id": "https://openalex.org/A5066830185",
           "name": "Daniela L. Rus"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2139610651",
+      "title": "Parameter estimation and optimal control of swarm-robotic systems: A case study in distributed task allocation",
+      "year": 2008,
+      "date": "2008-05-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5047458039",
+          "name": "Nikolaus Correll"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2152360806",
+      "title": "Robust Distributed Coverage using a Swarm of Miniature Robots",
+      "year": 2007,
+      "date": "2007-04-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5047458039",
+          "name": "Nikolaus Correll"
+        },
+        {
+          "id": "https://openalex.org/A5080713076",
+          "name": "Alcherio Martinoli"
         }
       ]
     },
@@ -1559,6 +1535,30 @@
       ]
     },
     {
+      "id": "https://openalex.org/W2180025243",
+      "title": "Detecting and Identifying Tactile Gestures using Deep Autoencoders, Geometric Moments and Gesture Level Features",
+      "year": 2015,
+      "date": "2015-11-09",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5036897495",
+          "name": "Dana Hughes"
+        },
+        {
+          "id": "https://openalex.org/A5014641617",
+          "name": "Nicholas Farrow"
+        },
+        {
+          "id": "https://openalex.org/A5013647146",
+          "name": "Halley P. Profita"
+        },
+        {
+          "id": "https://openalex.org/A5047458039",
+          "name": "Nikolaus Correll"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W2398344989",
       "title": "Shape Change Through Programmable Stiffness",
       "year": 2015,
@@ -1567,6 +1567,30 @@
         {
           "id": "https://openalex.org/A5047458039",
           "name": "Nikolaus Correll"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2793674688",
+      "title": "Wireless Robotic Materials",
+      "year": 2017,
+      "date": "2017-11-06",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5047458039",
+          "name": "Nikolaus Correll"
+        },
+        {
+          "id": "https://openalex.org/A5035987149",
+          "name": "Prabal K. Dutta"
+        },
+        {
+          "id": "https://openalex.org/A5085205626",
+          "name": "Richard Y. Han"
+        },
+        {
+          "id": "https://openalex.org/A5085143303",
+          "name": "Kristofer S. J. Pister"
         }
       ]
     },
@@ -1615,90 +1639,6 @@
         {
           "id": "https://openalex.org/A5047458039",
           "name": "Nikolaus Correll"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W1567556022",
-      "title": "Simultaneous localization, mapping, and manipulation for unsupervised object discovery",
-      "year": 2015,
-      "date": "2015-05-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5100525779",
-          "name": "Lu Ma"
-        },
-        {
-          "id": "https://openalex.org/A5084291437",
-          "name": "Mahsa Ghafarianzadeh"
-        },
-        {
-          "id": "https://openalex.org/A5108932755",
-          "name": "David Coleman"
-        },
-        {
-          "id": "https://openalex.org/A5047458039",
-          "name": "Nikolaus Correll"
-        },
-        {
-          "id": "https://openalex.org/A5110407251",
-          "name": "Gabe Sibley"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2157559538",
-      "title": "Distributed boundary coverage with a team of networked miniature robots using a robust market-based algorithm",
-      "year": 2008,
-      "date": "2008-04-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5047458039",
-          "name": "Nikolaus Correll"
-        },
-        {
-          "id": "https://openalex.org/A5080713076",
-          "name": "Alcherio Martinoli"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W1448371888",
-      "title": "Probabilistic Modeling of Swarming Systems",
-      "year": 2015,
-      "date": "2015-01-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5047458039",
-          "name": "Nikolaus Correll"
-        },
-        {
-          "id": "https://openalex.org/A5017908221",
-          "name": "Heiko Hamann"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2793674688",
-      "title": "Wireless Robotic Materials",
-      "year": 2017,
-      "date": "2017-11-06",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5047458039",
-          "name": "Nikolaus Correll"
-        },
-        {
-          "id": "https://openalex.org/A5035987149",
-          "name": "Prabal Dutta"
-        },
-        {
-          "id": "https://openalex.org/A5085205626",
-          "name": "Richard Y. Han"
-        },
-        {
-          "id": "https://openalex.org/A5085143303",
-          "name": "Kristofer S. J. Pister"
         }
       ]
     },
@@ -1755,6 +1695,106 @@
       ]
     },
     {
+      "id": "https://openalex.org/W2157559538",
+      "title": "Distributed boundary coverage with a team of networked miniature robots using a robust market-based algorithm",
+      "year": 2008,
+      "date": "2008-04-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5047458039",
+          "name": "Nikolaus Correll"
+        },
+        {
+          "id": "https://openalex.org/A5080713076",
+          "name": "Alcherio Martinoli"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1567556022",
+      "title": "Simultaneous localization, mapping, and manipulation for unsupervised object discovery",
+      "year": 2015,
+      "date": "2015-05-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5100525779",
+          "name": "Lu Ma"
+        },
+        {
+          "id": "https://openalex.org/A5084291437",
+          "name": "Mahsa Ghafarianzadeh"
+        },
+        {
+          "id": "https://openalex.org/A5108932755",
+          "name": "David Coleman"
+        },
+        {
+          "id": "https://openalex.org/A5047458039",
+          "name": "Nikolaus Correll"
+        },
+        {
+          "id": "https://openalex.org/A5110407251",
+          "name": "Gabe Sibley"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1448371888",
+      "title": "Probabilistic Modeling of Swarming Systems",
+      "year": 2015,
+      "date": "2015-01-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5047458039",
+          "name": "Nikolaus Correll"
+        },
+        {
+          "id": "https://openalex.org/A5017908221",
+          "name": "Heiko Hamann"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2909573358",
+      "title": "System Identification and Closed-Loop Control of a Hydraulically Amplified Self-Healing Electrostatic (HASEL) Actuator",
+      "year": 2018,
+      "date": "2018-10-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5029096734",
+          "name": "Cosima Schunk"
+        },
+        {
+          "id": "https://openalex.org/A5026334856",
+          "name": "Levi Pearson"
+        },
+        {
+          "id": "https://openalex.org/A5021573797",
+          "name": "Eric Acome"
+        },
+        {
+          "id": "https://openalex.org/A5079040576",
+          "name": "Timothy G. Morrissey"
+        },
+        {
+          "id": "https://openalex.org/A5047458039",
+          "name": "Nikolaus Correll"
+        },
+        {
+          "id": "https://openalex.org/A5005851458",
+          "name": "Christoph Keplinger"
+        },
+        {
+          "id": "https://openalex.org/A5041822706",
+          "name": "Mark E. Rentschler"
+        },
+        {
+          "id": "https://openalex.org/A5073287604",
+          "name": "James Sean Humbert"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W1951605278",
       "title": "Comparing Coordination Schemes for Miniature Robotic Swarms: A Case Study in Boundary Coverage of Regular Structures",
       "year": 2008,
@@ -1807,26 +1847,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2346234316",
-      "title": "Morphological and Embedded Computation in a Self-contained Soft Robotic Hand",
-      "year": 2016,
-      "date": "2016-05-02",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5014641617",
-          "name": "Nicholas Farrow"
-        },
-        {
-          "id": "https://openalex.org/A5100421251",
-          "name": "Yang Li"
-        },
-        {
-          "id": "https://openalex.org/A5047458039",
-          "name": "Nikolaus Correll"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W2437757123",
       "title": "Distributed Machine Learning in Materials that Couple Sensing, Actuation, Computation and Communication",
       "year": 2016,
@@ -1843,46 +1863,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2909573358",
-      "title": "System Identification and Closed-Loop Control of a Hydraulically Amplified Self-Healing Electrostatic (HASEL) Actuator",
-      "year": 2018,
-      "date": "2018-10-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5029096734",
-          "name": "Cosima Schunk"
-        },
-        {
-          "id": "https://openalex.org/A5026334856",
-          "name": "Levi Pearson"
-        },
-        {
-          "id": "https://openalex.org/A5021573797",
-          "name": "Eric Acome"
-        },
-        {
-          "id": "https://openalex.org/A5079040576",
-          "name": "Timothy G. Morrissey"
-        },
-        {
-          "id": "https://openalex.org/A5047458039",
-          "name": "Nikolaus Correll"
-        },
-        {
-          "id": "https://openalex.org/A5005851458",
-          "name": "Christoph Keplinger"
-        },
-        {
-          "id": "https://openalex.org/A5041822706",
-          "name": "Mark E. Rentschler"
-        },
-        {
-          "id": "https://openalex.org/A5073287604",
-          "name": "James Sean Humbert"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W2963705825",
       "title": "Materials that make robots smart",
       "year": 2019,
@@ -1895,6 +1875,26 @@
         {
           "id": "https://openalex.org/A5009328815",
           "name": "Christoffer Heckman"
+        },
+        {
+          "id": "https://openalex.org/A5047458039",
+          "name": "Nikolaus Correll"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2346234316",
+      "title": "Morphological and Embedded Computation in a Self-contained Soft Robotic Hand",
+      "year": 2016,
+      "date": "2016-05-02",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5014641617",
+          "name": "Nicholas Farrow"
+        },
+        {
+          "id": "https://openalex.org/A5100421251",
+          "name": "Yang Li"
         },
         {
           "id": "https://openalex.org/A5047458039",
@@ -2035,22 +2035,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2294621665",
-      "title": "Precise assembly of 3D truss structures using MLE-based error prediction and correction",
-      "year": 2015,
-      "date": "2015-10-19",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5091048049",
-          "name": "Erik E. Komendera"
-        },
-        {
-          "id": "https://openalex.org/A5047458039",
-          "name": "Nikolaus Correll"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W2128635427",
       "title": "Any-Com Multi-robot Path-Planning: Maximizing Collaboration for Variable Bandwidth",
       "year": 2012,
@@ -2059,6 +2043,22 @@
         {
           "id": "https://openalex.org/A5010568864",
           "name": "Michael Otte"
+        },
+        {
+          "id": "https://openalex.org/A5047458039",
+          "name": "Nikolaus Correll"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2294621665",
+      "title": "Precise assembly of 3D truss structures using MLE-based error prediction and correction",
+      "year": 2015,
+      "date": "2015-10-19",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5091048049",
+          "name": "Erik E. Komendera"
         },
         {
           "id": "https://openalex.org/A5047458039",
@@ -2111,6 +2111,22 @@
       ]
     },
     {
+      "id": "https://openalex.org/W2081610064",
+      "title": "TOWARDS OPTIMAL CONTROL OF SELF-ORGANIZED ROBOTIC INSPECTION SYSTEMS",
+      "year": 2006,
+      "date": "2006-01-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5047458039",
+          "name": "Nikolaus Correll"
+        },
+        {
+          "id": "https://openalex.org/A5080713076",
+          "name": "Alcherio Martinoli"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W2062077211",
       "title": "Truss assembly and welding by Intelligent Precision Jigging Robots",
       "year": 2014,
@@ -2151,30 +2167,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2580807697",
-      "title": "Intelligent RF-Based Gesture Input Devices Implemented Using e-Textiles",
-      "year": 2017,
-      "date": "2017-01-24",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5036897495",
-          "name": "Dana Hughes"
-        },
-        {
-          "id": "https://openalex.org/A5013647146",
-          "name": "Halley P. Profita"
-        },
-        {
-          "id": "https://openalex.org/A5062858754",
-          "name": "Sarah Radzihovsky"
-        },
-        {
-          "id": "https://openalex.org/A5047458039",
-          "name": "Nikolaus Correll"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W2989914320",
       "title": "Augmented reality for human\u2013swarm interaction in a swarm-robotic chemistry simulation",
       "year": 2022,
@@ -2191,22 +2183,6 @@
         {
           "id": "https://openalex.org/A5047458039",
           "name": "Nikolaus Correll"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2081610064",
-      "title": "TOWARDS OPTIMAL CONTROL OF SELF-ORGANIZED ROBOTIC INSPECTION SYSTEMS",
-      "year": 2006,
-      "date": "2006-01-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5047458039",
-          "name": "Nikolaus Correll"
-        },
-        {
-          "id": "https://openalex.org/A5080713076",
-          "name": "Alcherio Martinoli"
         }
       ]
     },
@@ -2231,6 +2207,66 @@
         {
           "id": "https://openalex.org/A5080713076",
           "name": "Alcherio Martinoli"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2580807697",
+      "title": "Intelligent RF-Based Gesture Input Devices Implemented Using e-Textiles",
+      "year": 2017,
+      "date": "2017-01-24",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5036897495",
+          "name": "Dana Hughes"
+        },
+        {
+          "id": "https://openalex.org/A5013647146",
+          "name": "Halley P. Profita"
+        },
+        {
+          "id": "https://openalex.org/A5062858754",
+          "name": "Sarah Radzihovsky"
+        },
+        {
+          "id": "https://openalex.org/A5047458039",
+          "name": "Nikolaus Correll"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2886057219",
+      "title": "Distributed camouflage for swarm robotics and smart materials",
+      "year": 2018,
+      "date": "2018-02-21",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5100421782",
+          "name": "Yang Li"
+        },
+        {
+          "id": "https://openalex.org/A5009742991",
+          "name": "John Klingner"
+        },
+        {
+          "id": "https://openalex.org/A5047458039",
+          "name": "Nikolaus Correll"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2025039669",
+      "title": "Trinocular visual odometry for divergent views with minimal overlap",
+      "year": 2013,
+      "date": "2013-01-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5110145100",
+          "name": "Jane Mulligan"
+        },
+        {
+          "id": "https://openalex.org/A5047458039",
+          "name": "Nikolaus Correll"
         }
       ]
     },
@@ -2295,18 +2331,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2524922126",
-      "title": "Distributed Inverse Kinematics for Shape-changing Robotic Materials",
-      "year": 2016,
-      "date": "2016-01-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5047458039",
-          "name": "Nikolaus Correll"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W4256323919",
       "title": "SwisTrack: A Tracking Tool for Multi-Unit Robotic and Biological Systems",
       "year": 2006,
@@ -2339,15 +2363,11 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2025039669",
-      "title": "Trinocular visual odometry for divergent views with minimal overlap",
-      "year": 2013,
-      "date": "2013-01-01",
+      "id": "https://openalex.org/W2524922126",
+      "title": "Distributed Inverse Kinematics for Shape-changing Robotic Materials",
+      "year": 2016,
+      "date": "2016-01-01",
       "coauthors": [
-        {
-          "id": "https://openalex.org/A5110145100",
-          "name": "Jane Mulligan"
-        },
         {
           "id": "https://openalex.org/A5047458039",
           "name": "Nikolaus Correll"
@@ -2407,54 +2427,6 @@
         {
           "id": "https://openalex.org/A5047458039",
           "name": "Nikolaus Correll"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2886057219",
-      "title": "Distributed camouflage for swarm robotics and smart materials",
-      "year": 2018,
-      "date": "2018-02-21",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5100421782",
-          "name": "Yang Li"
-        },
-        {
-          "id": "https://openalex.org/A5009742991",
-          "name": "John Klingner"
-        },
-        {
-          "id": "https://openalex.org/A5047458039",
-          "name": "Nikolaus Correll"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2060166206",
-      "title": "Distributed Spatiotemporal Gesture Recognition in Sensor Arrays",
-      "year": 2015,
-      "date": "2015-09-08",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5102775579",
-          "name": "Homa Hosseinmardi"
-        },
-        {
-          "id": "https://openalex.org/A5055788673",
-          "name": "Akshay Mysore"
-        },
-        {
-          "id": "https://openalex.org/A5014641617",
-          "name": "Nicholas Farrow"
-        },
-        {
-          "id": "https://openalex.org/A5047458039",
-          "name": "Nikolaus Correll"
-        },
-        {
-          "id": "https://openalex.org/A5085205626",
-          "name": "Richard Y. Han"
         }
       ]
     },
@@ -2563,42 +2535,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W3039423177",
-      "title": "SIRONA: Sustainable Integration of Regenerative Outer-space Nature and Agriculture. Part 2 \u2014 Design Development and Projected Performance",
-      "year": 2020,
-      "date": "2020-07-04",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5066061812",
-          "name": "Heather Hava"
-        },
-        {
-          "id": "https://openalex.org/A5085306024",
-          "name": "Chad Mehlenbeck"
-        },
-        {
-          "id": "https://openalex.org/A5032109761",
-          "name": "Abby King"
-        },
-        {
-          "id": "https://openalex.org/A5057885379",
-          "name": "Elizabeth M. Lombardi"
-        },
-        {
-          "id": "https://openalex.org/A5089917341",
-          "name": "Kyri Baker"
-        },
-        {
-          "id": "https://openalex.org/A5078006811",
-          "name": "Andy Kaufman"
-        },
-        {
-          "id": "https://openalex.org/A5047458039",
-          "name": "Nikolaus Correll"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W102068892",
       "title": "Bloom Filter-Based Ad Hoc Multicast Communication in Cyber-Physical Systems and Computational Materials",
       "year": 2012,
@@ -2647,6 +2583,34 @@
       ]
     },
     {
+      "id": "https://openalex.org/W2060166206",
+      "title": "Distributed Spatiotemporal Gesture Recognition in Sensor Arrays",
+      "year": 2015,
+      "date": "2015-09-08",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5102775579",
+          "name": "Homa Hosseinmardi"
+        },
+        {
+          "id": "https://openalex.org/A5055788673",
+          "name": "Akshay Mysore"
+        },
+        {
+          "id": "https://openalex.org/A5014641617",
+          "name": "Nicholas Farrow"
+        },
+        {
+          "id": "https://openalex.org/A5047458039",
+          "name": "Nikolaus Correll"
+        },
+        {
+          "id": "https://openalex.org/A5085205626",
+          "name": "Richard Y. Han"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W2546421665",
       "title": "Simulating Chemical Reactions Using a Swarm of Miniature Robots",
       "year": 2016,
@@ -2659,6 +2623,42 @@
         {
           "id": "https://openalex.org/A5009742991",
           "name": "John Klingner"
+        },
+        {
+          "id": "https://openalex.org/A5047458039",
+          "name": "Nikolaus Correll"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3039423177",
+      "title": "SIRONA: Sustainable Integration of Regenerative Outer-space Nature and Agriculture. Part 2 \u2014 Design Development and Projected Performance",
+      "year": 2020,
+      "date": "2020-07-04",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5066061812",
+          "name": "Heather Hava"
+        },
+        {
+          "id": "https://openalex.org/A5085306024",
+          "name": "Chad Mehlenbeck"
+        },
+        {
+          "id": "https://openalex.org/A5032109761",
+          "name": "Abby King"
+        },
+        {
+          "id": "https://openalex.org/A5057885379",
+          "name": "Elizabeth M. Lombardi"
+        },
+        {
+          "id": "https://openalex.org/A5089917341",
+          "name": "Kyri Baker"
+        },
+        {
+          "id": "https://openalex.org/A5078006811",
+          "name": "Andy Kaufman"
         },
         {
           "id": "https://openalex.org/A5047458039",
@@ -2703,26 +2703,6 @@
         {
           "id": "https://openalex.org/A5070687718",
           "name": "Tom P. Yeh"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4414581685",
-      "title": "On the Dual-Use Dilemma in Physical Reasoning and Force",
-      "year": 2025,
-      "date": "2025-05-24",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5019978536",
-          "name": "William Xie"
-        },
-        {
-          "id": "https://openalex.org/A5114139663",
-          "name": "Enora Rice"
-        },
-        {
-          "id": "https://openalex.org/A5047458039",
-          "name": "Nikolaus Correll"
         }
       ]
     },
@@ -2795,30 +2775,6 @@
         {
           "id": "https://openalex.org/A5047458039",
           "name": "Nikolaus Correll"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2749018315",
-      "title": "New Directions: Wireless Robotic Materials",
-      "year": 2017,
-      "date": "2017-08-15",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5047458039",
-          "name": "Nikolaus Correll"
-        },
-        {
-          "id": "https://openalex.org/A5035987149",
-          "name": "Prabal Dutta"
-        },
-        {
-          "id": "https://openalex.org/A5085205626",
-          "name": "Richard Y. Han"
-        },
-        {
-          "id": "https://openalex.org/A5085143303",
-          "name": "Kristofer S. J. Pister"
         }
       ]
     },
@@ -2963,6 +2919,26 @@
         {
           "id": "https://openalex.org/A5010568864",
           "name": "Michael Otte"
+        },
+        {
+          "id": "https://openalex.org/A5047458039",
+          "name": "Nikolaus Correll"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4414581685",
+      "title": "On the Dual-Use Dilemma in Physical Reasoning and Force",
+      "year": 2025,
+      "date": "2025-05-24",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5019978536",
+          "name": "William Xie"
+        },
+        {
+          "id": "https://openalex.org/A5114139663",
+          "name": "Enora Rice"
         },
         {
           "id": "https://openalex.org/A5047458039",
@@ -3183,46 +3159,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2401599515",
-      "title": "Endo/Exo Making Art And Music With Distributed Computing",
-      "year": 2014,
-      "date": "2014-06-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5089659806",
-          "name": "Jiffer Harriman"
-        },
-        {
-          "id": "https://openalex.org/A5022658390",
-          "name": "Michael Theodore"
-        },
-        {
-          "id": "https://openalex.org/A5047458039",
-          "name": "Nikolaus Correll"
-        },
-        {
-          "id": "https://openalex.org/A5025581293",
-          "name": "Hunter Ewen"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2588662949",
-      "title": "Multiple Object 3D-Mapping using a Physics Simulator ; CU-CS-1069-10",
-      "year": 2010,
-      "date": "2010-01-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5079495527",
-          "name": "Neeti Wagle"
-        },
-        {
-          "id": "https://openalex.org/A5047458039",
-          "name": "Nikolaus Correll"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W2763546711",
       "title": "Assembly by Intelligent Scaffolding ; CU-CS-1080-11",
       "year": 2011,
@@ -3259,18 +3195,38 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2963579724",
-      "title": "Distributed Camouflage for Swarm Robotics and Smart Materials",
-      "year": 2017,
-      "date": "2017-09-20",
+      "id": "https://openalex.org/W2401599515",
+      "title": "Endo/Exo Making Art And Music With Distributed Computing",
+      "year": 2014,
+      "date": "2014-06-01",
       "coauthors": [
         {
-          "id": "https://openalex.org/A5100421782",
-          "name": "Yang Li"
+          "id": "https://openalex.org/A5089659806",
+          "name": "Jiffer Harriman"
         },
         {
-          "id": "https://openalex.org/A5009742991",
-          "name": "John Klingner"
+          "id": "https://openalex.org/A5022658390",
+          "name": "Michael Theodore"
+        },
+        {
+          "id": "https://openalex.org/A5047458039",
+          "name": "Nikolaus Correll"
+        },
+        {
+          "id": "https://openalex.org/A5025581293",
+          "name": "Hunter Ewen"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2588662949",
+      "title": "Multiple Object 3D-Mapping using a Physics Simulator ; CU-CS-1069-10",
+      "year": 2010,
+      "date": "2010-01-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5079495527",
+          "name": "Neeti Wagle"
         },
         {
           "id": "https://openalex.org/A5047458039",
@@ -3359,6 +3315,22 @@
         {
           "id": "https://openalex.org/A5066830185",
           "name": "Daniela L. Rus"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2544211228",
+      "title": "Sparser Sparse Roadmaps",
+      "year": 2016,
+      "date": "2016-10-24",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5108932755",
+          "name": "David Coleman"
+        },
+        {
+          "id": "https://openalex.org/A5047458039",
+          "name": "Nikolaus Correll"
         }
       ]
     },
@@ -3503,22 +3475,6 @@
         {
           "id": "https://openalex.org/A5091048049",
           "name": "Erik E. Komendera"
-        },
-        {
-          "id": "https://openalex.org/A5047458039",
-          "name": "Nikolaus Correll"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2544211228",
-      "title": "Sparser Sparse Roadmaps",
-      "year": 2016,
-      "date": "2016-10-24",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5108932755",
-          "name": "David Coleman"
         },
         {
           "id": "https://openalex.org/A5047458039",

@@ -6,7 +6,7 @@
   "openalex_name": "David Paulius",
   "affiliation": "Brown University",
   "works_count": 25,
-  "cited_by_count": 698,
+  "cited_by_count": 697,
   "photo": "assets/faculty/david-paulius.jpg",
   "num_works_fetched": 22,
   "works": [
@@ -147,26 +147,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4285044929",
-      "title": "Approximate Task Tree Retrieval in a Knowledge Network for Robotic Cooking",
-      "year": 2022,
-      "date": "2022-07-15",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5088099151",
-          "name": "Md Sadman Sakib"
-        },
-        {
-          "id": "https://openalex.org/A5040257276",
-          "name": "David Paulius"
-        },
-        {
-          "id": "https://openalex.org/A5100772261",
-          "name": "Yu Sun"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W4417011634",
       "title": "SkillWrapper: Generative Predicate Invention for Task-level Robot Planning",
       "year": 2025,
@@ -211,6 +191,26 @@
         {
           "id": "https://openalex.org/A5102284241",
           "name": "Naman Shah"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4285044929",
+      "title": "Approximate Task Tree Retrieval in a Knowledge Network for Robotic Cooking",
+      "year": 2022,
+      "date": "2022-07-15",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5088099151",
+          "name": "Md Sadman Sakib"
+        },
+        {
+          "id": "https://openalex.org/A5040257276",
+          "name": "David Paulius"
+        },
+        {
+          "id": "https://openalex.org/A5100772261",
+          "name": "Yu Sun"
         }
       ]
     },

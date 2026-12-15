@@ -5,10 +5,10 @@
   "openalex_id": "https://openalex.org/A5042951623",
   "openalex_name": "Bill Goodwine",
   "affiliation": "University of Notre Dame",
-  "works_count": 152,
-  "cited_by_count": 1898,
+  "works_count": 150,
+  "cited_by_count": 1919,
   "photo": "assets/faculty/j-william-goodwine.jpg",
-  "num_works_fetched": 131,
+  "num_works_fetched": 130,
   "works": [
     {
       "id": "https://openalex.org/W2005140205",
@@ -323,6 +323,18 @@
       ]
     },
     {
+      "id": "https://openalex.org/W4385259850",
+      "title": "Fractional-Order Dynamics in Large Scale Control Systems",
+      "year": 2023,
+      "date": "2023-06-26",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5042951623",
+          "name": "Bill Goodwine"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W2064275246",
       "title": "Vision-Based Control of a Mobile Base and On-Board Arm",
       "year": 2003,
@@ -363,14 +375,26 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4385259850",
-      "title": "Fractional-Order Dynamics in Large Scale Control Systems",
-      "year": 2023,
-      "date": "2023-06-26",
+      "id": "https://openalex.org/W1984291197",
+      "title": "NUMERICAL SIMULATION OF THE THERMAL CONTROL OF HEAT EXCHANGERS",
+      "year": 2002,
+      "date": "2002-02-15",
       "coauthors": [
+        {
+          "id": "https://openalex.org/A5078510908",
+          "name": "Sorour Alotaibi"
+        },
+        {
+          "id": "https://openalex.org/A5036886663",
+          "name": "Mihir Sen"
+        },
         {
           "id": "https://openalex.org/A5042951623",
           "name": "Bill Goodwine"
+        },
+        {
+          "id": "https://openalex.org/A5022199441",
+          "name": "K. T. Yang"
         }
       ]
     },
@@ -431,26 +455,18 @@
       ]
     },
     {
-      "id": "https://openalex.org/W1984291197",
-      "title": "NUMERICAL SIMULATION OF THE THERMAL CONTROL OF HEAT EXCHANGERS",
+      "id": "https://openalex.org/W2115709436",
+      "title": "Gait controllability for legged robots",
       "year": 2002,
-      "date": "2002-02-15",
+      "date": "2002-11-27",
       "coauthors": [
-        {
-          "id": "https://openalex.org/A5078510908",
-          "name": "Sorour Alotaibi"
-        },
-        {
-          "id": "https://openalex.org/A5036886663",
-          "name": "Mihir Sen"
-        },
         {
           "id": "https://openalex.org/A5042951623",
           "name": "Bill Goodwine"
         },
         {
-          "id": "https://openalex.org/A5022199441",
-          "name": "K. T. Yang"
+          "id": "https://openalex.org/A5002930599",
+          "name": "Joel W. Burdick"
         }
       ]
     },
@@ -515,10 +531,10 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2115709436",
-      "title": "Gait controllability for legged robots",
+      "id": "https://openalex.org/W2128351799",
+      "title": "Controllability with unilateral control inputs",
       "year": 2002,
-      "date": "2002-11-27",
+      "date": "2002-12-24",
       "coauthors": [
         {
           "id": "https://openalex.org/A5042951623",
@@ -543,22 +559,6 @@
         {
           "id": "https://openalex.org/A5077171773",
           "name": "Panos J. Antsaklis"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2128351799",
-      "title": "Controllability with unilateral control inputs",
-      "year": 2002,
-      "date": "2002-12-24",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5042951623",
-          "name": "Bill Goodwine"
-        },
-        {
-          "id": "https://openalex.org/A5002930599",
-          "name": "Joel W. Burdick"
         }
       ]
     },
@@ -615,6 +615,22 @@
       ]
     },
     {
+      "id": "https://openalex.org/W2729769583",
+      "title": "Stratified motion planning with application to robotic finger gaiting",
+      "year": 1999,
+      "date": "1999-07-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5042951623",
+          "name": "Bill Goodwine"
+        },
+        {
+          "id": "https://openalex.org/A5002930599",
+          "name": "Joel W. Burdick"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W2111837860",
       "title": "Reduction and nonlinear controllability of symmetric distributed robotic systems with drift",
       "year": 2003,
@@ -655,18 +671,22 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2729769583",
-      "title": "Stratified motion planning with application to robotic finger gaiting",
-      "year": 1999,
-      "date": "1999-07-01",
+      "id": "https://openalex.org/W2098196912",
+      "title": "Intrinsic vector-valued symmetric form for simple mechanical control systems in the nonzero velocity setting",
+      "year": 2008,
+      "date": "2008-05-01",
       "coauthors": [
+        {
+          "id": "https://openalex.org/A5065184826",
+          "name": "Jason Nightingale"
+        },
+        {
+          "id": "https://openalex.org/A5033117424",
+          "name": "Richard Hind"
+        },
         {
           "id": "https://openalex.org/A5042951623",
           "name": "Bill Goodwine"
-        },
-        {
-          "id": "https://openalex.org/A5002930599",
-          "name": "Joel W. Burdick"
         }
       ]
     },
@@ -691,26 +711,6 @@
         {
           "id": "https://openalex.org/A5041911210",
           "name": "Eric J. Jumper"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2098196912",
-      "title": "Intrinsic vector-valued symmetric form for simple mechanical control systems in the nonzero velocity setting",
-      "year": 2008,
-      "date": "2008-05-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5065184826",
-          "name": "Jason Nightingale"
-        },
-        {
-          "id": "https://openalex.org/A5033117424",
-          "name": "Richard Hind"
-        },
-        {
-          "id": "https://openalex.org/A5042951623",
-          "name": "Bill Goodwine"
         }
       ]
     },
@@ -931,6 +931,26 @@
       ]
     },
     {
+      "id": "https://openalex.org/W2141609582",
+      "title": "Geometric analysis of a class of constrained mechanical control systems in the nonzero velocity setting",
+      "year": 2008,
+      "date": "2008-01-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5065184826",
+          "name": "Jason Nightingale"
+        },
+        {
+          "id": "https://openalex.org/A5033117424",
+          "name": "Richard Hind"
+        },
+        {
+          "id": "https://openalex.org/A5042951623",
+          "name": "Bill Goodwine"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W2758176302",
       "title": "Using a nonlinear mechanical control coupling metric for biped robot control and design",
       "year": 2017,
@@ -1015,26 +1035,6 @@
         {
           "id": "https://openalex.org/A5041911210",
           "name": "Eric J. Jumper"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2141609582",
-      "title": "Geometric analysis of a class of constrained mechanical control systems in the nonzero velocity setting",
-      "year": 2008,
-      "date": "2008-01-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5065184826",
-          "name": "Jason Nightingale"
-        },
-        {
-          "id": "https://openalex.org/A5033117424",
-          "name": "Richard Hind"
-        },
-        {
-          "id": "https://openalex.org/A5042951623",
-          "name": "Bill Goodwine"
         }
       ]
     },
@@ -1215,10 +1215,10 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2528599220",
-      "title": "Fractional-order approximations to implicitly-defined operators for modeling and control of networked mechanical systems",
-      "year": 2016,
-      "date": "2016-09-01",
+      "id": "https://openalex.org/W2144638627",
+      "title": "Compositional stability of approximately symmetric systems: Initial results",
+      "year": 2013,
+      "date": "2013-06-01",
       "coauthors": [
         {
           "id": "https://openalex.org/A5042951623",
@@ -1227,10 +1227,10 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2144638627",
-      "title": "Compositional stability of approximately symmetric systems: Initial results",
-      "year": 2013,
-      "date": "2013-06-01",
+      "id": "https://openalex.org/W2528599220",
+      "title": "Fractional-order approximations to implicitly-defined operators for modeling and control of networked mechanical systems",
+      "year": 2016,
+      "date": "2016-09-01",
       "coauthors": [
         {
           "id": "https://openalex.org/A5042951623",
@@ -1399,6 +1399,22 @@
       ]
     },
     {
+      "id": "https://openalex.org/W3155672530",
+      "title": "Damage Identification for The Tree-like Network through Frequency-domain Modeling",
+      "year": 2020,
+      "date": "2020-01-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5078723285",
+          "name": "Xiangyu Ni"
+        },
+        {
+          "id": "https://openalex.org/A5042951623",
+          "name": "Bill Goodwine"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W16531568",
       "title": "A NEW METABOLISM MODEL FOR HUMAN SKELETAL MUSCLE",
       "year": 2008,
@@ -1491,6 +1507,22 @@
       ]
     },
     {
+      "id": "https://openalex.org/W2618073188",
+      "title": "Reduction and control of nonlinear symmetric distributed robotic systems",
+      "year": 2004,
+      "date": "2004-01-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5079169288",
+          "name": "M. Brett McMickell"
+        },
+        {
+          "id": "https://openalex.org/A5042951623",
+          "name": "Bill Goodwine"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W1480442544",
       "title": "A General Method for Motion Planning for Quasi\u2013Static Legged Robotic Locomotion",
       "year": 1998,
@@ -1515,22 +1547,6 @@
         {
           "id": "https://openalex.org/A5061574707",
           "name": "Yejun Wei"
-        },
-        {
-          "id": "https://openalex.org/A5042951623",
-          "name": "Bill Goodwine"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2618073188",
-      "title": "Reduction and control of nonlinear symmetric distributed robotic systems",
-      "year": 2004,
-      "date": "2004-01-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5079169288",
-          "name": "M. Brett McMickell"
         },
         {
           "id": "https://openalex.org/A5042951623",
@@ -1591,22 +1607,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W3155672530",
-      "title": "Damage Identification for The Tree-like Network through Frequency-domain Modeling",
-      "year": 2020,
-      "date": "2020-01-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5078723285",
-          "name": "Xiangyu Ni"
-        },
-        {
-          "id": "https://openalex.org/A5042951623",
-          "name": "Bill Goodwine"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W2183989334",
       "title": "CDIO-ORIENTED INVERTED PENDULUM CONTROL PROJECT FOR UNDERGRADUATE ENGINEERING STUDENTS",
       "year": 2012,
@@ -1640,30 +1640,6 @@
       "year": 2014,
       "date": "2014-01-01",
       "coauthors": [
-        {
-          "id": "https://openalex.org/A5042951623",
-          "name": "Bill Goodwine"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2340275492",
-      "title": "Implicit operators for networked mechanical and thermal systems with integer-order components",
-      "year": 2016,
-      "date": "2016-04-02",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5036886663",
-          "name": "Mihir Sen"
-        },
-        {
-          "id": "https://openalex.org/A5001323841",
-          "name": "John P. Hollkamp"
-        },
-        {
-          "id": "https://openalex.org/A5007862129",
-          "name": "Fabio Semperlotti"
-        },
         {
           "id": "https://openalex.org/A5042951623",
           "name": "Bill Goodwine"

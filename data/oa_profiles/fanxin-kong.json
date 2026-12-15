@@ -6,7 +6,7 @@
   "openalex_name": "Fanxin Kong",
   "affiliation": "University of Notre Dame",
   "works_count": 84,
-  "cited_by_count": 3454,
+  "cited_by_count": 3462,
   "photo": "assets/faculty/fanxin-kong.jpg",
   "num_works_fetched": 84,
   "works": [
@@ -179,6 +179,30 @@
       ]
     },
     {
+      "id": "https://openalex.org/W3116568908",
+      "title": "Real-Time Attack-Recovery for Cyber-Physical Systems Using Linear Approximations",
+      "year": 2020,
+      "date": "2020-12-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5100351950",
+          "name": "Lin Zhang"
+        },
+        {
+          "id": "https://openalex.org/A5048057817",
+          "name": "Xin Chen"
+        },
+        {
+          "id": "https://openalex.org/A5007560139",
+          "name": "Fanxin Kong"
+        },
+        {
+          "id": "https://openalex.org/A5016892225",
+          "name": "\u00c1lvaro A. C\u00e1rdenas"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W4400648824",
       "title": "LLM-Enabled Cyber-Physical Systems: Survey, Research Opportunities, and Challenges",
       "year": 2024,
@@ -207,30 +231,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W3116568908",
-      "title": "Real-Time Attack-Recovery for Cyber-Physical Systems Using Linear Approximations",
-      "year": 2020,
-      "date": "2020-12-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5100351950",
-          "name": "Lin Zhang"
-        },
-        {
-          "id": "https://openalex.org/A5048057817",
-          "name": "Xin Chen"
-        },
-        {
-          "id": "https://openalex.org/A5007560139",
-          "name": "Fanxin Kong"
-        },
-        {
-          "id": "https://openalex.org/A5016892225",
-          "name": "\u00c1lvaro A. C\u00e1rdenas"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W2798493418",
       "title": "Cyber-Physical System Checkpointing and Recovery",
       "year": 2018,
@@ -255,26 +255,6 @@
         {
           "id": "https://openalex.org/A5030456600",
           "name": "Insup Lee"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2152696988",
-      "title": "Energy-efficient scheduling of real-time tasks on cluster-based multicores",
-      "year": 2011,
-      "date": "2011-03-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5007560139",
-          "name": "Fanxin Kong"
-        },
-        {
-          "id": "https://openalex.org/A5100364988",
-          "name": "Yi Wang"
-        },
-        {
-          "id": "https://openalex.org/A5001074845",
-          "name": "Qingxu Deng"
         }
       ]
     },
@@ -407,6 +387,26 @@
       ]
     },
     {
+      "id": "https://openalex.org/W2152696988",
+      "title": "Energy-efficient scheduling of real-time tasks on cluster-based multicores",
+      "year": 2011,
+      "date": "2011-03-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5007560139",
+          "name": "Fanxin Kong"
+        },
+        {
+          "id": "https://openalex.org/A5100364988",
+          "name": "Yi Wang"
+        },
+        {
+          "id": "https://openalex.org/A5001074845",
+          "name": "Qingxu Deng"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W2596202947",
       "title": "Reliability and Temporality Optimization for Multiple Coexisting WirelessHART Networks in Industrial Environments",
       "year": 2017,
@@ -431,42 +431,6 @@
         {
           "id": "https://openalex.org/A5005866333",
           "name": "Peng Zeng"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2597605236",
-      "title": "A Hierarchical Data Transmission Framework for Industrial Wireless Sensor and Actuator Networks",
-      "year": 2017,
-      "date": "2017-03-23",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5100607357",
-          "name": "Xi Hai Jin"
-        },
-        {
-          "id": "https://openalex.org/A5007560139",
-          "name": "Fanxin Kong"
-        },
-        {
-          "id": "https://openalex.org/A5072308822",
-          "name": "Linghe Kong"
-        },
-        {
-          "id": "https://openalex.org/A5100371075",
-          "name": "Huihui Helen Wang"
-        },
-        {
-          "id": "https://openalex.org/A5007491154",
-          "name": "Changqing Xia"
-        },
-        {
-          "id": "https://openalex.org/A5005866333",
-          "name": "Peng Zeng"
-        },
-        {
-          "id": "https://openalex.org/A5001074845",
-          "name": "Qingxu Deng"
         }
       ]
     },
@@ -535,6 +499,42 @@
         {
           "id": "https://openalex.org/A5030456600",
           "name": "Insup Lee"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2597605236",
+      "title": "A Hierarchical Data Transmission Framework for Industrial Wireless Sensor and Actuator Networks",
+      "year": 2017,
+      "date": "2017-03-23",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5100607357",
+          "name": "Xi Hai Jin"
+        },
+        {
+          "id": "https://openalex.org/A5007560139",
+          "name": "Fanxin Kong"
+        },
+        {
+          "id": "https://openalex.org/A5072308822",
+          "name": "Linghe Kong"
+        },
+        {
+          "id": "https://openalex.org/A5100371075",
+          "name": "Huihui Helen Wang"
+        },
+        {
+          "id": "https://openalex.org/A5007491154",
+          "name": "Changqing Xia"
+        },
+        {
+          "id": "https://openalex.org/A5005866333",
+          "name": "Peng Zeng"
+        },
+        {
+          "id": "https://openalex.org/A5001074845",
+          "name": "Qingxu Deng"
         }
       ]
     },
@@ -911,6 +911,30 @@
       ]
     },
     {
+      "id": "https://openalex.org/W2923507583",
+      "title": "Two Level Colocation Demand Response with Renewable Energy",
+      "year": 2019,
+      "date": "2019-03-20",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5102121154",
+          "name": "Huiting Xu"
+        },
+        {
+          "id": "https://openalex.org/A5100607357",
+          "name": "Xi Hai Jin"
+        },
+        {
+          "id": "https://openalex.org/A5007560139",
+          "name": "Fanxin Kong"
+        },
+        {
+          "id": "https://openalex.org/A5001074845",
+          "name": "Qingxu Deng"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W2800846291",
       "title": "Software Defined Wi-V2G: A V2G Network Architecture",
       "year": 2018,
@@ -943,30 +967,6 @@
         {
           "id": "https://openalex.org/A5108376919",
           "name": "Ming Wan"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2923507583",
-      "title": "Two Level Colocation Demand Response with Renewable Energy",
-      "year": 2019,
-      "date": "2019-03-20",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5102121154",
-          "name": "Huiting Xu"
-        },
-        {
-          "id": "https://openalex.org/A5100607357",
-          "name": "Xi Hai Jin"
-        },
-        {
-          "id": "https://openalex.org/A5007560139",
-          "name": "Fanxin Kong"
-        },
-        {
-          "id": "https://openalex.org/A5001074845",
-          "name": "Qingxu Deng"
         }
       ]
     },
@@ -1151,22 +1151,26 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4391583787",
-      "title": "Catch You if Pay Attention: Temporal Sensor Attack Diagnosis Using Attention Mechanisms for Cyber-Physical Systems",
-      "year": 2023,
-      "date": "2023-12-05",
+      "id": "https://openalex.org/W4406658445",
+      "title": "Deadline-Safe Reach-Avoid Control Synthesis for Cyber-Physical Systems with Reinforcement Learning",
+      "year": 2024,
+      "date": "2024-12-10",
       "coauthors": [
         {
-          "id": "https://openalex.org/A5101622957",
-          "name": "Zifan Wang"
+          "id": "https://openalex.org/A5100761835",
+          "name": "Mengyu Liu"
         },
         {
-          "id": "https://openalex.org/A5100351950",
-          "name": "Lin Zhang"
+          "id": "https://openalex.org/A5081521997",
+          "name": "Pengyuan Lu"
         },
         {
-          "id": "https://openalex.org/A5018468480",
-          "name": "Qinru Qiu"
+          "id": "https://openalex.org/A5082105260",
+          "name": "Oleg V. Sokolsky"
+        },
+        {
+          "id": "https://openalex.org/A5030456600",
+          "name": "Insup Lee"
         },
         {
           "id": "https://openalex.org/A5007560139",
@@ -1235,34 +1239,22 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4410556350",
-      "title": "Survey of signal temporal logic specification mining: techniques, applications, and future directions",
-      "year": 2025,
-      "date": "2025-05-21",
+      "id": "https://openalex.org/W4391583787",
+      "title": "Catch You if Pay Attention: Temporal Sensor Attack Diagnosis Using Attention Mechanisms for Cyber-Physical Systems",
+      "year": 2023,
+      "date": "2023-12-05",
       "coauthors": [
         {
-          "id": "https://openalex.org/A5047269850",
-          "name": "Jialiang Fan"
+          "id": "https://openalex.org/A5101622957",
+          "name": "Zifan Wang"
         },
         {
-          "id": "https://openalex.org/A5007560139",
-          "name": "Fanxin Kong"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2243986521",
-      "title": "Utilization Control and Optimization of Real-Time Embedded Systems",
-      "year": 2015,
-      "date": "2015-09-23",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5100372152",
-          "name": "Xue Liu"
+          "id": "https://openalex.org/A5100351950",
+          "name": "Lin Zhang"
         },
         {
-          "id": "https://openalex.org/A5100329966",
-          "name": "Xi Chen"
+          "id": "https://openalex.org/A5018468480",
+          "name": "Qinru Qiu"
         },
         {
           "id": "https://openalex.org/A5007560139",
@@ -1343,26 +1335,14 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4406658445",
-      "title": "Deadline-Safe Reach-Avoid Control Synthesis for Cyber-Physical Systems with Reinforcement Learning",
-      "year": 2024,
-      "date": "2024-12-10",
+      "id": "https://openalex.org/W4410556350",
+      "title": "Survey of signal temporal logic specification mining: techniques, applications, and future directions",
+      "year": 2025,
+      "date": "2025-05-21",
       "coauthors": [
         {
-          "id": "https://openalex.org/A5100761835",
-          "name": "Mengyu Liu"
-        },
-        {
-          "id": "https://openalex.org/A5081521997",
-          "name": "Pengyuan Lu"
-        },
-        {
-          "id": "https://openalex.org/A5082105260",
-          "name": "Oleg V. Sokolsky"
-        },
-        {
-          "id": "https://openalex.org/A5030456600",
-          "name": "Insup Lee"
+          "id": "https://openalex.org/A5047269850",
+          "name": "Jialiang Fan"
         },
         {
           "id": "https://openalex.org/A5007560139",
@@ -1387,6 +1367,26 @@
         {
           "id": "https://openalex.org/A5025405598",
           "name": "Haibo Zeng"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2243986521",
+      "title": "Utilization Control and Optimization of Real-Time Embedded Systems",
+      "year": 2015,
+      "date": "2015-09-23",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5100372152",
+          "name": "Xue Liu"
+        },
+        {
+          "id": "https://openalex.org/A5100329966",
+          "name": "Xi Chen"
+        },
+        {
+          "id": "https://openalex.org/A5007560139",
+          "name": "Fanxin Kong"
         }
       ]
     },
@@ -1487,6 +1487,34 @@
         {
           "id": "https://openalex.org/A5007560139",
           "name": "Fanxin Kong"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1574056692",
+      "title": "A feedback scheduling framework for component-based soft real-time systems",
+      "year": 2015,
+      "date": "2015-04-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5083943775",
+          "name": "Nima Moghaddami Khalilzad"
+        },
+        {
+          "id": "https://openalex.org/A5007560139",
+          "name": "Fanxin Kong"
+        },
+        {
+          "id": "https://openalex.org/A5100638728",
+          "name": "Xue Liu"
+        },
+        {
+          "id": "https://openalex.org/A5049223063",
+          "name": "Moris Behnam"
+        },
+        {
+          "id": "https://openalex.org/A5047385412",
+          "name": "Thomas Nolte"
         }
       ]
     },
@@ -1627,34 +1655,6 @@
         {
           "id": "https://openalex.org/A5102903314",
           "name": "Lei Rao"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W1574056692",
-      "title": "A feedback scheduling framework for component-based soft real-time systems",
-      "year": 2015,
-      "date": "2015-04-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5083943775",
-          "name": "Nima Moghaddami Khalilzad"
-        },
-        {
-          "id": "https://openalex.org/A5007560139",
-          "name": "Fanxin Kong"
-        },
-        {
-          "id": "https://openalex.org/A5100638728",
-          "name": "Xue Liu"
-        },
-        {
-          "id": "https://openalex.org/A5049223063",
-          "name": "Moris Behnam"
-        },
-        {
-          "id": "https://openalex.org/A5047385412",
-          "name": "Thomas Nolte"
         }
       ]
     },

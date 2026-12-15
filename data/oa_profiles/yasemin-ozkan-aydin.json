@@ -6,7 +6,7 @@
   "openalex_name": "Yasemin Ozkan-Aydin",
   "affiliation": "University of Notre Dame",
   "works_count": 76,
-  "cited_by_count": 1463,
+  "cited_by_count": 1468,
   "photo": "assets/faculty/yasemin-ozkan-aydin.jpeg",
   "num_works_fetched": 76,
   "works": [
@@ -195,6 +195,26 @@
       ]
     },
     {
+      "id": "https://openalex.org/W4394564142",
+      "title": "Soft Wrist Exosuit Actuated by Fabric Pneumatic Artificial Muscles",
+      "year": 2024,
+      "date": "2024-04-08",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5091946633",
+          "name": "Katalin Sch\u00e4ffer"
+        },
+        {
+          "id": "https://openalex.org/A5031304323",
+          "name": "Yasemin Ozkan-Aydin"
+        },
+        {
+          "id": "https://openalex.org/A5062756806",
+          "name": "Margaret M. Coad"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W4407556905",
       "title": "Grand challenges for burrowing soft robots",
       "year": 2025,
@@ -323,26 +343,6 @@
         {
           "id": "https://openalex.org/A5078622216",
           "name": "Daniel I. Goldman"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4394564142",
-      "title": "Soft Wrist Exosuit Actuated by Fabric Pneumatic Artificial Muscles",
-      "year": 2024,
-      "date": "2024-04-08",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5091946633",
-          "name": "Katalin Sch\u00e4ffer"
-        },
-        {
-          "id": "https://openalex.org/A5031304323",
-          "name": "Yasemin Ozkan-Aydin"
-        },
-        {
-          "id": "https://openalex.org/A5062756806",
-          "name": "Margaret M. Coad"
         }
       ]
     },
@@ -1075,30 +1075,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4389668019",
-      "title": "Stable Real-Time Feedback Control of a Pneumatic Soft Robot",
-      "year": 2023,
-      "date": "2023-10-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5034900098",
-          "name": "Sean Even"
-        },
-        {
-          "id": "https://openalex.org/A5056147954",
-          "name": "Tongjia Zheng"
-        },
-        {
-          "id": "https://openalex.org/A5045445273",
-          "name": "Hai Lin"
-        },
-        {
-          "id": "https://openalex.org/A5031304323",
-          "name": "Yasemin Ozkan-Aydin"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W1993162280",
       "title": "Optimal control of a half-circular compliant legged monopod",
       "year": 2014,
@@ -1123,6 +1099,30 @@
         {
           "id": "https://openalex.org/A5013005701",
           "name": "Kemal Leblebicio\u011flu"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4389668019",
+      "title": "Stable Real-Time Feedback Control of a Pneumatic Soft Robot",
+      "year": 2023,
+      "date": "2023-10-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5034900098",
+          "name": "Sean Even"
+        },
+        {
+          "id": "https://openalex.org/A5056147954",
+          "name": "Tongjia Zheng"
+        },
+        {
+          "id": "https://openalex.org/A5045445273",
+          "name": "Hai Lin"
+        },
+        {
+          "id": "https://openalex.org/A5031304323",
+          "name": "Yasemin Ozkan-Aydin"
         }
       ]
     },
@@ -1319,22 +1319,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2776236910",
-      "title": "A fast and practical grid based algorithm for point-feature label placement problem",
-      "year": 2017,
-      "date": "2017-12-16",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5031304323",
-          "name": "Yasemin Ozkan-Aydin"
-        },
-        {
-          "id": "https://openalex.org/A5013005701",
-          "name": "Kemal Leblebicio\u011flu"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W4364383455",
       "title": "Design of Soft, Modular Appendages for a Bio-inspired Multi-Legged Terrestrial Robot",
       "year": 2023,
@@ -1351,6 +1335,22 @@
         {
           "id": "https://openalex.org/A5031304323",
           "name": "Yasemin Ozkan-Aydin"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2776236910",
+      "title": "A fast and practical grid based algorithm for point-feature label placement problem",
+      "year": 2017,
+      "date": "2017-12-16",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5031304323",
+          "name": "Yasemin Ozkan-Aydin"
+        },
+        {
+          "id": "https://openalex.org/A5013005701",
+          "name": "Kemal Leblebicio\u011flu"
         }
       ]
     },

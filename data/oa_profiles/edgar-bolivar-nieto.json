@@ -6,9 +6,9 @@
   "openalex_name": "Edgar Bol\u00edvar-Nieto",
   "affiliation": "University of Notre Dame",
   "works_count": 33,
-  "cited_by_count": 526,
+  "cited_by_count": 525,
   "photo": "assets/faculty/edgar-bolivar-nieto.jpg",
-  "num_works_fetched": 30,
+  "num_works_fetched": 31,
   "works": [
     {
       "id": "https://openalex.org/W3198500577",
@@ -39,62 +39,6 @@
         {
           "id": "https://openalex.org/A5051369788",
           "name": "Robert D. Gregg"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2963106632",
-      "title": "Minimizing Energy Consumption and Peak Power of Series Elastic Actuators: A Convex Optimization Framework for Elastic Element Design",
-      "year": 2019,
-      "date": "2019-03-25",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5076214359",
-          "name": "Edgar Bol\u00edvar-Nieto"
-        },
-        {
-          "id": "https://openalex.org/A5065372242",
-          "name": "Siavash Rezazadeh"
-        },
-        {
-          "id": "https://openalex.org/A5051369788",
-          "name": "Robert D. Gregg"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4417539930",
-      "title": "Ultrawide-Range Wearable Pressure Sensors for High-Load Prosthetic Interfaces",
-      "year": 2025,
-      "date": "2025-12-21",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5090875881",
-          "name": "Tianhao Yu"
-        },
-        {
-          "id": "https://openalex.org/A5128867853",
-          "name": "Axel Gonz\u00e1lez Cornejo"
-        },
-        {
-          "id": "https://openalex.org/A5102785035",
-          "name": "Junsang Lee"
-        },
-        {
-          "id": "https://openalex.org/A5045075194",
-          "name": "Taewoong Park"
-        },
-        {
-          "id": "https://openalex.org/A5091114127",
-          "name": "Seokkyoon Hong"
-        },
-        {
-          "id": "https://openalex.org/A5076214359",
-          "name": "Edgar Bol\u00edvar-Nieto"
-        },
-        {
-          "id": "https://openalex.org/A5088885773",
-          "name": "Chi Hwan Lee"
         }
       ]
     },
@@ -147,6 +91,62 @@
         {
           "id": "https://openalex.org/A5059437431",
           "name": "Dong Rip Kim"
+        },
+        {
+          "id": "https://openalex.org/A5088885773",
+          "name": "Chi Hwan Lee"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2963106632",
+      "title": "Minimizing Energy Consumption and Peak Power of Series Elastic Actuators: A Convex Optimization Framework for Elastic Element Design",
+      "year": 2019,
+      "date": "2019-03-25",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5076214359",
+          "name": "Edgar Bol\u00edvar-Nieto"
+        },
+        {
+          "id": "https://openalex.org/A5065372242",
+          "name": "Siavash Rezazadeh"
+        },
+        {
+          "id": "https://openalex.org/A5051369788",
+          "name": "Robert D. Gregg"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4417539930",
+      "title": "Ultrawide-Range Wearable Pressure Sensors for High-Load Prosthetic Interfaces",
+      "year": 2025,
+      "date": "2025-12-21",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5090875881",
+          "name": "Tianhao Yu"
+        },
+        {
+          "id": "https://openalex.org/A5128867853",
+          "name": "Axel Gonz\u00e1lez Cornejo"
+        },
+        {
+          "id": "https://openalex.org/A5102785035",
+          "name": "Junsang Lee"
+        },
+        {
+          "id": "https://openalex.org/A5045075194",
+          "name": "Taewoong Park"
+        },
+        {
+          "id": "https://openalex.org/A5091114127",
+          "name": "Seokkyoon Hong"
+        },
+        {
+          "id": "https://openalex.org/A5076214359",
+          "name": "Edgar Bol\u00edvar-Nieto"
         },
         {
           "id": "https://openalex.org/A5088885773",
@@ -239,26 +239,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4412605479",
-      "title": "Extending the Benefits of Parallel Elasticity Across Multiple Actuation Tasks: A Geometric and Optimization-Based Approach",
-      "year": 2025,
-      "date": "2025-07-23",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5114367867",
-          "name": "Myia Dickens"
-        },
-        {
-          "id": "https://openalex.org/A5073029557",
-          "name": "James P. Schmiedeler"
-        },
-        {
-          "id": "https://openalex.org/A5076214359",
-          "name": "Edgar Bol\u00edvar-Nieto"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W4285150664",
       "title": "Modeling the Transitional Kinematics Between Variable-Incline Walking and Stair Climbing",
       "year": 2022,
@@ -279,6 +259,26 @@
         {
           "id": "https://openalex.org/A5051369788",
           "name": "Robert D. Gregg"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4412605479",
+      "title": "Extending the Benefits of Parallel Elasticity Across Multiple Actuation Tasks: A Geometric and Optimization-Based Approach",
+      "year": 2025,
+      "date": "2025-07-23",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5114367867",
+          "name": "Myia Dickens"
+        },
+        {
+          "id": "https://openalex.org/A5073029557",
+          "name": "James P. Schmiedeler"
+        },
+        {
+          "id": "https://openalex.org/A5076214359",
+          "name": "Edgar Bol\u00edvar-Nieto"
         }
       ]
     },
@@ -411,26 +411,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4417266406",
-      "title": "Whole-body optical marker and ground reaction force data of healthy humans performing non-cyclic activities",
-      "year": 2025,
-      "date": "2025-12-12",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5083376323",
-          "name": "Mohsen Alizadeh Noghani"
-        },
-        {
-          "id": "https://openalex.org/A5120782099",
-          "name": "Sebastian Green"
-        },
-        {
-          "id": "https://openalex.org/A5076214359",
-          "name": "Edgar Bol\u00edvar-Nieto"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W2551071671",
       "title": "Towards a series elastic actuator with electrically modulated stiffness for Powered Ankle-Foot Orthoses",
       "year": 2016,
@@ -455,6 +435,26 @@
         {
           "id": "https://openalex.org/A5051369788",
           "name": "Robert D. Gregg"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4417266406",
+      "title": "Whole-body optical marker and ground reaction force data of healthy humans performing non-cyclic activities",
+      "year": 2025,
+      "date": "2025-12-12",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5083376323",
+          "name": "Mohsen Alizadeh Noghani"
+        },
+        {
+          "id": "https://openalex.org/A5120782099",
+          "name": "Sebastian Green"
+        },
+        {
+          "id": "https://openalex.org/A5076214359",
+          "name": "Edgar Bol\u00edvar-Nieto"
         }
       ]
     },
@@ -569,8 +569,8 @@
     {
       "id": "https://openalex.org/W1928552939",
       "title": "Presencia y consolidaci\u00f3n en la pol\u00edtica cultural",
-      "year": 2012,
-      "date": "2012-11-14",
+      "year": 2008,
+      "date": "2008-01-01",
       "coauthors": [
         {
           "id": "https://openalex.org/A5076214359",
@@ -763,6 +763,30 @@
         {
           "id": "https://openalex.org/A5029126529",
           "name": "Patrick M. Wensing"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7250309099",
+      "title": "Nested Split-Tube Flexure: Design, Modeling, and Characterization of a Compact Torsional Compliant Mechanism",
+      "year": 2026,
+      "date": "2026-05-30",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5091376006",
+          "name": "Larry L. Howell"
+        },
+        {
+          "id": "https://openalex.org/A5138773365",
+          "name": "Collin Klomp"
+        },
+        {
+          "id": "https://openalex.org/A5168172384",
+          "name": "Nathan Usevitch"
+        },
+        {
+          "id": "https://openalex.org/A5076214359",
+          "name": "Edgar Bol\u00edvar-Nieto"
         }
       ]
     }

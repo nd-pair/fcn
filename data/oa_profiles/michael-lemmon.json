@@ -5,10 +5,10 @@
   "openalex_id": "https://openalex.org/A5022295836",
   "openalex_name": "Michael D. Lemmon",
   "affiliation": "University of Notre Dame",
-  "works_count": 233,
-  "cited_by_count": 7589,
+  "works_count": 231,
+  "cited_by_count": 7645,
   "photo": "assets/faculty/michael-lemmon.jpg",
-  "num_works_fetched": 197,
+  "num_works_fetched": 196,
   "works": [
     {
       "id": "https://openalex.org/W2116601658",
@@ -247,6 +247,22 @@
       ]
     },
     {
+      "id": "https://openalex.org/W1539427630",
+      "title": "Event-Triggering in Distributed Networked Systems with Data Dropouts and Delays",
+      "year": 2009,
+      "date": "2009-01-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5100333260",
+          "name": "Xiaofeng Wang"
+        },
+        {
+          "id": "https://openalex.org/A5022295836",
+          "name": "Michael D. Lemmon"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W2075111064",
       "title": "Event-triggered state estimation in vector linear processes",
       "year": 2010,
@@ -275,22 +291,6 @@
         {
           "id": "https://openalex.org/A5007719477",
           "name": "Qiang Ling"
-        },
-        {
-          "id": "https://openalex.org/A5022295836",
-          "name": "Michael D. Lemmon"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W1539427630",
-      "title": "Event-Triggering in Distributed Networked Systems with Data Dropouts and Delays",
-      "year": 2009,
-      "date": "2009-01-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5100333260",
-          "name": "Xiaofeng Wang"
         },
         {
           "id": "https://openalex.org/A5022295836",
@@ -407,6 +407,26 @@
       ]
     },
     {
+      "id": "https://openalex.org/W2115329200",
+      "title": "A logical DES approach to the design of hybrid control systems",
+      "year": 1996,
+      "date": "1996-06-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5011661477",
+          "name": "James A. Stiver"
+        },
+        {
+          "id": "https://openalex.org/A5077171773",
+          "name": "Panos J. Antsaklis"
+        },
+        {
+          "id": "https://openalex.org/A5022295836",
+          "name": "Michael D. Lemmon"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W2124901174",
       "title": "Feedback control of Petri nets based on place invariants",
       "year": 2002,
@@ -427,26 +447,6 @@
         {
           "id": "https://openalex.org/A5077171773",
           "name": "Panos J. Antsaklis"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2115329200",
-      "title": "A logical DES approach to the design of hybrid control systems",
-      "year": 1996,
-      "date": "1996-06-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5011661477",
-          "name": "James A. Stiver"
-        },
-        {
-          "id": "https://openalex.org/A5077171773",
-          "name": "Panos J. Antsaklis"
-        },
-        {
-          "id": "https://openalex.org/A5022295836",
-          "name": "Michael D. Lemmon"
         }
       ]
     },
@@ -751,6 +751,30 @@
       ]
     },
     {
+      "id": "https://openalex.org/W2133448173",
+      "title": "Period and Deadline Selection for Schedulability in Real-Time Systems",
+      "year": 2008,
+      "date": "2008-07-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5047344565",
+          "name": "Thidapat Chantem"
+        },
+        {
+          "id": "https://openalex.org/A5100333208",
+          "name": "Xiaofeng Wang"
+        },
+        {
+          "id": "https://openalex.org/A5022295836",
+          "name": "Michael D. Lemmon"
+        },
+        {
+          "id": "https://openalex.org/A5100600905",
+          "name": "Xiaobo Sharon Hu"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W2134940363",
       "title": "Almost sure stability of networked control systems under exponentially bounded bursts of dropouts",
       "year": 2011,
@@ -835,30 +859,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2133448173",
-      "title": "Period and Deadline Selection for Schedulability in Real-Time Systems",
-      "year": 2008,
-      "date": "2008-07-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5047344565",
-          "name": "Thidapat Chantem"
-        },
-        {
-          "id": "https://openalex.org/A5100333208",
-          "name": "Xiaofeng Wang"
-        },
-        {
-          "id": "https://openalex.org/A5022295836",
-          "name": "Michael D. Lemmon"
-        },
-        {
-          "id": "https://openalex.org/A5100600905",
-          "name": "Xiaobo Sharon Hu"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W2036542986",
       "title": "Voltage stability of weak power distribution networks with inverter connected sources",
       "year": 2013,
@@ -939,22 +939,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2105810686",
-      "title": "Self-triggered feedback systems with state-independent disturbances",
-      "year": 2009,
-      "date": "2009-01-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5100333208",
-          "name": "Xiaofeng Wang"
-        },
-        {
-          "id": "https://openalex.org/A5022295836",
-          "name": "Michael D. Lemmon"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W2122679182",
       "title": "Distributed flow control using embedded sensor-actuator networks for the reduction of Combined Sewer Overflow (CSO) events",
       "year": 2007,
@@ -971,14 +955,14 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2130773823",
-      "title": "Swarming under Perfect Consensus using Integral Action",
-      "year": 2007,
-      "date": "2007-07-01",
+      "id": "https://openalex.org/W2105810686",
+      "title": "Self-triggered feedback systems with state-independent disturbances",
+      "year": 2009,
+      "date": "2009-01-01",
       "coauthors": [
         {
-          "id": "https://openalex.org/A5052553992",
-          "name": "Yashan Sun"
+          "id": "https://openalex.org/A5100333208",
+          "name": "Xiaofeng Wang"
         },
         {
           "id": "https://openalex.org/A5022295836",
@@ -995,6 +979,38 @@
         {
           "id": "https://openalex.org/A5030450582",
           "name": "Pu Wan"
+        },
+        {
+          "id": "https://openalex.org/A5022295836",
+          "name": "Michael D. Lemmon"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2124450461",
+      "title": "Bounded amplitude performance of switched LPV systems with applications to hybrid systems",
+      "year": 1999,
+      "date": "1999-03-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5108194644",
+          "name": "Christopher J. Bett"
+        },
+        {
+          "id": "https://openalex.org/A5022295836",
+          "name": "Michael D. Lemmon"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2130773823",
+      "title": "Swarming under Perfect Consensus using Integral Action",
+      "year": 2007,
+      "date": "2007-07-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5052553992",
+          "name": "Yashan Sun"
         },
         {
           "id": "https://openalex.org/A5022295836",
@@ -1039,38 +1055,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W1626135997",
-      "title": "Stability analysis of weak rural electrification microgrids with droop-controlled rotational and electronic distributed generators",
-      "year": 2015,
-      "date": "2015-07-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5100676984",
-          "name": "Wang Zhao"
-        },
-        {
-          "id": "https://openalex.org/A5022295836",
-          "name": "Michael D. Lemmon"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2124450461",
-      "title": "Bounded amplitude performance of switched LPV systems with applications to hybrid systems",
-      "year": 1999,
-      "date": "1999-03-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5108194644",
-          "name": "Christopher J. Bett"
-        },
-        {
-          "id": "https://openalex.org/A5022295836",
-          "name": "Michael D. Lemmon"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W1549769098",
       "title": "Event identification and intelligent hybrid control",
       "year": 1993,
@@ -1091,6 +1075,26 @@
       ]
     },
     {
+      "id": "https://openalex.org/W2043318340",
+      "title": "Overload management in sensor-actuator networks used for spatially-distributed control systems",
+      "year": 2003,
+      "date": "2003-11-05",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5022295836",
+          "name": "Michael D. Lemmon"
+        },
+        {
+          "id": "https://openalex.org/A5007719477",
+          "name": "Qiang Ling"
+        },
+        {
+          "id": "https://openalex.org/A5052553992",
+          "name": "Yashan Sun"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W2095829232",
       "title": "Control system performance under dynamic quantization: the scalar case",
       "year": 2004,
@@ -1103,6 +1107,22 @@
         {
           "id": "https://openalex.org/A5007719477",
           "name": "Qiang Ling"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2028150779",
+      "title": "Asymptotic stability in distributed event-triggered networked control systems with delays",
+      "year": 2010,
+      "date": "2010-06-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5100333260",
+          "name": "Xiaofeng Wang"
+        },
+        {
+          "id": "https://openalex.org/A5022295836",
+          "name": "Michael D. Lemmon"
         }
       ]
     },
@@ -1123,14 +1143,14 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2028150779",
-      "title": "Asymptotic stability in distributed event-triggered networked control systems with delays",
-      "year": 2010,
-      "date": "2010-06-01",
+      "id": "https://openalex.org/W1626135997",
+      "title": "Stability analysis of weak rural electrification microgrids with droop-controlled rotational and electronic distributed generators",
+      "year": 2015,
+      "date": "2015-07-01",
       "coauthors": [
         {
-          "id": "https://openalex.org/A5100333260",
-          "name": "Xiaofeng Wang"
+          "id": "https://openalex.org/A5100676984",
+          "name": "Wang Zhao"
         },
         {
           "id": "https://openalex.org/A5022295836",
@@ -1155,22 +1175,18 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2043318340",
-      "title": "Overload management in sensor-actuator networks used for spatially-distributed control systems",
-      "year": 2003,
-      "date": "2003-11-05",
+      "id": "https://openalex.org/W2140739342",
+      "title": "Competitive learning with generalized winner-take-all activation",
+      "year": 1992,
+      "date": "1992-03-01",
       "coauthors": [
         {
           "id": "https://openalex.org/A5022295836",
           "name": "Michael D. Lemmon"
         },
         {
-          "id": "https://openalex.org/A5007719477",
-          "name": "Qiang Ling"
-        },
-        {
-          "id": "https://openalex.org/A5052553992",
-          "name": "Yashan Sun"
+          "id": "https://openalex.org/A5055345322",
+          "name": "B. V. K. Vijaya Kumar"
         }
       ]
     },
@@ -1263,26 +1279,26 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2140739342",
-      "title": "Competitive learning with generalized winner-take-all activation",
-      "year": 1992,
-      "date": "1992-03-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5022295836",
-          "name": "Michael D. Lemmon"
-        },
-        {
-          "id": "https://openalex.org/A5055345322",
-          "name": "B. V. K. Vijaya Kumar"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W1519385845",
       "title": "Liveness Verification of Discrete Event Systems Modeled by n-Safe Ordinary Petri Nets",
       "year": 2000,
       "date": "2000-06-09",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5103389874",
+          "name": "Kevin X. He"
+        },
+        {
+          "id": "https://openalex.org/A5022295836",
+          "name": "Michael D. Lemmon"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1596995364",
+      "title": "Lyapunov stability of continuous-valued systems under the supervision of discrete-event transition systems",
+      "year": 1998,
+      "date": "1998-01-01",
       "coauthors": [
         {
           "id": "https://openalex.org/A5103389874",
@@ -1336,22 +1352,6 @@
       "year": 1991,
       "date": "1991-01-01",
       "coauthors": [
-        {
-          "id": "https://openalex.org/A5022295836",
-          "name": "Michael D. Lemmon"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W1596995364",
-      "title": "Lyapunov stability of continuous-valued systems under the supervision of discrete-event transition systems",
-      "year": 1998,
-      "date": "1998-01-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5103389874",
-          "name": "Kevin X. He"
-        },
         {
           "id": "https://openalex.org/A5022295836",
           "name": "Michael D. Lemmon"
@@ -1591,6 +1591,22 @@
       ]
     },
     {
+      "id": "https://openalex.org/W2143627538",
+      "title": "Stability of quantized control systems under dynamic bit assignment",
+      "year": 2004,
+      "date": "2004-01-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5007719477",
+          "name": "Qiang Ling"
+        },
+        {
+          "id": "https://openalex.org/A5022295836",
+          "name": "Michael D. Lemmon"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W2022765575",
       "title": "Formal methods for stability analysis of networked control systems with IEEE 802.15.4 protocol",
       "year": 2014,
@@ -1653,8 +1669,8 @@
     {
       "id": "https://openalex.org/W2098811885",
       "title": "Firm real-time system scheduling based on a novel QoS constraint",
-      "year": 2004,
-      "date": "2004-05-25",
+      "year": 2003,
+      "date": "2003-01-01",
       "coauthors": [
         {
           "id": "https://openalex.org/A5097937760",
@@ -1671,22 +1687,6 @@
         {
           "id": "https://openalex.org/A5007719477",
           "name": "Qiang Ling"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2143627538",
-      "title": "Stability of quantized control systems under dynamic bit assignment",
-      "year": 2004,
-      "date": "2004-01-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5007719477",
-          "name": "Qiang Ling"
-        },
-        {
-          "id": "https://openalex.org/A5022295836",
-          "name": "Michael D. Lemmon"
         }
       ]
     },
@@ -1967,26 +1967,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2156018914",
-      "title": "Asymptotic stabilization of dynamically quantized nonlinear systems in feedforward form",
-      "year": 2010,
-      "date": "2010-01-07",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5007719477",
-          "name": "Qiang Ling"
-        },
-        {
-          "id": "https://openalex.org/A5022295836",
-          "name": "Michael D. Lemmon"
-        },
-        {
-          "id": "https://openalex.org/A5103531366",
-          "name": "Hai Lin"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W1601320657",
       "title": "An invariant based approach to the design of hybrid control systems containing clocks",
       "year": 1996,
@@ -2143,6 +2123,26 @@
       ]
     },
     {
+      "id": "https://openalex.org/W2156018914",
+      "title": "Asymptotic stabilization of dynamically quantized nonlinear systems in feedforward form",
+      "year": 2010,
+      "date": "2010-01-07",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5007719477",
+          "name": "Qiang Ling"
+        },
+        {
+          "id": "https://openalex.org/A5022295836",
+          "name": "Michael D. Lemmon"
+        },
+        {
+          "id": "https://openalex.org/A5103531366",
+          "name": "Hai Lin"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W1968088166",
       "title": "Real-Time Optimal Path Planning Using a Distributed Computing Paradigm",
       "year": 1991,
@@ -2283,6 +2283,30 @@
       ]
     },
     {
+      "id": "https://openalex.org/W1972348434",
+      "title": "Introduction to the special issue on self-adaptive and self-organizing wireless networking systems",
+      "year": 2009,
+      "date": "2009-07-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5022295836",
+          "name": "Michael D. Lemmon"
+        },
+        {
+          "id": "https://openalex.org/A5019362963",
+          "name": "Christian Poellabauer"
+        },
+        {
+          "id": "https://openalex.org/A5100459447",
+          "name": "Liqiang Zhang"
+        },
+        {
+          "id": "https://openalex.org/A5078528016",
+          "name": "Xiaobo Zhou"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W2131998464",
       "title": "Convergence of consensus filtering under network throughput limitations",
       "year": 2007,
@@ -2315,6 +2339,22 @@
         {
           "id": "https://openalex.org/A5022295836",
           "name": "Michael D. Lemmon"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2168331226",
+      "title": "A computationally efficient framework for hybrid controller design",
+      "year": 2002,
+      "date": "2002-12-17",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5022295836",
+          "name": "Michael D. Lemmon"
+        },
+        {
+          "id": "https://openalex.org/A5077171773",
+          "name": "Panos J. Antsaklis"
         }
       ]
     },
@@ -2439,22 +2479,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2168331226",
-      "title": "A computationally efficient framework for hybrid controller design",
-      "year": 2002,
-      "date": "2002-12-17",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5022295836",
-          "name": "Michael D. Lemmon"
-        },
-        {
-          "id": "https://openalex.org/A5077171773",
-          "name": "Panos J. Antsaklis"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W3071979674",
       "title": "Achieving Ecological Resilience Through Regime Shift Management",
       "year": 2020,
@@ -2463,30 +2487,6 @@
         {
           "id": "https://openalex.org/A5022295836",
           "name": "Michael D. Lemmon"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W1972348434",
-      "title": "Introduction to the special issue on self-adaptive and self-organizing wireless networking systems",
-      "year": 2009,
-      "date": "2009-07-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5022295836",
-          "name": "Michael D. Lemmon"
-        },
-        {
-          "id": "https://openalex.org/A5019362963",
-          "name": "Christian Poellabauer"
-        },
-        {
-          "id": "https://openalex.org/A5100459447",
-          "name": "Liqiang Zhang"
-        },
-        {
-          "id": "https://openalex.org/A5078528016",
-          "name": "Xiaobo Zhou"
         }
       ]
     },
@@ -2599,6 +2599,30 @@
         {
           "id": "https://openalex.org/A5085867442",
           "name": "Joydeep Ganguly"
+        },
+        {
+          "id": "https://openalex.org/A5022295836",
+          "name": "Michael D. Lemmon"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2027625734",
+      "title": "Stability of Online Resource Managers for Distributed Systems under Execution Time Variations",
+      "year": 2015,
+      "date": "2015-03-09",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5045057927",
+          "name": "Sergiu Rafiliu"
+        },
+        {
+          "id": "https://openalex.org/A5001844771",
+          "name": "Petru Eles"
+        },
+        {
+          "id": "https://openalex.org/A5003372884",
+          "name": "Zebo Peng"
         },
         {
           "id": "https://openalex.org/A5022295836",
@@ -3003,30 +3027,6 @@
         {
           "id": "https://openalex.org/A5007719477",
           "name": "Qiang Ling"
-        },
-        {
-          "id": "https://openalex.org/A5022295836",
-          "name": "Michael D. Lemmon"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2027625734",
-      "title": "Stability of Online Resource Managers for Distributed Systems under Execution Time Variations",
-      "year": 2015,
-      "date": "2015-03-09",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5045057927",
-          "name": "Sergiu Rafiliu"
-        },
-        {
-          "id": "https://openalex.org/A5001844771",
-          "name": "Petru Eles"
-        },
-        {
-          "id": "https://openalex.org/A5003372884",
-          "name": "Zebo Peng"
         },
         {
           "id": "https://openalex.org/A5022295836",
@@ -3459,18 +3459,6 @@
       "title": "Summary",
       "year": 1991,
       "date": "1991-01-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5022295836",
-          "name": "Michael D. Lemmon"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4285717474",
-      "title": "Achieving Ecological Resilience Through Regime Shift Management",
-      "year": 2020,
-      "date": "2020-01-01",
       "coauthors": [
         {
           "id": "https://openalex.org/A5022295836",

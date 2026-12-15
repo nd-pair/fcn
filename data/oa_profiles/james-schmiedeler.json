@@ -5,8 +5,8 @@
   "openalex_id": "https://openalex.org/A5073029557",
   "openalex_name": "James P. Schmiedeler",
   "affiliation": "University of Notre Dame",
-  "works_count": 150,
-  "cited_by_count": 2323,
+  "works_count": 149,
+  "cited_by_count": 2330,
   "photo": "assets/faculty/james-schmiedeler.jpg",
   "num_works_fetched": 143,
   "works": [
@@ -235,26 +235,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2082089015",
-      "title": "The effects of foot geometric properties on the gait of planar bipeds walking under HZD-based control",
-      "year": 2014,
-      "date": "2014-07-14",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5066054419",
-          "name": "Anne E. Martin"
-        },
-        {
-          "id": "https://openalex.org/A5065152195",
-          "name": "David C. Post"
-        },
-        {
-          "id": "https://openalex.org/A5073029557",
-          "name": "James P. Schmiedeler"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W2294564419",
       "title": "Terrain-Blind Humanoid Walking Based on a 3-D Actuated Dual-SLIP Model",
       "year": 2016,
@@ -275,6 +255,42 @@
         {
           "id": "https://openalex.org/A5057364155",
           "name": "David E. Orin"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7205000256",
+      "title": "Two case studies of in-socket pressure characteristics for passive and active transtibial prostheses",
+      "year": 2026,
+      "date": "2026-09-02",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5149055639",
+          "name": "A.B. Jigida"
+        },
+        {
+          "id": "https://openalex.org/A5114367867",
+          "name": "Myia Dickens"
+        },
+        {
+          "id": "https://openalex.org/A5093932957",
+          "name": "Jeffry Dennune"
+        },
+        {
+          "id": "https://openalex.org/A5056997613",
+          "name": "Surya C. Gnyawali"
+        },
+        {
+          "id": "https://openalex.org/A5029126529",
+          "name": "Patrick M. Wensing"
+        },
+        {
+          "id": "https://openalex.org/A5020018621",
+          "name": "Sashwati Roy"
+        },
+        {
+          "id": "https://openalex.org/A5073029557",
+          "name": "James P. Schmiedeler"
         }
       ]
     },
@@ -315,6 +331,26 @@
       ]
     },
     {
+      "id": "https://openalex.org/W2082089015",
+      "title": "The effects of foot geometric properties on the gait of planar bipeds walking under HZD-based control",
+      "year": 2014,
+      "date": "2014-07-14",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5066054419",
+          "name": "Anne E. Martin"
+        },
+        {
+          "id": "https://openalex.org/A5065152195",
+          "name": "David C. Post"
+        },
+        {
+          "id": "https://openalex.org/A5073029557",
+          "name": "James P. Schmiedeler"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W1967630164",
       "title": "A low-cost hybrid drivetrain concept based on compressed air energy storage",
       "year": 2014,
@@ -331,26 +367,6 @@
         {
           "id": "https://openalex.org/A5073029557",
           "name": "James P. Schmiedeler"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4412605479",
-      "title": "Extending the Benefits of Parallel Elasticity Across Multiple Actuation Tasks: A Geometric and Optimization-Based Approach",
-      "year": 2025,
-      "date": "2025-07-23",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5114367867",
-          "name": "Myia Dickens"
-        },
-        {
-          "id": "https://openalex.org/A5073029557",
-          "name": "James P. Schmiedeler"
-        },
-        {
-          "id": "https://openalex.org/A5076214359",
-          "name": "Edgar Bol\u00edvar-Nieto"
         }
       ]
     },
@@ -395,6 +411,26 @@
         {
           "id": "https://openalex.org/A5029126529",
           "name": "Patrick M. Wensing"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4412605479",
+      "title": "Extending the Benefits of Parallel Elasticity Across Multiple Actuation Tasks: A Geometric and Optimization-Based Approach",
+      "year": 2025,
+      "date": "2025-07-23",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5114367867",
+          "name": "Myia Dickens"
+        },
+        {
+          "id": "https://openalex.org/A5073029557",
+          "name": "James P. Schmiedeler"
+        },
+        {
+          "id": "https://openalex.org/A5076214359",
+          "name": "Edgar Bol\u00edvar-Nieto"
         }
       ]
     },
@@ -567,26 +603,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W3129335276",
-      "title": "Rapid Bipedal Gait Optimization in CasADi",
-      "year": 2020,
-      "date": "2020-10-24",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5045728595",
-          "name": "Martin Fevre"
-        },
-        {
-          "id": "https://openalex.org/A5029126529",
-          "name": "Patrick M. Wensing"
-        },
-        {
-          "id": "https://openalex.org/A5073029557",
-          "name": "James P. Schmiedeler"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W2970075639",
       "title": "Terrain-blind walking of planar underactuated bipeds via velocity decomposition-enhanced control",
       "year": 2019,
@@ -599,6 +615,26 @@
         {
           "id": "https://openalex.org/A5042951623",
           "name": "Bill Goodwine"
+        },
+        {
+          "id": "https://openalex.org/A5073029557",
+          "name": "James P. Schmiedeler"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3129335276",
+      "title": "Rapid Bipedal Gait Optimization in CasADi",
+      "year": 2020,
+      "date": "2020-10-24",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5045728595",
+          "name": "Martin Fevre"
+        },
+        {
+          "id": "https://openalex.org/A5029126529",
+          "name": "Patrick M. Wensing"
         },
         {
           "id": "https://openalex.org/A5073029557",
@@ -627,6 +663,22 @@
       ]
     },
     {
+      "id": "https://openalex.org/W2048886794",
+      "title": "Design, implementation, and control of a six-axis compliant stage",
+      "year": 2008,
+      "date": "2008-02-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5073029557",
+          "name": "James P. Schmiedeler"
+        },
+        {
+          "id": "https://openalex.org/A5015116747",
+          "name": "Chia-Hsiang Menq"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W1749982343",
       "title": "Quantification of Classical Gestalt Principles in Two-Dimensional Product Representations",
       "year": 2015,
@@ -651,18 +703,26 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2048886794",
-      "title": "Design, implementation, and control of a six-axis compliant stage",
+      "id": "https://openalex.org/W2074206144",
+      "title": "Design of Series-Elastic Actuators for Dynamic Robots With Articulated Legs",
       "year": 2008,
-      "date": "2008-02-01",
+      "date": "2008-07-30",
       "coauthors": [
+        {
+          "id": "https://openalex.org/A5013917021",
+          "name": "Simon Curran"
+        },
+        {
+          "id": "https://openalex.org/A5012770140",
+          "name": "Brian T. Knox"
+        },
         {
           "id": "https://openalex.org/A5073029557",
           "name": "James P. Schmiedeler"
         },
         {
-          "id": "https://openalex.org/A5015116747",
-          "name": "Chia-Hsiang Menq"
+          "id": "https://openalex.org/A5057364155",
+          "name": "David E. Orin"
         }
       ]
     },
@@ -743,30 +803,6 @@
         {
           "id": "https://openalex.org/A5073029557",
           "name": "James P. Schmiedeler"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2074206144",
-      "title": "Design of Series-Elastic Actuators for Dynamic Robots With Articulated Legs",
-      "year": 2008,
-      "date": "2008-07-30",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5013917021",
-          "name": "Simon Curran"
-        },
-        {
-          "id": "https://openalex.org/A5012770140",
-          "name": "Brian T. Knox"
-        },
-        {
-          "id": "https://openalex.org/A5073029557",
-          "name": "James P. Schmiedeler"
-        },
-        {
-          "id": "https://openalex.org/A5057364155",
-          "name": "David E. Orin"
         }
       ]
     },
@@ -871,26 +907,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2133934189",
-      "title": "Interpreting lateral dynamic weight shifts using a simple inverted pendulum model",
-      "year": 2014,
-      "date": "2014-03-18",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5025447939",
-          "name": "Michael W. Kennedy"
-        },
-        {
-          "id": "https://openalex.org/A5090037830",
-          "name": "Timothy Wolfe Bretl"
-        },
-        {
-          "id": "https://openalex.org/A5073029557",
-          "name": "James P. Schmiedeler"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W2300549329",
       "title": "Effects of Filtering the Center of Pressure Feedback Provided in Visually Guided Mediolateral Weight Shifting",
       "year": 2016,
@@ -967,6 +983,26 @@
         {
           "id": "https://openalex.org/A5101580169",
           "name": "Kai Zhao"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2133934189",
+      "title": "Interpreting lateral dynamic weight shifts using a simple inverted pendulum model",
+      "year": 2014,
+      "date": "2014-03-18",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5025447939",
+          "name": "Michael W. Kennedy"
+        },
+        {
+          "id": "https://openalex.org/A5090037830",
+          "name": "Timothy Wolfe Bretl"
+        },
+        {
+          "id": "https://openalex.org/A5073029557",
+          "name": "James P. Schmiedeler"
         }
       ]
     },
@@ -1235,6 +1271,26 @@
       ]
     },
     {
+      "id": "https://openalex.org/W1981289899",
+      "title": "Training conditions that best reproduce the joint powers of unsupported walking",
+      "year": 2015,
+      "date": "2015-01-15",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5048489806",
+          "name": "Lise Worthen\u2010Chaudhari"
+        },
+        {
+          "id": "https://openalex.org/A5073029557",
+          "name": "James P. Schmiedeler"
+        },
+        {
+          "id": "https://openalex.org/A5103788971",
+          "name": "D. Michele Basso"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W2138732624",
       "title": "Design of High Speed Rotary Valves for Pneumatic Applications",
       "year": 2013,
@@ -1271,50 +1327,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4389665365",
-      "title": "Calibration of a Tibia-Based Phase Variable for Control of Robotic Transtibial Prostheses",
-      "year": 2023,
-      "date": "2023-10-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5082932297",
-          "name": "Ryan R. Posh"
-        },
-        {
-          "id": "https://openalex.org/A5092973312",
-          "name": "Jonathan A. Tittle"
-        },
-        {
-          "id": "https://openalex.org/A5073029557",
-          "name": "James P. Schmiedeler"
-        },
-        {
-          "id": "https://openalex.org/A5029126529",
-          "name": "Patrick M. Wensing"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W1981289899",
-      "title": "Training conditions that best reproduce the joint powers of unsupported walking",
-      "year": 2015,
-      "date": "2015-01-15",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5048489806",
-          "name": "Lise Worthen\u2010Chaudhari"
-        },
-        {
-          "id": "https://openalex.org/A5073029557",
-          "name": "James P. Schmiedeler"
-        },
-        {
-          "id": "https://openalex.org/A5103788971",
-          "name": "D. Michele Basso"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W2135959801",
       "title": "Fuzzy controlled hopping in a biped robot",
       "year": 2011,
@@ -1335,6 +1347,30 @@
         {
           "id": "https://openalex.org/A5073029557",
           "name": "James P. Schmiedeler"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4389665365",
+      "title": "Calibration of a Tibia-Based Phase Variable for Control of Robotic Transtibial Prostheses",
+      "year": 2023,
+      "date": "2023-10-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5082932297",
+          "name": "Ryan R. Posh"
+        },
+        {
+          "id": "https://openalex.org/A5092973312",
+          "name": "Jonathan A. Tittle"
+        },
+        {
+          "id": "https://openalex.org/A5073029557",
+          "name": "James P. Schmiedeler"
+        },
+        {
+          "id": "https://openalex.org/A5029126529",
+          "name": "Patrick M. Wensing"
         }
       ]
     },
@@ -1563,22 +1599,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W1982817062",
-      "title": "Using Parallel Joint Compliance to Reduce the Cost of Walking in a Planar Bipedal Robot",
-      "year": 2007,
-      "date": "2007-01-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5078231177",
-          "name": "Eric R. Westervelt"
-        },
-        {
-          "id": "https://openalex.org/A5073029557",
-          "name": "James P. Schmiedeler"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W2785235942",
       "title": "Discussion of \u201cA Review of Intent Detection, Arbitration, and Communication Aspects of Shared Control for Physical Human\u2013Robot Interaction\u201d (Losey, D. P., McDonald, C. G., Battaglia, E., and O'Malley, M. K., 2018, ASME Appl. Mech. Rev., 70(1), p. 010804)",
       "year": 2018,
@@ -1663,6 +1683,22 @@
         {
           "id": "https://openalex.org/A5027957587",
           "name": "Andr\u00e9s Tovar"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1982817062",
+      "title": "Using Parallel Joint Compliance to Reduce the Cost of Walking in a Planar Bipedal Robot",
+      "year": 2007,
+      "date": "2007-01-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5078231177",
+          "name": "Eric R. Westervelt"
+        },
+        {
+          "id": "https://openalex.org/A5073029557",
+          "name": "James P. Schmiedeler"
         }
       ]
     },
@@ -1799,26 +1835,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2029880165",
-      "title": "Variable Transmission Compliance With an MR Damper",
-      "year": 2004,
-      "date": "2004-01-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5078231177",
-          "name": "Eric R. Westervelt"
-        },
-        {
-          "id": "https://openalex.org/A5073029557",
-          "name": "James P. Schmiedeler"
-        },
-        {
-          "id": "https://openalex.org/A5074438156",
-          "name": "Gregory N Washington"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W2151938387",
       "title": "Kinematic Synthesis of Planar, Shape-Changing Compliant Mechanisms Using Pseudo-Rigid-Body Models",
       "year": 2012,
@@ -1939,6 +1955,26 @@
         {
           "id": "https://openalex.org/A5057364155",
           "name": "David E. Orin"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2029880165",
+      "title": "Variable Transmission Compliance With an MR Damper",
+      "year": 2004,
+      "date": "2004-01-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5078231177",
+          "name": "Eric R. Westervelt"
+        },
+        {
+          "id": "https://openalex.org/A5073029557",
+          "name": "James P. Schmiedeler"
+        },
+        {
+          "id": "https://openalex.org/A5074438156",
+          "name": "Gregory N Washington"
         }
       ]
     },
@@ -2783,42 +2819,6 @@
         {
           "id": "https://openalex.org/A5051369788",
           "name": "Robert D. Gregg"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W7205000256",
-      "title": "Two case studies of in-socket pressure characteristics for passive and active transtibial prostheses",
-      "year": 2026,
-      "date": "2026-09-02",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5149055639",
-          "name": "A.B. Jigida"
-        },
-        {
-          "id": "https://openalex.org/A5114367867",
-          "name": "Myia Dickens"
-        },
-        {
-          "id": "https://openalex.org/A5093932957",
-          "name": "Jeffry Dennune"
-        },
-        {
-          "id": "https://openalex.org/A5056997613",
-          "name": "Surya  C. Gnyawali"
-        },
-        {
-          "id": "https://openalex.org/A5029126529",
-          "name": "Patrick M. Wensing"
-        },
-        {
-          "id": "https://openalex.org/A5020018621",
-          "name": "Sashwati Roy"
-        },
-        {
-          "id": "https://openalex.org/A5073029557",
-          "name": "James P. Schmiedeler"
         }
       ]
     },

@@ -5,10 +5,10 @@
   "openalex_id": "https://openalex.org/A5029126529",
   "openalex_name": "Patrick M. Wensing",
   "affiliation": "University of Notre Dame",
-  "works_count": 136,
-  "cited_by_count": 7118,
+  "works_count": 135,
+  "cited_by_count": 7151,
   "photo": "assets/faculty/patrick-wensing.jpg",
-  "num_works_fetched": 133,
+  "num_works_fetched": 132,
   "works": [
     {
       "id": "https://openalex.org/W2909331752",
@@ -635,6 +635,34 @@
       ]
     },
     {
+      "id": "https://openalex.org/W4365790399",
+      "title": "CACTO: Continuous Actor-Critic With Trajectory Optimization\u2014Towards Global Optimality",
+      "year": 2023,
+      "date": "2023-04-13",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5001888749",
+          "name": "Gianluigi Grandesso"
+        },
+        {
+          "id": "https://openalex.org/A5079139044",
+          "name": "Elisa Alboni"
+        },
+        {
+          "id": "https://openalex.org/A5063378213",
+          "name": "Gastone Pietro Rosati Papini"
+        },
+        {
+          "id": "https://openalex.org/A5029126529",
+          "name": "Patrick M. Wensing"
+        },
+        {
+          "id": "https://openalex.org/A5038165484",
+          "name": "Andrea Del Prete"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W4392207791",
       "title": "On Second-Order Derivatives of Rigid-Body Dynamics: Theory and Implementation",
       "year": 2024,
@@ -647,6 +675,22 @@
         {
           "id": "https://openalex.org/A5049959252",
           "name": "Ryan P. Russell"
+        },
+        {
+          "id": "https://openalex.org/A5029126529",
+          "name": "Patrick M. Wensing"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7167016107",
+      "title": "Adapting Rigid-Body Dynamics Derivatives for Constraint Embedding Closed-Chain Models",
+      "year": 2026,
+      "date": "2026-07-02",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5139878147",
+          "name": "Daniel J. Volpi"
         },
         {
           "id": "https://openalex.org/A5029126529",
@@ -743,34 +787,6 @@
         {
           "id": "https://openalex.org/A5100441694",
           "name": "Wei Zhang"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4365790399",
-      "title": "CACTO: Continuous Actor-Critic With Trajectory Optimization\u2014Towards Global Optimality",
-      "year": 2023,
-      "date": "2023-04-13",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5001888749",
-          "name": "Gianluigi Grandesso"
-        },
-        {
-          "id": "https://openalex.org/A5079139044",
-          "name": "Elisa Alboni"
-        },
-        {
-          "id": "https://openalex.org/A5063378213",
-          "name": "Gastone Pietro Rosati Papini"
-        },
-        {
-          "id": "https://openalex.org/A5029126529",
-          "name": "Patrick M. Wensing"
-        },
-        {
-          "id": "https://openalex.org/A5038165484",
-          "name": "Andrea Del Prete"
         }
       ]
     },
@@ -919,22 +935,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W7167016107",
-      "title": "Adapting Rigid-Body Dynamics Derivatives for Constraint Embedding Closed-Chain Models",
-      "year": 2026,
-      "date": "2026-07-02",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5139878147",
-          "name": "Daniel J. Volpi"
-        },
-        {
-          "id": "https://openalex.org/A5029126529",
-          "name": "Patrick M. Wensing"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W7167835507",
       "title": "Hamel\u2019s Equations From d\u2019Alembert\u2019s Principle and Frame Kinematics",
       "year": 2026,
@@ -943,6 +943,42 @@
         {
           "id": "https://openalex.org/A5029126529",
           "name": "Patrick M. Wensing"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7205000256",
+      "title": "Two case studies of in-socket pressure characteristics for passive and active transtibial prostheses",
+      "year": 2026,
+      "date": "2026-09-02",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5149055639",
+          "name": "A.B. Jigida"
+        },
+        {
+          "id": "https://openalex.org/A5114367867",
+          "name": "Myia Dickens"
+        },
+        {
+          "id": "https://openalex.org/A5093932957",
+          "name": "Jeffry Dennune"
+        },
+        {
+          "id": "https://openalex.org/A5056997613",
+          "name": "Surya C. Gnyawali"
+        },
+        {
+          "id": "https://openalex.org/A5029126529",
+          "name": "Patrick M. Wensing"
+        },
+        {
+          "id": "https://openalex.org/A5020018621",
+          "name": "Sashwati Roy"
+        },
+        {
+          "id": "https://openalex.org/A5073029557",
+          "name": "James P. Schmiedeler"
         }
       ]
     },
@@ -1179,26 +1215,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2989734230",
-      "title": "Optimal Control of a Differentially Flat Two-Dimensional Spring-Loaded Inverted Pendulum Model",
-      "year": 2019,
-      "date": "2019-11-28",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5001058965",
-          "name": "Hua Chen"
-        },
-        {
-          "id": "https://openalex.org/A5029126529",
-          "name": "Patrick M. Wensing"
-        },
-        {
-          "id": "https://openalex.org/A5100441694",
-          "name": "Wei Zhang"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W4389666780",
       "title": "A Unified Perspective on Multiple Shooting In Differential Dynamic Programming",
       "year": 2023,
@@ -1239,6 +1255,26 @@
         {
           "id": "https://openalex.org/A5044026747",
           "name": "Jean-Jacques E. Slotine"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2989734230",
+      "title": "Optimal Control of a Differentially Flat Two-Dimensional Spring-Loaded Inverted Pendulum Model",
+      "year": 2019,
+      "date": "2019-11-28",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5001058965",
+          "name": "Hua Chen"
+        },
+        {
+          "id": "https://openalex.org/A5029126529",
+          "name": "Patrick M. Wensing"
+        },
+        {
+          "id": "https://openalex.org/A5100441694",
+          "name": "Wei Zhang"
         }
       ]
     },
@@ -1471,6 +1507,26 @@
       ]
     },
     {
+      "id": "https://openalex.org/W3114705960",
+      "title": "Approximate Simulation for Template-Based Whole-Body Control",
+      "year": 2020,
+      "date": "2020-12-29",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5021639238",
+          "name": "Vince Kurtz"
+        },
+        {
+          "id": "https://openalex.org/A5029126529",
+          "name": "Patrick M. Wensing"
+        },
+        {
+          "id": "https://openalex.org/A5045445273",
+          "name": "Hai Lin"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W2099628199",
       "title": "Kinodynamically Consistent Motion Retargeting for Humanoids",
       "year": 2015,
@@ -1519,26 +1575,6 @@
         {
           "id": "https://openalex.org/A5061064898",
           "name": "Jo\u00e3o Ramos"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W3114705960",
-      "title": "Approximate Simulation for Template-Based Whole-Body Control",
-      "year": 2020,
-      "date": "2020-12-29",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5021639238",
-          "name": "Vince Kurtz"
-        },
-        {
-          "id": "https://openalex.org/A5029126529",
-          "name": "Patrick M. Wensing"
-        },
-        {
-          "id": "https://openalex.org/A5045445273",
-          "name": "Hai Lin"
         }
       ]
     },
@@ -1623,6 +1659,26 @@
       ]
     },
     {
+      "id": "https://openalex.org/W3045568673",
+      "title": "Robust Approximate Simulation for Hierarchical Control of Linear Systems under Disturbances",
+      "year": 2020,
+      "date": "2020-07-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5021639238",
+          "name": "Vince Kurtz"
+        },
+        {
+          "id": "https://openalex.org/A5029126529",
+          "name": "Patrick M. Wensing"
+        },
+        {
+          "id": "https://openalex.org/A5045445273",
+          "name": "Hai Lin"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W3111221186",
       "title": "Effects of User Intent Changes on Onboard Sensor Measurements During Exoskeleton-Assisted Walking",
       "year": 2020,
@@ -1675,26 +1731,6 @@
         {
           "id": "https://openalex.org/A5029126529",
           "name": "Patrick M. Wensing"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W3045568673",
-      "title": "Robust Approximate Simulation for Hierarchical Control of Linear Systems under Disturbances",
-      "year": 2020,
-      "date": "2020-07-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5021639238",
-          "name": "Vince Kurtz"
-        },
-        {
-          "id": "https://openalex.org/A5029126529",
-          "name": "Patrick M. Wensing"
-        },
-        {
-          "id": "https://openalex.org/A5045445273",
-          "name": "Hai Lin"
         }
       ]
     },
@@ -1855,6 +1891,30 @@
       ]
     },
     {
+      "id": "https://openalex.org/W2135959801",
+      "title": "Fuzzy controlled hopping in a biped robot",
+      "year": 2011,
+      "date": "2011-05-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5100726692",
+          "name": "Yiping Liu"
+        },
+        {
+          "id": "https://openalex.org/A5029126529",
+          "name": "Patrick M. Wensing"
+        },
+        {
+          "id": "https://openalex.org/A5057364155",
+          "name": "David E. Orin"
+        },
+        {
+          "id": "https://openalex.org/A5073029557",
+          "name": "James P. Schmiedeler"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W4389665365",
       "title": "Calibration of a Tibia-Based Phase Variable for Control of Robotic Transtibial Prostheses",
       "year": 2023,
@@ -1879,26 +1939,22 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2135959801",
-      "title": "Fuzzy controlled hopping in a biped robot",
-      "year": 2011,
-      "date": "2011-05-01",
+      "id": "https://openalex.org/W3094309285",
+      "title": "User Intent Identification in a Lower-Extremity Exoskeleton via the Mahalanobis Distance",
+      "year": 2020,
+      "date": "2020-10-15",
       "coauthors": [
         {
-          "id": "https://openalex.org/A5100726692",
-          "name": "Yiping Liu"
-        },
-        {
-          "id": "https://openalex.org/A5029126529",
-          "name": "Patrick M. Wensing"
-        },
-        {
-          "id": "https://openalex.org/A5057364155",
-          "name": "David E. Orin"
+          "id": "https://openalex.org/A5003051611",
+          "name": "Taylor M. Higgins"
         },
         {
           "id": "https://openalex.org/A5073029557",
           "name": "James P. Schmiedeler"
+        },
+        {
+          "id": "https://openalex.org/A5029126529",
+          "name": "Patrick M. Wensing"
         }
       ]
     },
@@ -1943,26 +1999,6 @@
         {
           "id": "https://openalex.org/A5088087727",
           "name": "Richard J. Freuler"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W3094309285",
-      "title": "User Intent Identification in a Lower-Extremity Exoskeleton via the Mahalanobis Distance",
-      "year": 2020,
-      "date": "2020-10-15",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5003051611",
-          "name": "Taylor M. Higgins"
-        },
-        {
-          "id": "https://openalex.org/A5073029557",
-          "name": "James P. Schmiedeler"
-        },
-        {
-          "id": "https://openalex.org/A5029126529",
-          "name": "Patrick M. Wensing"
         }
       ]
     },
@@ -2135,6 +2171,22 @@
       ]
     },
     {
+      "id": "https://openalex.org/W4287888526",
+      "title": "Personalized Estimation of Intended Gait Speed for Lower-Limb Exoskeleton Users via Data Augmentation Using Mutual Information",
+      "year": 2022,
+      "date": "2022-07-25",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5080345129",
+          "name": "Roopak M. Karulkar"
+        },
+        {
+          "id": "https://openalex.org/A5029126529",
+          "name": "Patrick M. Wensing"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W2617485053",
       "title": "Comparing The Use Of A Graphical Programming Language To A Traditional Text Based Language To Learn Programming Concepts In A First Year Course",
       "year": 2020,
@@ -2167,22 +2219,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4287888526",
-      "title": "Personalized Estimation of Intended Gait Speed for Lower-Limb Exoskeleton Users via Data Augmentation Using Mutual Information",
-      "year": 2022,
-      "date": "2022-07-25",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5080345129",
-          "name": "Roopak M. Karulkar"
-        },
-        {
-          "id": "https://openalex.org/A5029126529",
-          "name": "Patrick M. Wensing"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W4200326220",
       "title": "Hybrid Volitional Control as a Framework for Lower-Limb Prosthetic Control: A Simulation Study",
       "year": 2021,
@@ -2199,26 +2235,6 @@
         {
           "id": "https://openalex.org/A5029126529",
           "name": "Patrick M. Wensing"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2953046228",
-      "title": "Linear Matrix Inequalities for Physically Consistent Inertial Parameter Identification: A Statistical Perspective on the Mass Distribution",
-      "year": 2017,
-      "date": "2017-07-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5029126529",
-          "name": "Patrick M. Wensing"
-        },
-        {
-          "id": "https://openalex.org/A5101912751",
-          "name": "Sangbae Kim"
-        },
-        {
-          "id": "https://openalex.org/A5044026747",
-          "name": "Jean-Jacques E. Slotine"
         }
       ]
     },
@@ -2243,22 +2259,6 @@
         {
           "id": "https://openalex.org/A5057364155",
           "name": "David E. Orin"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4300778410",
-      "title": "Design of Dynamic Legged Robots",
-      "year": 2017,
-      "date": "2017-01-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5101912751",
-          "name": "Sangbae Kim"
-        },
-        {
-          "id": "https://openalex.org/A5029126529",
-          "name": "Patrick M. Wensing"
         }
       ]
     },
@@ -2291,6 +2291,34 @@
       ]
     },
     {
+      "id": "https://openalex.org/W4308237514",
+      "title": "Exploring the limits of a hybrid actuation system through Co-Design - Technical Report",
+      "year": 2020,
+      "date": "2020-06-02",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5001888749",
+          "name": "Gianluigi Grandesso"
+        },
+        {
+          "id": "https://openalex.org/A5069796761",
+          "name": "Gabriel Bravo-Palacios"
+        },
+        {
+          "id": "https://openalex.org/A5029126529",
+          "name": "Patrick M. Wensing"
+        },
+        {
+          "id": "https://openalex.org/A5073094683",
+          "name": "Marco Fontana"
+        },
+        {
+          "id": "https://openalex.org/A5038165484",
+          "name": "Andrea Del Prete"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W2617553339",
       "title": "Use Of A Low Cost Camera Based Positioning System In A First Year Engineering Cornerstone Design Project",
       "year": 2020,
@@ -2319,34 +2347,6 @@
         {
           "id": "https://openalex.org/A5088087727",
           "name": "Richard J. Freuler"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4308237514",
-      "title": "Exploring the limits of a hybrid actuation system through Co-Design - Technical Report",
-      "year": 2020,
-      "date": "2020-06-02",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5001888749",
-          "name": "Gianluigi Grandesso"
-        },
-        {
-          "id": "https://openalex.org/A5069796761",
-          "name": "Gabriel Bravo-Palacios"
-        },
-        {
-          "id": "https://openalex.org/A5029126529",
-          "name": "Patrick M. Wensing"
-        },
-        {
-          "id": "https://openalex.org/A5073094683",
-          "name": "Marco Fontana"
-        },
-        {
-          "id": "https://openalex.org/A5038165484",
-          "name": "Andrea Del Prete"
         }
       ]
     },
@@ -2831,42 +2831,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W7205000256",
-      "title": "Two case studies of in-socket pressure characteristics for passive and active transtibial prostheses",
-      "year": 2026,
-      "date": "2026-09-02",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5149055639",
-          "name": "A.B. Jigida"
-        },
-        {
-          "id": "https://openalex.org/A5114367867",
-          "name": "Myia Dickens"
-        },
-        {
-          "id": "https://openalex.org/A5093932957",
-          "name": "Jeffry Dennune"
-        },
-        {
-          "id": "https://openalex.org/A5056997613",
-          "name": "Surya  C. Gnyawali"
-        },
-        {
-          "id": "https://openalex.org/A5029126529",
-          "name": "Patrick M. Wensing"
-        },
-        {
-          "id": "https://openalex.org/A5020018621",
-          "name": "Sashwati Roy"
-        },
-        {
-          "id": "https://openalex.org/A5073029557",
-          "name": "James P. Schmiedeler"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W7214069296",
       "title": "Phase Variable Impedance Hybrid Volitional Control for Transtibial Prostheses",
       "year": 2026,
@@ -2903,6 +2867,26 @@
         {
           "id": "https://openalex.org/A5076214359",
           "name": "Edgar Bol\u00edvar-Nieto"
+        },
+        {
+          "id": "https://openalex.org/A5029126529",
+          "name": "Patrick M. Wensing"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7251523835",
+      "title": "Second-Order Rigid-Body Dynamics Derivatives: A Recursive Method for the Vector-Tensor Product",
+      "year": 2026,
+      "date": "2026-12-10",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5169001305",
+          "name": "Shubham Singh"
+        },
+        {
+          "id": "https://openalex.org/A5033623748",
+          "name": "John N. Nganga"
         },
         {
           "id": "https://openalex.org/A5029126529",

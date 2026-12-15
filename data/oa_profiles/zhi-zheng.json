@@ -6,7 +6,7 @@
   "openalex_name": "Zhi Zheng",
   "affiliation": "University of Notre Dame",
   "works_count": 56,
-  "cited_by_count": 1595,
+  "cited_by_count": 1614,
   "photo": "assets/faculty/zhi-zheng.jpg",
   "num_works_fetched": 56,
   "works": [
@@ -223,38 +223,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2164800951",
-      "title": "Natural and Remote Sensing Image Segmentation Using Memetic Computing",
-      "year": 2010,
-      "date": "2010-04-20",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5050630882",
-          "name": "Licheng Jiao"
-        },
-        {
-          "id": "https://openalex.org/A5091227928",
-          "name": "Maoguo Gong"
-        },
-        {
-          "id": "https://openalex.org/A5065660222",
-          "name": "Shuang Wang"
-        },
-        {
-          "id": "https://openalex.org/A5043022387",
-          "name": "Biao Hou"
-        },
-        {
-          "id": "https://openalex.org/A5065741205",
-          "name": "Zhi Zheng"
-        },
-        {
-          "id": "https://openalex.org/A5084327356",
-          "name": "Qiaodi Wu"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W2773076209",
       "title": "Design, Development, and Evaluation of a Noninvasive Autonomous Robot-Mediated Joint Attention Intervention System for Young Children With ASD",
       "year": 2017,
@@ -287,38 +255,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W1974454998",
-      "title": "Autonomous robot-mediated imitation learning for children with autism",
-      "year": 2014,
-      "date": "2014-05-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5065741205",
-          "name": "Zhi Zheng"
-        },
-        {
-          "id": "https://openalex.org/A5026965000",
-          "name": "Shuvajit Das"
-        },
-        {
-          "id": "https://openalex.org/A5015239299",
-          "name": "Eric M. Young"
-        },
-        {
-          "id": "https://openalex.org/A5005610402",
-          "name": "Amy R. Swanson"
-        },
-        {
-          "id": "https://openalex.org/A5050040186",
-          "name": "Zachary E. Warren"
-        },
-        {
-          "id": "https://openalex.org/A5076622286",
-          "name": "Nilanjan Sarkar"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W3005368745",
       "title": "A Randomized Controlled Trial of an Intelligent Robotic Response to Joint Attention Intervention System",
       "year": 2020,
@@ -339,6 +275,70 @@
         {
           "id": "https://openalex.org/A5012357013",
           "name": "Amy S. Weitlauf"
+        },
+        {
+          "id": "https://openalex.org/A5050040186",
+          "name": "Zachary E. Warren"
+        },
+        {
+          "id": "https://openalex.org/A5076622286",
+          "name": "Nilanjan Sarkar"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2164800951",
+      "title": "Natural and Remote Sensing Image Segmentation Using Memetic Computing",
+      "year": 2010,
+      "date": "2010-04-20",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5050630882",
+          "name": "Licheng Jiao"
+        },
+        {
+          "id": "https://openalex.org/A5091227928",
+          "name": "Maoguo Gong"
+        },
+        {
+          "id": "https://openalex.org/A5065660222",
+          "name": "Shuang Wang"
+        },
+        {
+          "id": "https://openalex.org/A5043022387",
+          "name": "Biao Hou"
+        },
+        {
+          "id": "https://openalex.org/A5065741205",
+          "name": "Zhi Zheng"
+        },
+        {
+          "id": "https://openalex.org/A5084327356",
+          "name": "Qiaodi Wu"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1974454998",
+      "title": "Autonomous robot-mediated imitation learning for children with autism",
+      "year": 2014,
+      "date": "2014-05-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5065741205",
+          "name": "Zhi Zheng"
+        },
+        {
+          "id": "https://openalex.org/A5026965000",
+          "name": "Shuvajit Das"
+        },
+        {
+          "id": "https://openalex.org/A5015239299",
+          "name": "Eric M. Young"
+        },
+        {
+          "id": "https://openalex.org/A5005610402",
+          "name": "Amy R. Swanson"
         },
         {
           "id": "https://openalex.org/A5050040186",
@@ -971,18 +971,18 @@
       ]
     },
     {
-      "id": "https://openalex.org/W1566088435",
-      "title": "Robot-mediated mixed gesture imitation skill training for young children with ASD",
-      "year": 2015,
-      "date": "2015-07-01",
+      "id": "https://openalex.org/W2529160023",
+      "title": "Longitudinal Impact of Autonomous Robot-Mediated Joint Attention Intervention for Young Children with ASD",
+      "year": 2016,
+      "date": "2016-10-07",
       "coauthors": [
         {
           "id": "https://openalex.org/A5065741205",
           "name": "Zhi Zheng"
         },
         {
-          "id": "https://openalex.org/A5015239299",
-          "name": "Eric M. Young"
+          "id": "https://openalex.org/A5042012742",
+          "name": "Guangtao Nie"
         },
         {
           "id": "https://openalex.org/A5005610402",
@@ -1003,18 +1003,18 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2529160023",
-      "title": "Longitudinal Impact of Autonomous Robot-Mediated Joint Attention Intervention for Young Children with ASD",
-      "year": 2016,
-      "date": "2016-10-07",
+      "id": "https://openalex.org/W1566088435",
+      "title": "Robot-mediated mixed gesture imitation skill training for young children with ASD",
+      "year": 2015,
+      "date": "2015-07-01",
       "coauthors": [
         {
           "id": "https://openalex.org/A5065741205",
           "name": "Zhi Zheng"
         },
         {
-          "id": "https://openalex.org/A5042012742",
-          "name": "Guangtao Nie"
+          "id": "https://openalex.org/A5015239299",
+          "name": "Eric M. Young"
         },
         {
           "id": "https://openalex.org/A5005610402",

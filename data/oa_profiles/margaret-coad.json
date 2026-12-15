@@ -6,7 +6,7 @@
   "openalex_name": "Margaret M. Coad",
   "affiliation": "University of Notre Dame",
   "works_count": 27,
-  "cited_by_count": 956,
+  "cited_by_count": 958,
   "photo": "assets/faculty/margaret-coad.jpg",
   "num_works_fetched": 25,
   "works": [
@@ -107,6 +107,26 @@
       ]
     },
     {
+      "id": "https://openalex.org/W4394564142",
+      "title": "Soft Wrist Exosuit Actuated by Fabric Pneumatic Artificial Muscles",
+      "year": 2024,
+      "date": "2024-04-08",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5091946633",
+          "name": "Katalin Sch\u00e4ffer"
+        },
+        {
+          "id": "https://openalex.org/A5031304323",
+          "name": "Yasemin Ozkan-Aydin"
+        },
+        {
+          "id": "https://openalex.org/A5062756806",
+          "name": "Margaret M. Coad"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W3132227494",
       "title": "A Tip Mount for Transporting Sensors and Tools using Soft Growing Robots",
       "year": 2020,
@@ -139,26 +159,6 @@
         {
           "id": "https://openalex.org/A5019438521",
           "name": "Jee-Hwan Ryu"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4394564142",
-      "title": "Soft Wrist Exosuit Actuated by Fabric Pneumatic Artificial Muscles",
-      "year": 2024,
-      "date": "2024-04-08",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5091946633",
-          "name": "Katalin Sch\u00e4ffer"
-        },
-        {
-          "id": "https://openalex.org/A5031304323",
-          "name": "Yasemin Ozkan-Aydin"
-        },
-        {
-          "id": "https://openalex.org/A5062756806",
-          "name": "Margaret M. Coad"
         }
       ]
     },
