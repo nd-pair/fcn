@@ -1,17 +1,10 @@
 /* Faculty Collaboration Network -- the D3 graph.
 
-   The page around it (header, navigation, footer, members' gate) is PAIR's own
-   chrome from nd-pair/pair-theme, so nothing here draws a header or a gate.
-   gate.js runs first; PAIRGate.ready() calls back at once for a visitor who is
-   already in, or once the phrase is answered. d3 is loaded with defer from the
-   head, and deferred scripts finish before DOMContentLoaded. */
+   The page around it (header, navigation, footer) is PAIR's own chrome from
+   nd-pair/pair-theme, so nothing here draws a header. d3 is loaded with defer
+   from the head, and deferred scripts finish before DOMContentLoaded. */
 "use strict";
-document.addEventListener("DOMContentLoaded", function () {
-  window.PAIRGate.ready(function () {
-    document.getElementById("app").hidden = false;
-    start();
-  });
-});
+document.addEventListener("DOMContentLoaded", start);
 
 // d3 arrives with defer, after this file has run, so it is read on first use.
 const COLORS = ["#4e79a7","#f28e2c","#e15759","#76b7b2","#59a14f","#edc949","#af7aa1","#ff9da7","#9c755f","#bab0ab"];   // d3.schemeTableau10

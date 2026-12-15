@@ -226,7 +226,7 @@ CI runs it too, so a hand-edited root `*.html` will be overwritten.
 | Repo | Live | Notes |
 | --- | --- | --- |
 | `correll` | [nd-pair.github.io/correll](https://nd-pair.github.io/correll/) | Correll Laboratory. Publications and figures from OpenAlex. |
-| `web` | [nd-pair.github.io/web](https://nd-pair.github.io/web/) | PAIR. Carries a members' gate — a soft gate over public data, not a security boundary. |
+| `web` | [nd-pair.github.io/web](https://nd-pair.github.io/web/) | PAIR. Public; the members' gate was removed in December 2026. |
 | `fcn` | [nd-pair.github.io/fcn](https://nd-pair.github.io/fcn/) | Faculty Collaboration Network. A single-page D3 application; branding applies, the page layout does not. |
 
 Images are WebP and sized; the crawl scripts emit WebP directly, so do not reintroduce PNG or JPEG.

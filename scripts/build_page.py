@@ -2,7 +2,7 @@
 """Frame page/index.html in PAIR's chrome and write index.html.
 
 The collaboration network is a page of the Physical AI and Robotics Initiative
-site, so it takes PAIR's header, navigation, footer and members' gate from
+site, so it takes PAIR's header, navigation and footer from
 nd-pair/pair-theme -- the same partials the main site is built from -- rather
 than drawing its own. Everything that differs is in site.json and the page's
 front matter. scripts/build_site.py still builds the data (graph.json); this

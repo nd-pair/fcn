@@ -1,8 +1,8 @@
 /* Faculty Collaboration Network -- the application inside PAIR's page.
 
-   The page around it is the Notre Dame Web Theme (header, navigation, footer,
-   dialog for the members' gate), so everything here is scoped to .fcn and draws
-   only the graph and its side panel. The web standards leave an application's
+   The page around it is the Notre Dame Web Theme (header, navigation, footer),
+   so everything here is scoped to .fcn and draws only the graph and its side
+   panel. The web standards leave an application's
    own layout to the application; branding comes from the chrome around it.
 
    Colours are the theme's tokens. Gold is a graphic colour only -- 3:1 on white

@@ -14,25 +14,17 @@ Per-faculty *publication totals are intentionally not shown*: OpenAlex
 over-counts them (name over-merging). Collaboration counts, which are not
 hallucinated, are what the site displays.
 
-**Live site:** https://nd-pair.github.io/fcn/ — **internal page, password: `pair@nd`.**
+**Live site:** https://nd-pair.github.io/fcn/
 
 The page is part of the Physical AI and Robotics Initiative site: its header,
-navigation, footer and members' gate come from
+navigation and footer come from
 [`nd-pair/pair-theme`](https://github.com/nd-pair/pair-theme) (pinned in
-`theme.lock`), the same chrome as the main site, and the gate is answered once for
-both. `page/index.html` is the page's `<main>`; `styles.css` and `app.js` are the
+`theme.lock`), the same chrome as the main site. `page/index.html` is the page's `<main>`; `styles.css` and `app.js` are the
 graph. Build it with:
 
 ```bash
 scripts/fetch_theme.sh && python3 scripts/build_page.py
 ```
-
-> **Note on the password.** This is a *soft* gate: the site is a public GitHub
-> Pages repo, so anyone can read `data/graph.json` directly regardless of the
-> password. It keeps casual visitors out and marks the page as internal, but it
-> is **not** real access control. For that, use a private repo behind a host with
-> real auth (Cloudflare Access, Netlify password protection, etc.). The gate
-> compares a SHA-256 hash, so the plaintext password is not in the source.
 
 ![collaboration graph](assets/graph.png)
 
@@ -64,7 +56,7 @@ robotics.nd.edu/people/   →  crawl_openalex.py  →  data/oa_profiles/*.json
    Two faculty are linked when one's OpenAlex author id appears in the other's
    authorship list; the edge weight is the number of shared papers. Also emits
    the shared papers per edge and a `news` list (newest co-authored papers).
-3. **`index.html`** loads `data/graph.json` behind the password gate and renders
+3. **`index.html`** loads `data/graph.json` and renders
    the interactive graph (headshot nodes, drag, hover, click an edge number to
    list shared papers, recent-collaborations feed).
 
