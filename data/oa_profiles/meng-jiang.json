@@ -6,7 +6,7 @@
   "openalex_name": "Meng Jiang",
   "affiliation": "University of Notre Dame",
   "works_count": 195,
-  "cited_by_count": 10598,
+  "cited_by_count": 10608,
   "photo": "assets/faculty/meng-jiang.jpg",
   "num_works_fetched": 195,
   "works": [
@@ -1843,38 +1843,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4409149660",
-      "title": "Learning Attribute as Explicit Relation for Sequential Recommendation",
-      "year": 2025,
-      "date": "2025-07-20",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5100739873",
-          "name": "Gang Liu"
-        },
-        {
-          "id": "https://openalex.org/A5102014086",
-          "name": "Fan Yang"
-        },
-        {
-          "id": "https://openalex.org/A5010965630",
-          "name": "Yang Jiao"
-        },
-        {
-          "id": "https://openalex.org/A5012371482",
-          "name": "Alireza Bagheri Garakani"
-        },
-        {
-          "id": "https://openalex.org/A5021319176",
-          "name": "Yan Gao"
-        },
-        {
-          "id": "https://openalex.org/A5074821819",
-          "name": "Meng Jiang"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W2740454492",
       "title": "Embedding Learning with Events in Heterogeneous Information Networks",
       "year": 2017,
@@ -2063,6 +2031,38 @@
         {
           "id": "https://openalex.org/A5065387614",
           "name": "Tengfei Luo"
+        },
+        {
+          "id": "https://openalex.org/A5074821819",
+          "name": "Meng Jiang"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4409149660",
+      "title": "Learning Attribute as Explicit Relation for Sequential Recommendation",
+      "year": 2025,
+      "date": "2025-07-20",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5100739873",
+          "name": "Gang Liu"
+        },
+        {
+          "id": "https://openalex.org/A5102014086",
+          "name": "Fan Yang"
+        },
+        {
+          "id": "https://openalex.org/A5010965630",
+          "name": "Yang Jiao"
+        },
+        {
+          "id": "https://openalex.org/A5012371482",
+          "name": "Alireza Bagheri Garakani"
+        },
+        {
+          "id": "https://openalex.org/A5021319176",
+          "name": "Yan Gao"
         },
         {
           "id": "https://openalex.org/A5074821819",

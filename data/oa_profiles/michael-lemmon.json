@@ -6,7 +6,7 @@
   "openalex_name": "Michael D. Lemmon",
   "affiliation": "University of Notre Dame",
   "works_count": 231,
-  "cited_by_count": 7645,
+  "cited_by_count": 7646,
   "photo": "assets/faculty/michael-lemmon.jpg",
   "num_works_fetched": 196,
   "works": [
@@ -971,22 +971,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2097756366",
-      "title": "Distributed network utility maximization using event-triggered augmented Lagrangian methods",
-      "year": 2009,
-      "date": "2009-01-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5030450582",
-          "name": "Pu Wan"
-        },
-        {
-          "id": "https://openalex.org/A5022295836",
-          "name": "Michael D. Lemmon"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W2124450461",
       "title": "Bounded amplitude performance of switched LPV systems with applications to hybrid systems",
       "year": 1999,
@@ -1011,6 +995,22 @@
         {
           "id": "https://openalex.org/A5052553992",
           "name": "Yashan Sun"
+        },
+        {
+          "id": "https://openalex.org/A5022295836",
+          "name": "Michael D. Lemmon"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2097756366",
+      "title": "Distributed network utility maximization using event-triggered augmented Lagrangian methods",
+      "year": 2009,
+      "date": "2009-01-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5030450582",
+          "name": "Pu Wan"
         },
         {
           "id": "https://openalex.org/A5022295836",
@@ -2543,22 +2543,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2480690339",
-      "title": "Using decentralized secondary controllers to improve transient stability of generators in lossy power networks",
-      "year": 2016,
-      "date": "2016-07-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5100676984",
-          "name": "Wang Zhao"
-        },
-        {
-          "id": "https://openalex.org/A5022295836",
-          "name": "Michael D. Lemmon"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W2483450002",
       "title": "Efficiently Attentive Event-Triggered Systems",
       "year": 2015,
@@ -2623,6 +2607,22 @@
         {
           "id": "https://openalex.org/A5003372884",
           "name": "Zebo Peng"
+        },
+        {
+          "id": "https://openalex.org/A5022295836",
+          "name": "Michael D. Lemmon"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2480690339",
+      "title": "Using decentralized secondary controllers to improve transient stability of generators in lossy power networks",
+      "year": 2016,
+      "date": "2016-07-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5100676984",
+          "name": "Wang Zhao"
         },
         {
           "id": "https://openalex.org/A5022295836",
@@ -2759,6 +2759,18 @@
       ]
     },
     {
+      "id": "https://openalex.org/W2160368942",
+      "title": "Self-Organizing Neural Networks for Multitarget Track Initiation",
+      "year": 1989,
+      "date": "1989-06-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5022295836",
+          "name": "Michael D. Lemmon"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W2397192260",
       "title": "Bounded amplitude multiple agent control",
       "year": 1998,
@@ -2863,18 +2875,6 @@
         {
           "id": "https://openalex.org/A5108194644",
           "name": "Christopher J. Bett"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2160368942",
-      "title": "Self-Organizing Neural Networks for Multitarget Track Initiation",
-      "year": 1989,
-      "date": "1989-06-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5022295836",
-          "name": "Michael D. Lemmon"
         }
       ]
     },

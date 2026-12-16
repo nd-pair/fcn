@@ -195,26 +195,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4394564142",
-      "title": "Soft Wrist Exosuit Actuated by Fabric Pneumatic Artificial Muscles",
-      "year": 2024,
-      "date": "2024-04-08",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5091946633",
-          "name": "Katalin Sch\u00e4ffer"
-        },
-        {
-          "id": "https://openalex.org/A5031304323",
-          "name": "Yasemin Ozkan-Aydin"
-        },
-        {
-          "id": "https://openalex.org/A5062756806",
-          "name": "Margaret M. Coad"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W4407556905",
       "title": "Grand challenges for burrowing soft robots",
       "year": 2025,
@@ -343,6 +323,26 @@
         {
           "id": "https://openalex.org/A5078622216",
           "name": "Daniel I. Goldman"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4394564142",
+      "title": "Soft Wrist Exosuit Actuated by Fabric Pneumatic Artificial Muscles",
+      "year": 2024,
+      "date": "2024-04-08",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5091946633",
+          "name": "Katalin Sch\u00e4ffer"
+        },
+        {
+          "id": "https://openalex.org/A5031304323",
+          "name": "Yasemin Ozkan-Aydin"
+        },
+        {
+          "id": "https://openalex.org/A5062756806",
+          "name": "Margaret M. Coad"
         }
       ]
     },
@@ -1127,38 +1127,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W3131239306",
-      "title": "Optimizing coordinate choice for locomotion systems with toroidal shape spaces",
-      "year": 2020,
-      "date": "2020-10-24",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5038042986",
-          "name": "Bo Lin"
-        },
-        {
-          "id": "https://openalex.org/A5082871520",
-          "name": "Baxi Chong"
-        },
-        {
-          "id": "https://openalex.org/A5031304323",
-          "name": "Yasemin Ozkan-Aydin"
-        },
-        {
-          "id": "https://openalex.org/A5075789903",
-          "name": "Enes Ayd\u0131n"
-        },
-        {
-          "id": "https://openalex.org/A5048906141",
-          "name": "Howie Choset"
-        },
-        {
-          "id": "https://openalex.org/A5078622216",
-          "name": "Daniel I. Goldman"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W3191304480",
       "title": "Field-mediated locomotor dynamics on highly deformable surfaces",
       "year": 2022,
@@ -1195,6 +1163,38 @@
         {
           "id": "https://openalex.org/A5057049811",
           "name": "Pablo Laguna"
+        },
+        {
+          "id": "https://openalex.org/A5078622216",
+          "name": "Daniel I. Goldman"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3131239306",
+      "title": "Optimizing coordinate choice for locomotion systems with toroidal shape spaces",
+      "year": 2020,
+      "date": "2020-10-24",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5038042986",
+          "name": "Bo Lin"
+        },
+        {
+          "id": "https://openalex.org/A5082871520",
+          "name": "Baxi Chong"
+        },
+        {
+          "id": "https://openalex.org/A5031304323",
+          "name": "Yasemin Ozkan-Aydin"
+        },
+        {
+          "id": "https://openalex.org/A5075789903",
+          "name": "Enes Ayd\u0131n"
+        },
+        {
+          "id": "https://openalex.org/A5048906141",
+          "name": "Howie Choset"
         },
         {
           "id": "https://openalex.org/A5078622216",

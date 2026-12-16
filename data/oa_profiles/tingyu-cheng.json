@@ -6,7 +6,7 @@
   "openalex_name": "Tingyu Cheng",
   "affiliation": "University of Notre Dame",
   "works_count": 44,
-  "cited_by_count": 953,
+  "cited_by_count": 956,
   "photo": "assets/faculty/tingyu-cheng.jpg",
   "num_works_fetched": 43,
   "works": [
@@ -595,6 +595,38 @@
       ]
     },
     {
+      "id": "https://openalex.org/W4413019846",
+      "title": "From Component to System: Rethinking Edge Computing Design through a Carbon-Aware Lens",
+      "year": 2025,
+      "date": "2025-07-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5106973417",
+          "name": "Xuesi Chen"
+        },
+        {
+          "id": "https://openalex.org/A5009379863",
+          "name": "Eren Y\u0131ld\u0131z"
+        },
+        {
+          "id": "https://openalex.org/A5055913950",
+          "name": "Ilan Mandel"
+        },
+        {
+          "id": "https://openalex.org/A5011017276",
+          "name": "Tingyu Cheng"
+        },
+        {
+          "id": "https://openalex.org/A5026852792",
+          "name": "Josiah D. Hester"
+        },
+        {
+          "id": "https://openalex.org/A5035704218",
+          "name": "Udit Gupta"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W3004617892",
       "title": "SPIN (Self-powered Paper Interfaces): Bridging Triboelectric Nanogenerator with Folding Paper Creases",
       "year": 2020,
@@ -631,38 +663,6 @@
         {
           "id": "https://openalex.org/A5080271962",
           "name": "Hyunjoo Oh"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4413019846",
-      "title": "From Component to System: Rethinking Edge Computing Design through a Carbon-Aware Lens",
-      "year": 2025,
-      "date": "2025-07-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5106973417",
-          "name": "Xuesi Chen"
-        },
-        {
-          "id": "https://openalex.org/A5009379863",
-          "name": "Eren Y\u0131ld\u0131z"
-        },
-        {
-          "id": "https://openalex.org/A5055913950",
-          "name": "Ilan Mandel"
-        },
-        {
-          "id": "https://openalex.org/A5011017276",
-          "name": "Tingyu Cheng"
-        },
-        {
-          "id": "https://openalex.org/A5026852792",
-          "name": "Josiah D. Hester"
-        },
-        {
-          "id": "https://openalex.org/A5035704218",
-          "name": "Udit Gupta"
         }
       ]
     },

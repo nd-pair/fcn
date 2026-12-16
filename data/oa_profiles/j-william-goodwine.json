@@ -6,7 +6,7 @@
   "openalex_name": "Bill Goodwine",
   "affiliation": "University of Notre Dame",
   "works_count": 150,
-  "cited_by_count": 1919,
+  "cited_by_count": 1920,
   "photo": "assets/faculty/j-william-goodwine.jpg",
   "num_works_fetched": 130,
   "works": [
@@ -375,6 +375,22 @@
       ]
     },
     {
+      "id": "https://openalex.org/W3135716329",
+      "title": "Robust gait design for a compass gait biped on slippery surfaces",
+      "year": 2021,
+      "date": "2021-03-05",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5100763142",
+          "name": "Tan Chen"
+        },
+        {
+          "id": "https://openalex.org/A5042951623",
+          "name": "Bill Goodwine"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W1984291197",
       "title": "NUMERICAL SIMULATION OF THE THERMAL CONTROL OF HEAT EXCHANGERS",
       "year": 2002,
@@ -435,22 +451,6 @@
         {
           "id": "https://openalex.org/A5073029557",
           "name": "James P. Schmiedeler"
-        }
-      ]
-    },
-    {
-      "id": "https://openalex.org/W3135716329",
-      "title": "Robust gait design for a compass gait biped on slippery surfaces",
-      "year": 2021,
-      "date": "2021-03-05",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5100763142",
-          "name": "Tan Chen"
-        },
-        {
-          "id": "https://openalex.org/A5042951623",
-          "name": "Bill Goodwine"
         }
       ]
     },
@@ -1239,18 +1239,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2094438928",
-      "title": "Compositional boundedness of solutions for symmetric nonautonomous control systems",
-      "year": 2014,
-      "date": "2014-06-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5042951623",
-          "name": "Bill Goodwine"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W2908285172",
       "title": "A Study of the Relationship between a Mechanical Coupling Metric and Gait Characteristics for an Ankle-Actuated Biped Robot",
       "year": 2018,
@@ -1264,6 +1252,18 @@
           "id": "https://openalex.org/A5073029557",
           "name": "James P. Schmiedeler"
         },
+        {
+          "id": "https://openalex.org/A5042951623",
+          "name": "Bill Goodwine"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2094438928",
+      "title": "Compositional boundedness of solutions for symmetric nonautonomous control systems",
+      "year": 2014,
+      "date": "2014-06-01",
+      "coauthors": [
         {
           "id": "https://openalex.org/A5042951623",
           "name": "Bill Goodwine"
@@ -1383,22 +1383,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W3132319557",
-      "title": "Robust Gait Design Insights from Studying a Compass Gait Biped with Foot Slipping",
-      "year": 2020,
-      "date": "2020-10-24",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5100763142",
-          "name": "Tan Chen"
-        },
-        {
-          "id": "https://openalex.org/A5042951623",
-          "name": "Bill Goodwine"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W3155672530",
       "title": "Damage Identification for The Tree-like Network through Frequency-domain Modeling",
       "year": 2020,
@@ -1499,6 +1483,22 @@
         {
           "id": "https://openalex.org/A5012370713",
           "name": "Michael O\u2019Connor"
+        },
+        {
+          "id": "https://openalex.org/A5042951623",
+          "name": "Bill Goodwine"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3132319557",
+      "title": "Robust Gait Design Insights from Studying a Compass Gait Biped with Foot Slipping",
+      "year": 2020,
+      "date": "2020-10-24",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5100763142",
+          "name": "Tan Chen"
         },
         {
           "id": "https://openalex.org/A5042951623",

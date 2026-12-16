@@ -6,7 +6,7 @@
   "openalex_name": "Nikolaus Correll",
   "affiliation": "University of Notre Dame",
   "works_count": 164,
-  "cited_by_count": 7710,
+  "cited_by_count": 7716,
   "photo": "assets/faculty/nikolaus-correll.jpg",
   "num_works_fetched": 163,
   "works": [
@@ -3127,22 +3127,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W1981209452",
-      "title": "Object Interaction Language (OIL): An intent-based language for programming self-organized sensor/actuator networks",
-      "year": 2010,
-      "date": "2010-10-01",
-      "coauthors": [
-        {
-          "id": "https://openalex.org/A5010568864",
-          "name": "Michael Otte"
-        },
-        {
-          "id": "https://openalex.org/A5047458039",
-          "name": "Nikolaus Correll"
-        }
-      ]
-    },
-    {
       "id": "https://openalex.org/W1992239833",
       "title": "From swarm robotics to smart materials",
       "year": 2010,
@@ -3171,6 +3155,22 @@
         {
           "id": "https://openalex.org/A5063641281",
           "name": "Dustin Reishus"
+        },
+        {
+          "id": "https://openalex.org/A5047458039",
+          "name": "Nikolaus Correll"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1981209452",
+      "title": "Object Interaction Language (OIL): An intent-based language for programming self-organized sensor/actuator networks",
+      "year": 2010,
+      "date": "2010-10-01",
+      "coauthors": [
+        {
+          "id": "https://openalex.org/A5010568864",
+          "name": "Michael Otte"
         },
         {
           "id": "https://openalex.org/A5047458039",
